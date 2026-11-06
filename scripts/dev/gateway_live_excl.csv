@@ -1,0 +1,99 @@
+tool_name,dws_cmd,effect,confirmation,bucket,exit_code,gateway_rpc_names,note
+agoal contract detail,agoal contract detail,,,local,3,,schema exclusion（裸跑）
+agoal contract fields,agoal contract fields,,,gateway,1,list_op_contract_fields,schema exclusion（裸跑）
+agoal contract list,agoal contract list,,,local,3,,schema exclusion（裸跑）
+agoal contract update,agoal contract update,,,local,3,,schema exclusion（裸跑）
+agoal obj-template create-or-update,agoal obj-template create-or-update,,,local,3,,schema exclusion（裸跑）
+agoal obj-template list,agoal obj-template list,,,gateway,1,list_obj_template,schema exclusion（裸跑）
+agoal report list-statistics,agoal report list-statistics,,,gateway,1,list_report_statistics,schema exclusion（裸跑）
+agoal report submit-detail,agoal report submit-detail,,,local,3,,schema exclusion（裸跑）
+agoal scorecard detail,agoal scorecard detail,,,local,3,,schema exclusion（裸跑）
+agoal scorecard entity-detail,agoal scorecard entity-detail,,,local,3,,schema exclusion（裸跑）
+agoal scorecard search-entities,agoal scorecard search-entities,,,local,3,,schema exclusion（裸跑）
+agoal scorecard update,agoal scorecard update,,,local,3,,schema exclusion（裸跑）
+agoal strategy detail,agoal strategy detail,,,local,3,,schema exclusion（裸跑）
+agoal strategy list,agoal strategy list,,,local,3,,schema exclusion（裸跑）
+agoal strategy update,agoal strategy update,,,local,3,,schema exclusion（裸跑）
+agoal user objectives,agoal user objectives,,,local,3,,schema exclusion（裸跑）
+agoal user rules,agoal user rules,,,gateway,1,get_user_rules,schema exclusion（裸跑）
+api,api,,,local,3,,schema exclusion（裸跑）
+auth exchange,auth exchange,,,local,3,,schema exclusion（裸跑）
+auth export,auth export,,,local,3,,schema exclusion（裸跑）
+auth import,auth import,,,local,3,,schema exclusion（裸跑）
+auth login,auth login,,,gateway,0,get_current_user_profile,schema exclusion（裸跑）
+auth logout,auth logout,,,local,0,,schema exclusion（裸跑）
+auth migrate-keychain,auth migrate-keychain,,,gated,3,,schema exclusion（裸跑）
+auth reset,auth reset,,,local,0,,schema exclusion（裸跑）
+auth status,auth status,,,local,0,,schema exclusion（裸跑）
+calendar acl add,calendar acl add,,,local,5,,schema exclusion（裸跑）
+calendar acl delete,calendar acl delete,,,local,5,,schema exclusion（裸跑）
+calendar book update,calendar book update,,,local,5,,schema exclusion（裸跑）
+completion,completion,,,local,3,,schema exclusion（裸跑）
+config list,config list,,,local,0,,schema exclusion（裸跑）
+contact label get,contact label get,,,local,3,,schema exclusion（裸跑）
+contact label list,contact label list,,,local,5,,schema exclusion（裸跑）
+contact label list-members,contact label list-members,,,local,3,,schema exclusion（裸跑）
+ding message list,ding message list,,,local,5,,schema exclusion（裸跑）
+ding message recall-personal,ding message recall-personal,,,local,3,,schema exclusion（裸跑）
+ding message receiver-status,ding message receiver-status,,,local,3,,schema exclusion（裸跑）
+ding message send-by-message,ding message send-by-message,,,local,3,,schema exclusion（裸跑）
+ding message send-personal,ding message send-personal,,,local,3,,schema exclusion（裸跑）
+doctor,doctor,,,local,5,,schema exclusion（裸跑）
+mail allow-list add,mail allow-list add,,,local,3,,schema exclusion（裸跑）
+mail allow-list list,mail allow-list list,,,local,3,,schema exclusion（裸跑）
+mail allow-list remove,mail allow-list remove,,,local,3,,schema exclusion（裸跑）
+mail auto-reply get,mail auto-reply get,,,local,3,,schema exclusion（裸跑）
+mail auto-reply update,mail auto-reply update,,,local,3,,schema exclusion（裸跑）
+mail block-list add,mail block-list add,,,local,3,,schema exclusion（裸跑）
+mail block-list list,mail block-list list,,,local,3,,schema exclusion（裸跑）
+mail block-list remove,mail block-list remove,,,local,3,,schema exclusion（裸跑）
+mail mailbox profile,mail mailbox profile,,,local,3,,schema exclusion（裸跑）
+mail message batch-get,mail message batch-get,,,local,3,,schema exclusion（裸跑）
+mail message batch-update,mail message batch-update,,,local,3,,schema exclusion（裸跑）
+mail message verify,mail message verify,,,local,3,,schema exclusion（裸跑）
+mail rule adjust,mail rule adjust,,,local,3,,schema exclusion（裸跑）
+mail rule create,mail rule create,,,local,3,,schema exclusion（裸跑）
+mail rule delete,mail rule delete,,,local,3,,schema exclusion（裸跑）
+mail rule list,mail rule list,,,local,3,,schema exclusion（裸跑）
+mail rule update,mail rule update,,,local,3,,schema exclusion（裸跑）
+mail sent-message recall,mail sent-message recall,,,local,3,,schema exclusion（裸跑）
+mail sent-message recall-detail,mail sent-message recall-detail,,,local,3,,schema exclusion（裸跑）
+mail tag create,mail tag create,,,local,3,,schema exclusion（裸跑）
+mail tag delete,mail tag delete,,,local,3,,schema exclusion（裸跑）
+mail tag update,mail tag update,,,local,3,,schema exclusion（裸跑）
+mail thread batch-trash,mail thread batch-trash,,,local,3,,schema exclusion（裸跑）
+mail thread batch-update,mail thread batch-update,,,local,3,,schema exclusion（裸跑）
+mail thread list,mail thread list,,,local,3,,schema exclusion（裸跑）
+mail thread trash,mail thread trash,,,local,3,,schema exclusion（裸跑）
+mail thread update,mail thread update,,,local,3,,schema exclusion（裸跑）
+oa approval append-task,oa approval append-task,,,local,3,,schema exclusion（裸跑）
+oa approval ding-info,oa approval ding-info,,,local,3,,schema exclusion（裸跑）
+oa approval revert-activities,oa approval revert-activities,,,local,3,,schema exclusion（裸跑）
+oa approval revert-task,oa approval revert-task,,,local,3,,schema exclusion（裸跑）
+oa approval search-forms,oa approval search-forms,,,local,3,,schema exclusion（裸跑）
+plugin build,plugin build,,,local,3,,schema exclusion（裸跑）
+plugin config get,plugin config get,,,local,3,,schema exclusion（裸跑）
+plugin config list,plugin config list,,,local,3,,schema exclusion（裸跑）
+plugin config set,plugin config set,,,local,3,,schema exclusion（裸跑）
+plugin config unset,plugin config unset,,,local,3,,schema exclusion（裸跑）
+plugin create,plugin create,,,local,3,,schema exclusion（裸跑）
+plugin dev,plugin dev,,,local,3,,schema exclusion（裸跑）
+plugin disable,plugin disable,,,local,3,,schema exclusion（裸跑）
+plugin enable,plugin enable,,,local,3,,schema exclusion（裸跑）
+plugin info,plugin info,,,local,3,,schema exclusion（裸跑）
+plugin install,plugin install,,,local,3,,schema exclusion（裸跑）
+plugin list,plugin list,,,local,0,,schema exclusion（裸跑）
+plugin remove,plugin remove,,,local,3,,schema exclusion（裸跑）
+plugin validate,plugin validate,,,local,3,,schema exclusion（裸跑）
+profile list,profile list,,,local,0,,schema exclusion（裸跑）
+profile switch,profile switch,,,local,3,,schema exclusion（裸跑）
+profile use,profile use,,,local,3,,schema exclusion（裸跑）
+schema,schema,,,gated,0,,schema exclusion（裸跑）
+skill get,skill get,,,local,3,,schema exclusion（裸跑）
+skill install,skill install,,,local,3,,schema exclusion（裸跑）
+skill search,skill search,,,local,3,,schema exclusion（裸跑）
+skill setup,skill setup,,,gated,5,,schema exclusion（裸跑）
+todo task list-sub,todo task list-sub,,,local,3,,schema exclusion（裸跑）
+todo task remove-attachment,todo task remove-attachment,,,local,3,,schema exclusion（裸跑）
+upgrade,upgrade,,,local,0,,schema exclusion（裸跑）
+version,version,,,local,0,,schema exclusion（裸跑）
