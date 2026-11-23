@@ -1,0 +1,11 @@
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "403",
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"403\",\"details\":{\"baseId\":\"R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG\"},\"message\":\"no permission\",\"retryable\":false,\"traceId\":null,\"type\":\"AUTH_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to list App Pages\"}\n  hint: Verify your account has permission for this resource",
+    "hint": "Verify your account has permission for this resource"
+  }
+}

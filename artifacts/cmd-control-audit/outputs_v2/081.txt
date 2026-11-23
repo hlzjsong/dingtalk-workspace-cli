@@ -1,0 +1,21 @@
+{
+  "error": {
+    "actions": [
+      "Check network, proxy, and DNS settings, then retry the original command",
+      "Verify the MCP service is reachable; if the failure persists, retry later",
+      "dws doctor --json"
+    ],
+    "category": "api",
+    "cause": "Post \"https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821\": net/http: TLS handshake timeout",
+    "code": 1,
+    "details": {
+      "execution_id": "c2d83a04c0a733f7"
+    },
+    "hint": "TLS handshake timed out. Check the network connection or proxy settings.",
+    "message": "request to https://mcp-gw.dingtalk.com failed: Post \"https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821\": net/http: TLS handshake timeout",
+    "operation": "tools/call",
+    "reason": "tls_timeout",
+    "retryable": false,
+    "stage": "request"
+  }
+}

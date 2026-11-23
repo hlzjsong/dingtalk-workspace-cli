@@ -1,0 +1,8 @@
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "missing required flag(s): --name\n  usage: dws drive mkdir [flags]\n  example:\n  dws drive mkdir --name \"项目资料\"\n  dws drive mkdir --name \"子目录\" --folder <dentryUuid>",
+    "reason": "missing_required_flags"
+  }
+}

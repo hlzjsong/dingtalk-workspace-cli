@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "value": {
+      "interactMode": 3,
+      "interactModeMap": {
+        "holiday": 3
+      },
+      "overtimeSettingVO": {
+        "corpId": "ding74c8d8ebf9511726ee0f45d8e4f7c288",
+        "default": true,
+        "durationSettings": {
+          "holiday": {
+            "calcType": 1,
+            "durationType": 1,
+            "overtimeRedress": true,
+            "overtimeRedressBy": "vacation",
+            "skipTime": "none",
+            "vacationRate": 1
+          },
+          "restDay": {
+            "calcType": 1,
+            "durationType": 1,
+            "overtimeRedress": true,
+            "overtimeRedressBy": "vacation",
+            "skipTime": "none",
+            "vacationRate": 1
+          },
+          "workDay": {
+            "calcType": 1,
+            "currentDayType": "workDay",
+            "durationType": 1,
+            "enableAfterOffDuty": true,
+            "enableBeforeOnDuty": true,
+            "enableBetweenDuty": true,
+            "overtimeRedress": true,
+            "overtimeRedressBy": "vacation",
+            "settings": {
+              "enableAfterOffDuty": true,
+              "enableBeforeOnDuty": true,
+              "enableBetweenDuty": true,
+              "timeUnitAfterOffDuty": 30,
+              "timeUnitBeforeOnDuty": 30,
+              "timeUnitBetweenDuty": 0
+            },
+            "skipTime": "none",
+            "timeUnitAfterOffDuty": 30,
+            "timeUnitBeforeOnDuty": 30,
+            "timeUnitBetweenDuty": 0,
+            "vacationRate": 1
+          }
+        },
+        "id": 407470001,
+        "name": "以审批时间计算加班",
+        "overtimeDivisions": [],
+        "roundType": "floor",
+        "settingId": 407470001,
+        "stepType": 0,
+        "stepValue": 1,
+        "workMinutesPerDay": 480
+      }
+    }
+  }
+}

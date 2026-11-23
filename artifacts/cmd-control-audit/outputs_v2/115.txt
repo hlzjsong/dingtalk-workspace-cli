@@ -1,0 +1,48 @@
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "items": [
+      {
+        "agentUuid": "8ef92961-0d73-4f16-bcca-d8f392b0870a",
+        "bindingRevision": 1,
+        "bindingState": "bound",
+        "channel": "codex",
+        "desiredState": "running",
+        "deviceId": "60f54fc1-a45b-4790-8eea-05fc5b912632",
+        "dwsProfile": "dingdb164dbca53be868ffe93478753d9884:918524707",
+        "executorReady": false,
+        "logPath": "",
+        "observedAt": "2026-11-18T03:39:25.114368Z",
+        "pid": 7371,
+        "runtimeBindingId": "bind_52c1a1eafdf5d9b813109178b11ade5f",
+        "runtimeInstanceId": "a4abcd52-3fc9-4762-8c1e-72a36a812240",
+        "runtimeState": "stopped",
+        "serverBindingState": "bound",
+        "status": "stopped",
+        "transportReady": false
+      },
+      {
+        "agentUuid": "f6ad4cf5-dcfc-4b07-872a-e890546fe892",
+        "bindingRevision": 1,
+        "bindingState": "bound",
+        "channel": "codex",
+        "desiredState": "running",
+        "deviceId": "60f54fc1-a45b-4790-8eea-05fc5b912632",
+        "dwsProfile": "ding1b1ed7160e8e473535c2f4657eb6378f:155841070",
+        "executorReady": false,
+        "logPath": "",
+        "observedAt": "2026-11-18T03:39:25.115473Z",
+        "pid": 43236,
+        "reasonCode": "agent_initialization_failed",
+        "runtimeBindingId": "bind_37e29999b03074dda728ac890dbf0844",
+        "runtimeInstanceId": "250cfdae-e13b-47d3-b4c2-c8f5d58852c4",
+        "runtimeState": "blocked",
+        "serverBindingState": "bound",
+        "sourceState": "",
+        "status": "blocked",
+        "transportReady": false
+      }
+    ]
+  }
+}

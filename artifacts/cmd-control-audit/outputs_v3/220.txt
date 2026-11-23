@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "calendars": [],
+    "count": 0
+  }
+}

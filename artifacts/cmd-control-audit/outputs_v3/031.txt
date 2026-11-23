@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "cannot parse time for --start (input: \"...\")\n  hint: supported formats: 2026-03-23T14:00:00+08:00, 2026-03-23 14:00:00, 2026-03-23"
+  }
+}

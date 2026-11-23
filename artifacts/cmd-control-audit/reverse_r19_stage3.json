@@ -1,0 +1,1344 @@
+{
+ "get_message_crypto_policy": [
+  [
+   "internal/msgcrypto/message/message.go:282",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "get_user_todos": [
+  [
+   "internal/helpers/todo.go:300",
+   "helper",
+   {
+    "use": [
+     277,
+     "list"
+    ],
+    "clipath": [
+     317,
+     "todo task list"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/todo.go:1843",
+   "helper",
+   {
+    "use": [
+     1686,
+     "create"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "batch_ding_decrypt_messages": [
+  [
+   "internal/msgcrypto/message/message.go:181",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/msgcrypto/message/message.go:237",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "get_report_columns_value": [
+  [
+   "internal/shortcut/attendance/attendance.go:2367",
+   "shortcut",
+   "attendance +query-report-data"
+  ],
+  [
+   "internal/helpers/attendance.go:3558",
+   "helper",
+   {
+    "use": [
+     3522,
+     "query-data"
+    ],
+    "clipath": [
+     3578,
+     "attendance report query-data"
+    ]
+   }
+  ]
+ ],
+ "init_conversation_file_upload": [
+  [
+   "internal/shortcut/chat/send_extensions.go:185",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/chat.go:3134",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "commit_conversation_file_upload": [
+  [
+   "internal/shortcut/chat/send_extensions.go:185",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/chat.go:3154",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "upload_media": [
+  [
+   "internal/helpers/image_upload.go:43",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/chat_personal_emotion.go:33",
+   "helper",
+   {
+    "use": null,
+    "clipath": [
+     67,
+     "chat emotion list"
+    ]
+   }
+  ]
+ ],
+ "get_mailbox_profile": [
+  [
+   "internal/helpers/mail.go:197",
+   "helper",
+   {
+    "use": [
+     175,
+     "profile"
+    ],
+    "clipath": [
+     246,
+     "mail mailbox shared-with-me"
+    ]
+   }
+  ]
+ ],
+ "get_checkin_record": [
+  [
+   "internal/shortcut/attendance/attendance.go:2770",
+   "shortcut",
+   "attendance +get-checkin-record"
+  ],
+  [
+   "internal/helpers/attendance.go:4774",
+   "helper",
+   {
+    "use": [
+     4734,
+     "records"
+    ],
+    "clipath": [
+     4795,
+     "attendance checkin records"
+    ]
+   }
+  ]
+ ],
+ "get_record_write_result": [
+  [
+   "internal/shortcut/aitable/record_batch.go:266",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/build_plan.go:696",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/record_write_reconcile.go:40",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/record_write_reconcile.go:148",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/record_write_reconcile.go:195",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/record_write_reconcile.go:209",
+   "shortcut",
+   null
+  ]
+ ],
+ "get_class_detail": [
+  [
+   "internal/shortcut/attendance/attendance.go:1382",
+   "shortcut",
+   "attendance +get-class"
+  ],
+  [
+   "internal/helpers/attendance.go:1601",
+   "helper",
+   {
+    "use": [
+     1592,
+     "get"
+    ],
+    "clipath": [
+     1616,
+     "attendance class get"
+    ]
+   }
+  ]
+ ],
+ "get_mcp_server_url": [
+  [
+   "internal/app/mcp_url_command.go:34",
+   "helper",
+   {
+    "use": null,
+    "clipath": [
+     103,
+     "mcp url get"
+    ]
+   }
+  ]
+ ],
+ "get_group_detail": [
+  [
+   "internal/shortcut/attendance/attendance.go:1910",
+   "shortcut",
+   "attendance +get-group"
+  ],
+  [
+   "internal/helpers/attendance.go:2225",
+   "helper",
+   {
+    "use": [
+     2215,
+     "get"
+    ],
+    "clipath": [
+     2240,
+     "attendance group get"
+    ]
+   }
+  ]
+ ],
+ "get_cell_doc": [
+  [
+   "internal/shortcut/aitable/primary_doc.go:67",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/aitable.go:373",
+   "shortcut",
+   "aitable +base-get-primary-doc-id"
+  ],
+  [
+   "internal/helpers/aitable.go:1536",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:2518",
+   "helper",
+   {
+    "use": [
+     2502,
+     "get-primary-doc-id"
+    ],
+    "clipath": [
+     2532,
+     "aitable base get-primary-doc-id"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:4721",
+   "helper",
+   {
+    "use": [
+     4707,
+     "primary-doc-get"
+    ],
+    "clipath": [
+     4735,
+     "aitable record primary-doc-get"
+    ]
+   }
+  ]
+ ],
+ "calculate_approve_duration": [
+  [
+   "internal/shortcut/attendance/attendance.go:859",
+   "shortcut",
+   "attendance +calculate-approve-duration"
+  ]
+ ],
+ "match_plans_for_supply": [
+  [
+   "internal/helpers/attendance.go:1308",
+   "helper",
+   {
+    "use": [
+     1285,
+     "supply-plans"
+    ],
+    "clipath": [
+     1321,
+     "attendance approve supply-plans"
+    ]
+   }
+  ]
+ ],
+ "get_leave_balance_quota": [
+  [
+   "internal/shortcut/attendance/attendance.go:2478",
+   "shortcut",
+   "attendance +get-leave-balance"
+  ],
+  [
+   "internal/helpers/attendance.go:3771",
+   "helper",
+   {
+    "use": [
+     3749,
+     "balance"
+    ],
+    "clipath": [
+     3786,
+     "attendance vacation balance"
+    ]
+   }
+  ]
+ ],
+ "update_form_field_hidden": [
+  [
+   "internal/shortcut/aitable/aitable.go:2005",
+   "shortcut",
+   "aitable +form-field-hide"
+  ],
+  [
+   "internal/shortcut/aitable/parity_form.go:113",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/aitable.go:6979",
+   "helper",
+   {
+    "use": [
+     6960,
+     "hide"
+    ],
+    "clipath": [
+     6998,
+     "aitable form field hide"
+    ]
+   }
+  ]
+ ],
+ "create_workflow": [
+  [
+   "internal/shortcut/aitable/workflow_deploy.go:56",
+   "shortcut",
+   "aitable +workflow-deploy"
+  ],
+  [
+   "internal/helpers/aitable.go:7390",
+   "helper",
+   {
+    "use": [
+     7359,
+     "create"
+    ],
+    "clipath": [
+     7404,
+     "aitable workflow create"
+    ]
+   }
+  ]
+ ],
+ "update_form_field": [
+  [
+   "internal/shortcut/aitable/aitable.go:1984",
+   "shortcut",
+   "aitable +form-field-update"
+  ],
+  [
+   "internal/helpers/aitable.go:6935",
+   "helper",
+   {
+    "use": [
+     6905,
+     "update"
+    ],
+    "clipath": [
+     6945,
+     "aitable form field update"
+    ]
+   }
+  ]
+ ],
+ "list_form_fields": [
+  [
+   "internal/shortcut/aitable/aitable.go:1946",
+   "shortcut",
+   "aitable +form-field-list"
+  ],
+  [
+   "internal/shortcut/aitable/parity_form.go:187",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/aitable.go:1558",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6876",
+   "helper",
+   {
+    "use": [
+     6862,
+     "list"
+    ],
+    "clipath": [
+     6890,
+     "aitable form field list"
+    ]
+   }
+  ]
+ ],
+ "update_workflow": [
+  [
+   "internal/shortcut/aitable/workflow_deploy.go:59",
+   "shortcut",
+   "aitable +workflow-deploy"
+  ],
+  [
+   "internal/helpers/aitable.go:7487",
+   "helper",
+   {
+    "use": [
+     7457,
+     "update"
+    ],
+    "clipath": [
+     7498,
+     "aitable workflow update"
+    ]
+   }
+  ]
+ ],
+ "check_supply_qualification": [
+  [
+   "internal/helpers/attendance.go:1377",
+   "helper",
+   {
+    "use": [
+     1356,
+     "supply-check"
+    ],
+    "clipath": [
+     1404,
+     "attendance approve supply-check"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/attendance.go:1379",
+   "helper",
+   {
+    "use": [
+     1356,
+     "supply-check"
+    ],
+    "clipath": [
+     1404,
+     "attendance approve supply-check"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/attendance.go:1391",
+   "helper",
+   {
+    "use": [
+     1356,
+     "supply-check"
+    ],
+    "clipath": [
+     1404,
+     "attendance approve supply-check"
+    ]
+   }
+  ]
+ ],
+ "get_leave_time_by_leave_names": [
+  [
+   "internal/shortcut/attendance/attendance.go:2402",
+   "shortcut",
+   "attendance +query-report-leave"
+  ],
+  [
+   "internal/helpers/attendance.go:3637",
+   "helper",
+   {
+    "use": [
+     3605,
+     "query-leave"
+    ],
+    "clipath": [
+     3657,
+     "attendance report query-leave"
+    ]
+   }
+  ]
+ ],
+ "pat.batch_plan": [
+  [
+   "internal/pat/chmod.go:200",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "get_share_form_config": [
+  [
+   "internal/shortcut/aitable/aitable.go:2057",
+   "shortcut",
+   "aitable +form-share-get"
+  ],
+  [
+   "internal/helpers/aitable.go:1553",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6488",
+   "helper",
+   {
+    "use": [
+     6473,
+     "url"
+    ],
+    "clipath": [
+     6506,
+     "aitable form share url"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6493",
+   "helper",
+   {
+    "use": [
+     6473,
+     "url"
+    ],
+    "clipath": [
+     6506,
+     "aitable form share url"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6494",
+   "helper",
+   {
+    "use": [
+     6473,
+     "url"
+    ],
+    "clipath": [
+     6506,
+     "aitable form share url"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:7027",
+   "helper",
+   {
+    "use": [
+     7013,
+     "get"
+    ],
+    "clipath": [
+     7046,
+     "aitable form share get"
+    ]
+   }
+  ]
+ ],
+ "search_market_mcps": [
+  [
+   "internal/app/mcp_market_command.go:33",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/app/mcp_market_command.go:262",
+   "helper",
+   {
+    "use": [
+     64,
+     "search"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "query_at_approve_template": [
+  [
+   "internal/shortcut/attendance/attendance.go:588",
+   "shortcut",
+   "attendance +get-approve-template"
+  ],
+  [
+   "internal/helpers/attendance.go:987",
+   "helper",
+   {
+    "use": [
+     963,
+     "templates"
+    ],
+    "clipath": [
+     1002,
+     "attendance approve templates"
+    ]
+   }
+  ]
+ ],
+ "query_self_setting": [
+  [
+   "internal/shortcut/attendance/attendance.go:2205",
+   "shortcut",
+   "attendance +get-self-setting"
+  ],
+  [
+   "internal/helpers/attendance.go:3138",
+   "helper",
+   {
+    "use": [
+     3047,
+     "get"
+    ],
+    "clipath": [
+     3153,
+     "attendance selfsetting get"
+    ]
+   }
+  ]
+ ],
+ "get_report_columns": [
+  [
+   "internal/shortcut/attendance/attendance.go:2302",
+   "shortcut",
+   "attendance +list-report-columns"
+  ],
+  [
+   "internal/helpers/attendance.go:3485",
+   "helper",
+   {
+    "use": [
+     3479,
+     "columns"
+    ],
+    "clipath": [
+     3498,
+     "attendance report columns"
+    ]
+   }
+  ]
+ ],
+ "oa_ding_user": [
+  [
+   "internal/helpers/oa.go:1857",
+   "helper",
+   {
+    "use": [
+     1848,
+     "ding-info"
+    ],
+    "clipath": [
+     1886,
+     "oa approval list-executed"
+    ]
+   }
+  ]
+ ],
+ "get_complex_overtime_setting": [
+  [
+   "internal/shortcut/attendance/attendance.go:1053",
+   "shortcut",
+   "attendance +get-complex-overtime-setting"
+  ]
+ ],
+ "get_adjustment_rule_detail": [
+  [
+   "internal/shortcut/attendance/attendance.go:1515",
+   "shortcut",
+   "attendance +get-adjustment-rule"
+  ],
+  [
+   "internal/helpers/attendance.go:1876",
+   "helper",
+   {
+    "use": [
+     1866,
+     "get"
+    ],
+    "clipath": [
+     1891,
+     "attendance adjustment get"
+    ]
+   }
+  ]
+ ],
+ "get_email_by_internet_message_id": [
+  [
+   "internal/helpers/mail.go:1347",
+   "helper",
+   {
+    "use": [
+     1324,
+     "verify"
+    ],
+    "clipath": [
+     1412,
+     "mail message reply"
+    ]
+   }
+  ]
+ ],
+ "get_dws_auth_code": [
+  [
+   "internal/helpers/deap_agent.go:29",
+   "helper",
+   {
+    "use": null,
+    "clipath": [
+     192,
+     "dingtalk-tag manage login"
+    ]
+   }
+  ]
+ ],
+ "bind_local_agent": [
+  [
+   "internal/app/runner.go:187",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "queryContractDetails": [
+  [
+   "internal/helpers/contract.go:137",
+   "helper",
+   {
+    "use": [
+     125,
+     "get"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "list_ding_receiver_status": [
+  [
+   "internal/shortcut/ding/ding.go:85",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/ding.go:328",
+   "helper",
+   {
+    "use": [
+     319,
+     "receiver-status"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "get_leave_balance_records_v2": [
+  [
+   "internal/shortcut/attendance/attendance.go:2562",
+   "shortcut",
+   "attendance +get-leave-records"
+  ],
+  [
+   "internal/helpers/attendance.go:3841",
+   "helper",
+   {
+    "use": [
+     3815,
+     "records"
+    ],
+    "clipath": [
+     3856,
+     "attendance vacation records"
+    ]
+   }
+  ]
+ ],
+ "get_cell_infos": [
+  [
+   "internal/shortcut/sheet/sheet.go:239",
+   "shortcut",
+   "sheet +read"
+  ],
+  [
+   "internal/shortcut/sheet/sheet.go:241",
+   "shortcut",
+   "sheet +read"
+  ],
+  [
+   "internal/helpers/sheet_info.go:136",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ]
+ ],
+ "update_share_form": [
+  [
+   "internal/shortcut/aitable/aitable.go:2192",
+   "shortcut",
+   "aitable +form-share-update"
+  ],
+  [
+   "internal/helpers/aitable.go:1526",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:7158",
+   "helper",
+   {
+    "use": [
+     7062,
+     "update"
+    ],
+    "clipath": [
+     7174,
+     "aitable form share update"
+    ]
+   }
+  ]
+ ],
+ "listAccountInfo": [
+  [
+   "internal/helpers/contract.go:547",
+   "helper",
+   {
+    "use": [
+     490,
+     "list"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "send_ding_by_message": [
+  [
+   "internal/helpers/ding.go:399",
+   "helper",
+   {
+    "use": [
+     370,
+     "send-by-message"
+    ],
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/ding.go:401",
+   "helper",
+   {
+    "use": [
+     370,
+     "send-by-message"
+    ],
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/ding.go:405",
+   "helper",
+   {
+    "use": [
+     370,
+     "send-by-message"
+    ],
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/ding.go:410",
+   "helper",
+   {
+    "use": [
+     370,
+     "send-by-message"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "update_form_info": [
+  [
+   "internal/shortcut/aitable/aitable.go:1902",
+   "shortcut",
+   "aitable +form-update"
+  ],
+  [
+   "internal/helpers/aitable.go:6770",
+   "helper",
+   {
+    "use": [
+     6738,
+     "update"
+    ],
+    "clipath": [
+     6781,
+     "aitable form update"
+    ]
+   }
+  ]
+ ],
+ "get_overtime_rule_detail": [
+  [
+   "internal/shortcut/attendance/attendance.go:1688",
+   "shortcut",
+   "attendance +get-overtime-rule"
+  ],
+  [
+   "internal/helpers/attendance.go:2001",
+   "helper",
+   {
+    "use": [
+     1991,
+     "get"
+    ],
+    "clipath": [
+     2016,
+     "attendance overtime get"
+    ]
+   }
+  ]
+ ],
+ "create_mail_rule": [
+  [
+   "internal/helpers/mail.go:3479",
+   "helper",
+   {
+    "use": [
+     3427,
+     "create"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "get_inst_revert_activities": [
+  [
+   "internal/helpers/oa.go:2225",
+   "helper",
+   {
+    "use": [
+     2213,
+     "revert-activities"
+    ],
+    "clipath": [
+     2289,
+     "oa approval template list"
+    ]
+   }
+  ]
+ ],
+ "generateTurnSchedule": [
+  [
+   "internal/shortcut/attendance/attendance.go:1183",
+   "shortcut",
+   "attendance +import-schedule"
+  ],
+  [
+   "internal/helpers/attendance.go:4344",
+   "helper",
+   {
+    "use": [
+     4282,
+     "import"
+    ],
+    "clipath": [
+     4365,
+     "attendance schedule import"
+    ]
+   }
+  ]
+ ],
+ "append_task": [
+  [
+   "internal/helpers/oa.go:2200",
+   "helper",
+   {
+    "use": [
+     2178,
+     "append-task"
+    ],
+    "clipath": [
+     2289,
+     "oa approval template list"
+    ]
+   }
+  ]
+ ],
+ "list_form_views": [
+  [
+   "internal/shortcut/aitable/aitable.go:1783",
+   "shortcut",
+   "aitable +form-list"
+  ],
+  [
+   "internal/shortcut/aitable/aitable.go:1834",
+   "shortcut",
+   "aitable +form-list"
+  ],
+  [
+   "internal/shortcut/aitable/parity_form.go:53",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/shortcut/aitable/parity_form.go:113",
+   "shortcut",
+   null
+  ],
+  [
+   "internal/helpers/aitable.go:1559",
+   "helper",
+   {
+    "use": null,
+    "clipath": null
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6534",
+   "helper",
+   {
+    "use": [
+     6522,
+     "list"
+    ],
+    "clipath": [
+     6547,
+     "aitable form list"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/aitable.go:6647",
+   "helper",
+   {
+    "use": [
+     6632,
+     "get"
+    ],
+    "clipath": [
+     6679,
+     "aitable form get"
+    ]
+   }
+  ]
+ ],
+ "query_global_setting": [
+  [
+   "internal/shortcut/attendance/attendance.go:2282",
+   "shortcut",
+   "attendance +get-global-setting"
+  ],
+  [
+   "internal/helpers/attendance.go:3329",
+   "helper",
+   {
+    "use": [
+     3306,
+     "get"
+    ],
+    "clipath": [
+     3346,
+     "attendance globalsetting get"
+    ]
+   }
+  ]
+ ],
+ "update_mail_rule": [
+  [
+   "internal/helpers/mail.go:3522",
+   "helper",
+   {
+    "use": [
+     3484,
+     "update"
+    ],
+    "clipath": [
+     3748,
+     "mail calendar list"
+    ]
+   }
+  ]
+ ],
+ "batch_update_message": [
+  [
+   "internal/helpers/mail.go:1743",
+   "helper",
+   {
+    "use": [
+     1698,
+     "batch-update"
+    ],
+    "clipath": [
+     1871,
+     "mail draft create"
+    ]
+   }
+  ]
+ ],
+ "can_leave_check": [
+  [
+   "internal/helpers/attendance.go:1218",
+   "helper",
+   {
+    "use": [
+     1174,
+     "leave-check"
+    ],
+    "clipath": [
+     1245,
+     "attendance approve leave-check"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/attendance.go:1220",
+   "helper",
+   {
+    "use": [
+     1174,
+     "leave-check"
+    ],
+    "clipath": [
+     1245,
+     "attendance approve leave-check"
+    ]
+   }
+  ],
+  [
+   "internal/helpers/attendance.go:1232",
+   "helper",
+   {
+    "use": [
+     1174,
+     "leave-check"
+    ],
+    "clipath": [
+     1245,
+     "attendance approve leave-check"
+    ]
+   }
+  ]
+ ],
+ "get_leave_time": [
+  [
+   "internal/helpers/attendance.go:1124",
+   "helper",
+   {
+    "use": [
+     1098,
+     "leave-duration"
+    ],
+    "clipath": [
+     1137,
+     "attendance approve leave-duration"
+    ]
+   }
+  ]
+ ],
+ "list_mail_rules": [
+  [
+   "internal/helpers/mail.go:3420",
+   "helper",
+   {
+    "use": [
+     3405,
+     "list"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "save_self_setting": [
+  [
+   "internal/helpers/attendance.go:3251",
+   "helper",
+   {
+    "use": [
+     3181,
+     "save"
+    ],
+    "clipath": [
+     3266,
+     "attendance selfsetting save"
+    ]
+   }
+  ]
+ ],
+ "adjust_mail_rule": [
+  [
+   "internal/helpers/mail.go:3558",
+   "helper",
+   {
+    "use": [
+     3546,
+     "adjust"
+    ],
+    "clipath": [
+     3748,
+     "mail calendar list"
+    ]
+   }
+  ]
+ ],
+ "commit_todo_file_upload": [
+  [
+   "internal/helpers/todo.go:2054",
+   "helper",
+   {
+    "use": [
+     1686,
+     "create"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "get_recall_detail": [
+  [
+   "internal/helpers/mail.go:2508",
+   "helper",
+   {
+    "use": [
+     2485,
+     "recall-detail"
+    ],
+    "clipath": [
+     2582,
+     "mail draft send"
+    ]
+   }
+  ]
+ ],
+ "init_todo_file_upload": [
+  [
+   "internal/helpers/todo.go:2035",
+   "helper",
+   {
+    "use": [
+     1686,
+     "create"
+    ],
+    "clipath": null
+   }
+  ]
+ ],
+ "recall_sent_message": [
+  [
+   "internal/helpers/mail.go:2476",
+   "helper",
+   {
+    "use": [
+     2455,
+     "recall"
+    ],
+    "clipath": [
+     2582,
+     "mail draft send"
+    ]
+   }
+  ]
+ ],
+ "update_leave_balance": [
+  [
+   "internal/shortcut/attendance/attendance.go:2680",
+   "shortcut",
+   "attendance +save-leave-balance"
+  ],
+  [
+   "internal/helpers/attendance.go:4150",
+   "helper",
+   {
+    "use": [
+     4090,
+     "save-balance"
+    ],
+    "clipath": [
+     4165,
+     "attendance vacation save-balance"
+    ]
+   }
+  ]
+ ]
+}

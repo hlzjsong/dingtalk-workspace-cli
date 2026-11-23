@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "result": {
+      "notFoundOrgEmails": [
+        "alice@example.com",
+        "bob@example.com"
+      ],
+      "users": []
+    },
+    "success": true
+  }
+}

@@ -1,0 +1,297 @@
+aitable workflow list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG
+chat +chat-search --query 测试
+chat +chat-members-list --conversation-id cid9wjgNY8g2OqmevnB2jcy7A== --single-page
+chat bot search --query 秦磊
+chat message list --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --limit 3
+chat group rename --id cid9wjgNY8g2OqmevnB2jcy7A== --name 【忽略】DWS自动巡检测试群
+chat message search-advanced --query DWS --limit 10
+contact user get-self
+doc +search --query 测试
+doc +list
+doc info --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc read --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc block list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc create --name 【忽略】DWS自动测试R10文档
+doc folder create --name 【忽略】DWS自动测试R10文件夹 --folder R1zk...
+doc +update --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --command append --content 【忽略】DWS自动测试R10追加 --yes
+doc block insert --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --content 【忽略】DWS自动测试R10插入块
+doc block update --node ... --block-id mwdfhw4kzwzia2axafc --content 【忽略】DWS自动测试R10更新块
+doc block delete --node ... --block-id mwj2nt4a28k01l5yxp7 --yes
+doc +fetch --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc comment create --node ... --content 【忽略】DWS自动测试R10评论
+doc media upload --node ... --file test_upload.txt --yes
+oa approval list-forms
+oa approval list-pending
+oa approval detail --instance-id q5_aCQ6nRC62WXR7FsJWlQ01801791448400
+oa approval records --instance-id q5_aCQ6nRC62WXR7FsJWlQ01801791448400
+oa +my-initiated
+oa approval tasks --instance-id q5_aCQ6nRC62WXR7FsJWlQ01801791448400
+oa approval detail --instance-id q5_aCQ6nRC62WXR7FsJWlQ01801791448400
+calendar event list --start 2026-10-01T00:00:00+08:00 --end 2026-12-31T23:59:59+08:00
+calendar busy search --users 1047680 --start 2026-11-10T00:00:00+08:00 --end 2026-11-17T23:59:59+08:00
+calendar room search --group-id 5 --start ... --end ...
+calendar room list-groups
+calendar book list
+todo task list
+todo task get --task-id 58933219661
+minutes +list-mine
+minutes +list-shared
+minutes +detail --id 76327569643533303937333135345f34393339343438385f32 --artifacts basic
+minutes +detail --id 76327569643533303937333135345f34393339343438385f32 --artifacts keywords
+minutes get batch --ids 76327569643533303937333135345f34393339343438385f32
+minutes get todos --id 76327569643533303937333135345f34393339343438385f32
+minutes update title --id 7632...5f32 --title 【忽略】R6测试听记
+minutes mind-graph create --id 7632...5f32
+minutes mind-graph status --id 76327569643533303937333135345f34393339343438385f32
+minutes hot-word add --words DWS测试R10热词
+minutes replace-text --id 76327569643533303937333135345f34393339343438385f32 --search DWS --replace DWS
+minutes upload create --file-name DWS_R10_test.wav --file-size 16000
+minutes upload cancel --session-id 30b2...0102
+minutes audio-memo list
+minutes hot-word delete --words DWS测试R10热词
+report template list
+report template get --name 空白日志
+report inbox list --start 2026-11-10 --end 2026-11-17
+report outbox list
+report +report-latest
+report entry submit --template-id 1740...9f99 --to-user-ids 1047680 --contents-file report_contents_r10.json
+drive list --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive info --node R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +create-folder --name 【忽略】DWS自动测试R10子文件夹
+drive upload --file test_upload.txt --workspace 1nRzlyvqV9YpbXbx --folder R1zk...
+drive upload --file test_upload.txt --workspace 1nRzlyvqV9YpbXbx --folder R1zk...
+drive +star-add --node R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +star-list
+drive +create-shortcut --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +delete --node QPGYqjpJYrp7Qj0Xh9YKPoBN8akx1Z5N --yes
+doc +import --file test_upload.txt --name 【忽略】R10导入 --folder R1zk... --yes
+drive +list --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +rename --node QPGYqjpJYrp7Qj0Xh9YKPoBN8akx1Z5N --name 【忽略】...改 --yes
+drive quota
+drive comment list-v2 --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+drive comment create-v2 --node ... --content 【忽略】... --yes
+drive permission get-setting --node R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+ding +list --type ALL
+devdoc article search --query MCP
+wiki +member-list --workspace 1nRzlp1J2vO5rzbx
+wiki +space-list --type orgWikiSpace --limit 50
+sheet range read --node mExel... --sheet-id kgqie6hm --range A1:C5
+sheet csv-put --node ... --sheet-id kgqie6hm --start-cell Z100 --csv R10 --allow-overwrite
+sheet delete-dimension --node ... --sheet-id kgqie6hm --dimension ROWS --position 3 --length 1 --yes
+whiteboard +query --node o14dA3GK8g5NE7B2IvzjkngwV9ekBD76
+aitable psql -d R1zk... -c SELECT * FROM "数据表" LIMIT 3
+aitable record share-url --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --table-id hERWDMS --record-ids tguz2mP8WZ
+minutes +download --id 76327569643533303937333135345f34393339343438385f32 --output selftest_runs/_r10_build/downloads/minutes
+audit export --format jsonl --since 2026-11-17 --until 2026-11-17
+doc +media-list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc +history-list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --limit 5
+doc +version-list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+dev app list --develop-type 0
+event list
+contract record list --type all --start 2026-01-01T00:00:00+08:00 --end 2026-11-17T00:00:00+08:00
+chat +at-me --days 7 --limit 5
+chat +unread-chats
+chat +chat-list --limit 5
+contact +friend-list
+drive +publish-get --node R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +stats --node R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG
+drive +recycle-list --limit 5
+drive quota apps --limit 5
+doc +find-doc --query DWS
+doc template list
+report list --start 2026-11-10 --end 2026-11-17
+aitable +advperm-enable --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --yes
+aitable advperm role-list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG
+aitable +advperm-disable --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --yes
+aitable supabase api-key list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG
+aitable app page list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG
+aitable form list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --table-id hERWDMS
+aitable comment list --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --table-id hERWDMS --record-id tguz2mP8WZ
+aitable entity search --entity-type PERSON --keyword 秦磊
+aitable workflow edit-example
+calendar event list
+calendar book list
+calendar room list-groups
+calendar event suggest
+calendar +agenda
+calendar +book-list
+calendar +conflicts
+calendar +free-slots
+calendar +my-free
+calendar +next-event
+calendar +room-groups
+calendar +today
+calendar +tomorrow
+calendar +week
+chat list-all-conversations
+chat group list-join-validations
+chat group list-all
+chat group list-my-groups
+chat message list-focused
+chat list-top-conversations
+chat category list
+chat message list-mentions
+chat bot search
+chat +recent-conversations
+chat +at-me
+chat +chat-list
+chat +chat-list-all
+chat +chat-list-join-requests
+chat +chat-list-mine
+chat +conversation-list
+chat +messages-list-unread-conversations
+chat +my-groups
+chat +unread-chats
+chat message list-unread-conversations
+contact user get-self
+contact ext-field list
+contact +friend-request-list
+contact +friend-list
+contact +me
+contract file-directories
+contract project import-template
+contract record list
+contract record quantity-by-type
+contract subject import-template
+dev app list
+dev mcp service list
+devapp +list
+ding +list
+dingtalk-tag connect list
+doc list
+doc search
+doc +list
+doc +search
+doc +template-list
+doc template list
+drive star list
+drive quota
+drive list
+drive list-spaces
+drive quota apps
+drive recent
+drive recycle list
+drive +list
+drive +recent
+drive +recycle-list
+drive +star-list
+event list
+minutes list all
+minutes audio-memo list
+minutes list mine
+minutes hot-word list
+minutes list shared
+minutes tag list
+minutes +action-items
+minutes +list-all
+minutes +list-mine
+minutes +list-shared
+minutes +transcript
+oa approval list-executed
+oa approval list-cc
+oa approval list-submitted
+oa approval list-pending
+oa approval list-forms
+oa +done-approvals
+oa +list-executed
+oa +list-forms
+oa +list-submitted
+oa +my-initiated
+report template list
+report outbox list
+report +outbox-list
+report +report-latest
+todo task list
+todo tag list
+todo +created-todos
+todo +due-today
+todo +get-my-tasks
+todo +get-related-tasks
+todo +overdue
+whiteboard template personal list
+whiteboard template public list
+wiki space list
+wiki +space-list
+curl -s <shareUrl>（无 Cookie/Token）
+aitable advperm disable --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --yes
+aitable advperm enable --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --yes
+attendance +get-approve-template --type leave
+attendance +get-complex-overtime-setting --users userId1,userId2 --work-date 2026-08-31
+attendance approve supply-plans --time "2026-08-05 04:00"
+attendance overtime get --overtime-id 12345
+calendar +book-search --query "项目"
+calendar +room-search --room-name 永澄亭
+calendar +search-event --query "评审" --format json
+calendar +suggestion --users 1047680 --duration 30 --format json
+calendar book get --id primary
+chat +messages-list --group cid5ciqoOtl+1RwWHI7b0MEog== --time "2025-03-01 00:00:00"
+chat +messages-list-direct --user 1047680 --time "2025-03-01 00:00:00"
+chat bot find --query "日报"
+chat category batch-info --category-ids 123,456
+chat category create-smart --name "项目群" --keywords "项目,交付" --yes
+chat category list-by-conv --conversation-id cid5ciqoOtl+1RwWHI7b0MEog==
+chat category list-conversations --category-id 123
+chat group bots --group cid5ciqoOtl+1RwWHI7b0MEog==
+chat group get-mute-config --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --format json
+chat group notice list --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --limit 20
+chat message list-direct --user 1047680 --time "2026-07-01 00:00:00" --direction newer --limit 50
+chat message search --query "发布计划" --start 2026-11-10T00:00:00+08:00 --end 2026-11-17T23:59:59+08:00
+chat search --query "项目冲刺"
+chat search-common --nicks "张三,李四" --match-mode AND --limit 100 --page-all --max-items 20 --page-delay 0
+chat text translate --query "你好世界" --to en_US
+chat thread list --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --limit 50
+contract import batch-result --task-id DWFAKE0000000000000000000000 --format json
+contract project import-result --task-id DWFAKE0000000000000000000000 --format json
+contract subject detect-risk --subject-name "北京示例科技有限公司" --format json
+contract subject import-result --task-id DWFAKE0000000000000000000000 --format json
+contract subject list --current-page 1 --page-size 20 --format json
+dingtalk-tag channel capabilities --channel dsh --format json
+doc +comment-create --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --content "请补充数据来源" --yes
+doc +comment-list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --limit 20
+doc +create --name "项目周报" --content "# 本周进展" --yes
+doc +inspect --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc +review --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+doc +template-search --query "周报"
+doc permission list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --format json
+doc version list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --format json
+doc whiteboard insert --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --format json --yes
+drive +copy --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG --yes
+drive +cover --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4
+drive +search --query "季度汇报"
+drive +search-docs --query "季度汇报"
+drive +star-remove --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --yes
+drive permission apply-info --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 --format json
+mail user batch-get --org-emails alice@example.com,bob@example.com
+mail user get --org-email zhangsan@example.com
+minutes +minutes-search --query 周会
+minutes +speaker-insights --id 76327569643533303937333135345f34393339343438385f32 --yes
+minutes get audio --id 76327569643533303937333135345f34393339343438385f32 --format json
+minutes speaker summary create --ids 76327569643533303937333135345f34393339343438385f32 --yes
+minutes speaker summary get --ids 76327569643533303937333135345f34393339343438385f32
+oa +search-forms --query 报销
+oa approval list-initiated --process-code DWFAKE-PROC --start 2026-11-10T00:00:00+08:00 --end 2026-11-17T23:59:59+08:00 --cursor 0 --limit 20
+report +inbox-list --start 2026-11-10T00:00:00+08:00 --end 2026-11-17T23:59:59+08:00 --cursor 0 --size 20
+report +template-search --query 周报
+sheet +list-sheets --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq
+sheet +read --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm --range "A1:D10"
+sheet chart list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet comment list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --format json
+sheet cond-format list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet filter-view list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet find --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm --find "销售额"
+sheet list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq
+sheet list-float-images --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet pivot-table list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet range batch-clear --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --ranges '["Sheet1!A1:B3","Sheet2!C1:D5"]' --yes
+sheet range batch-set-style --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --ranges '["Sheet1!A1:B2"]' --bg-color "#FFF2CC" --yes
+sheet range move-to --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm --source-range "A1:C5" --target-range "E1" --yes
+sheet revision-get --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --format json
+sheet table-get --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --sheet-id kgqie6hm
+sheet version list --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq --limit 10 --format json
+todo +search --query "周报"
+wiki +feed-list --workspace 1nRzlp1J2vO5rzbx --format json
+wiki +node-list --workspace 1nRzlp1J2vO5rzbx --format json
+wiki +node-search --workspace 1nRzlp1J2vO5rzbx --query "方案" --format json
+wiki +space-get --workspace 1nRzlp1J2vO5rzbx --format json
+wiki +space-search --query "产品文档" --format json
+wiki feed list --workspace 1nRzlp1J2vO5rzbx --format json

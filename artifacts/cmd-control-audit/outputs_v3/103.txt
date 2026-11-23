@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] the current user must be a manager (administrator) of this base to manage roles or advanced permission (code: 401)"
+  }
+}

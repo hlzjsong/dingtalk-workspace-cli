@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "auditMode": "local_required",
+    "capabilities": {
+      "bindingAccessPolicy": true,
+      "chatDelivery": true,
+      "eventConsume": true,
+      "operatorPrivateStdin": true,
+      "replyStdin": true
+    },
+    "channel": "dsh",
+    "protocolVersion": 1,
+    "schemaVersion": 1
+  }
+}

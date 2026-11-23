@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_FILE_NOT_FOUND] --contents-file: file not found: /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/report_contents_r7.json (operation: report.create)\n  hint: 确认路径存在，且路径位于当前工作目录内"
+  }
+}

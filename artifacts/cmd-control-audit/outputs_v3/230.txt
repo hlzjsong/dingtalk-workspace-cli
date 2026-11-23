@@ -1,0 +1,9 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "categories": []
+  },
+  "success": true
+}

@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "missing_required_flags",
+    "exit_code": 3,
+    "message": "missing required flag(s): --key-id\n  usage: dws aitable supabase api-key revoke [flags]\n  example:\ndws aitable supabase api-key revoke --base-id <BASE_ID> --key-id <KEY_ID> --format json"
+  }
+}

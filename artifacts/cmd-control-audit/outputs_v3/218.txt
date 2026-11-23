@@ -1,0 +1,39 @@
+{
+  "plans": [
+    {
+      "checkDateTime": null,
+      "checkStatus": null,
+      "checkType": null,
+      "freeCheck": true,
+      "planId": null,
+      "planText": "2026-08-05 04:00",
+      "planTip": "周二 ( 08.04 下班) 补卡",
+      "supplyDate": 1785873600000,
+      "timeRange": [
+        1785772800000,
+        1785873600000
+      ],
+      "timeResult": null,
+      "timeZone": null,
+      "workDate": 1785772800000
+    },
+    {
+      "checkDateTime": null,
+      "checkStatus": null,
+      "checkType": null,
+      "freeCheck": true,
+      "planId": null,
+      "planText": "2026-08-05 04:00",
+      "planTip": "周三 ( 08.05 ) 补卡",
+      "supplyDate": 1785873600000,
+      "timeRange": [
+        1785859200000,
+        1785960000000
+      ],
+      "timeResult": null,
+      "timeZone": null,
+      "workDate": 1785859200000
+    }
+  ],
+  "success": true
+}

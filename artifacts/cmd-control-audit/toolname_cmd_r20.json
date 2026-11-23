@@ -1,0 +1,269 @@
+{
+ "resolved": {
+  "adjust_mail_rule": [
+   "mail rule adjust",
+   "mail",
+   "直接指令(Schema排除)",
+   "调整收信规则排序/启用"
+  ],
+  "append_task": [
+   "oa approval append-task",
+   "oa",
+   "直接指令(Schema排除)",
+   "审批任务加签"
+  ],
+  "batch_update_message": [
+   "mail message batch-update",
+   "mail",
+   "直接指令(Schema排除)",
+   "批量更新邮件(已读/标签等)"
+  ],
+  "bind_local_agent": [
+   "dingtalk-tag connect",
+   "deap-dev",
+   "命令内部步骤",
+   "设备绑定写请求，runner 禁重试；unbind/rebind 同族"
+  ],
+  "commit_todo_file_upload": [
+   "todo task add-attachment",
+   "todo",
+   "命令内部步骤",
+   "附件三步上传第3步(提交)；主 rpc add_todo_attachment"
+  ],
+  "create_mail_rule": [
+   "mail rule create",
+   "mail",
+   "直接指令(Schema排除)",
+   "创建收信规则"
+  ],
+  "get_dws_auth_code": [
+   "dingtalk-tag manage login",
+   "deap-dev",
+   "命令内部步骤",
+   "内部申请临时 AuthCode 换票，不对外输出"
+  ],
+  "get_email_by_internet_message_id": [
+   "mail message verify",
+   "mail",
+   "直接指令(Schema排除)",
+   "按互联网 Message-ID 校验/定位邮件"
+  ],
+  "get_inst_revert_activities": [
+   "oa approval revert-activities",
+   "oa",
+   "直接指令(Schema排除)",
+   "查询审批实例可退回节点"
+  ],
+  "get_mailbox_profile": [
+   "mail mailbox profile",
+   "mail",
+   "直接指令(Schema排除)",
+   "查询邮箱账号资料"
+  ],
+  "get_mcp_server_url": [
+   "mcp url get",
+   "mcp",
+   "直接指令",
+   "按市场 mcpId 取 Streamable HTTP URL"
+  ],
+  "get_message_crypto_policy": [
+   "(无独立指令)",
+   "im",
+   "内部自动触发",
+   "chat message list/search、chat +messages-list/+chat-search 等读路径按加解密策略自动查询；显式 chat crypto decrypt 不查策略"
+  ],
+  "get_recall_detail": [
+   "mail sent-message recall-detail",
+   "mail",
+   "直接指令(Schema排除)",
+   "查询已发送邮件撤回详情"
+  ],
+  "get_user_todos": [
+   "todo task list --query-all",
+   "todo",
+   "旗标变体",
+   "默认发 get_user_todos_in_current_org；显式 --query-all 才发 get_user_todos"
+  ],
+  "init_todo_file_upload": [
+   "todo task add-attachment",
+   "todo",
+   "命令内部步骤",
+   "附件三步上传第1步(初始化)"
+  ],
+  "list_mail_rules": [
+   "mail rule list",
+   "mail",
+   "直接指令(Schema排除)",
+   "列出收信规则"
+  ],
+  "list_pending_approvals": [
+   "oa approval list-pending",
+   "oa",
+   "直接指令(身份名)",
+   "schema 身份名=list_pending_approvals，实际发 get_todo_tasks；等价 shortcut oa +pending"
+  ],
+  "oa_ding_user": [
+   "oa approval ding-info",
+   "oa",
+   "直接指令(Schema排除)",
+   "查询审批 DING 提醒信息"
+  ],
+  "pat.batch_plan": [
+   "pat chmod",
+   "pat",
+   "命令内部步骤",
+   "预览/计划阶段 rpc；正式授权发 pat.batch_grant"
+  ],
+  "recall_sent_message": [
+   "mail sent-message recall",
+   "mail",
+   "直接指令(Schema排除)",
+   "撤回已发送邮件"
+  ],
+  "search_market_mcps": [
+   "mcp market search",
+   "mcp",
+   "直接指令",
+   "按关键词搜索 MCP 市场"
+  ],
+  "update_mail_rule": [
+   "mail rule update",
+   "mail",
+   "直接指令(Schema排除)",
+   "更新收信规则"
+  ],
+  "upload_media": [
+   "oa approval image upload / chat message send / chat +messages-send / chat emotion favorite --file-path",
+   "dingtalk-file",
+   "多命令复用",
+   "通用图片上传原语：OA审批图片、chat markdown 本地图片、个人收藏表情本地文件"
+  ]
+ },
+ "unwrapped": [
+  "add_project_members",
+  "assign_task_assignees",
+  "autoSubmitApprovalProcess",
+  "check_class_conversation_exists",
+  "check_class_group_exists",
+  "check_countdown_open",
+  "context_graph_ask",
+  "context_item_list",
+  "context_item_progress",
+  "context_set_create",
+  "context_set_list",
+  "context_set_metadata_get",
+  "context_set_permission_get",
+  "context_set_permission_grant",
+  "context_set_permission_list",
+  "context_sources_get",
+  "context_wiki_page_get",
+  "context_wiki_tree",
+  "contract_review_get_status",
+  "contract_review_prepare_upload",
+  "create_actual_work_hour_record",
+  "create_dingtalk_audio_talk_call",
+  "create_primary_doc",
+  "form.deploy_list",
+  "get_actual_work_hours_by_task_id",
+  "get_ai_message_summary_list",
+  "get_card_finish_info",
+  "get_card_list",
+  "get_card_ranking",
+  "get_card_user_statistic",
+  "get_class_conversation",
+  "get_class_conversation_id",
+  "get_class_same_name_students",
+  "get_college_dept_chain",
+  "get_college_overview_statistics",
+  "get_college_standard_structure",
+  "get_confirm_entry_form",
+  "get_confirm_termination_form",
+  "get_countdown_detail",
+  "get_edu_org_type",
+  "get_emp_step_infos",
+  "get_group_conversation_info",
+  "get_homework",
+  "get_homework_content_detail",
+  "get_interview_detail",
+  "get_notice",
+  "get_org_class_list",
+  "get_org_step_participate_status",
+  "get_project_member_list",
+  "get_project_task_types",
+  "get_report",
+  "get_request_evidence",
+  "get_school_periods",
+  "get_school_structure",
+  "get_task_detail",
+  "get_user_role_in_class",
+  "is_in_class_group",
+  "listBoundChildren",
+  "list_business_types",
+  "list_context_set_ids",
+  "list_diploma_by_student",
+  "list_diploma_by_teacher",
+  "list_employee_data_sources",
+  "list_form_statistic_fields",
+  "list_groups_by_conversation_ids",
+  "list_homework_by_student",
+  "list_homework_by_teacher",
+  "list_interviews",
+  "list_jobs",
+  "list_my_sign_tasks",
+  "list_notice_by_student",
+  "list_notice_by_teacher",
+  "list_org_task_priorities",
+  "list_process_efficiency_metrics",
+  "list_projects",
+  "list_report_by_student",
+  "list_report_by_teacher",
+  "list_unfinished_homework",
+  "page_query_customer_list",
+  "queryTravelOaTemplateList",
+  "query_all_task",
+  "query_children_in_org",
+  "query_class_by_guardian_name",
+  "query_class_by_homework",
+  "query_class_by_teacher_name",
+  "query_class_circle_posts",
+  "query_class_homework_detail",
+  "query_class_teachers",
+  "query_classes_student_info",
+  "query_detail_by_class",
+  "query_detail_by_student",
+  "query_digital_account",
+  "query_diploma_detail",
+  "query_diploma_statistics",
+  "query_headmaster_by_className",
+  "query_multi_user_sub_tasks",
+  "query_notice_confirm_status",
+  "query_patriarch_in_org",
+  "query_pending_terminations",
+  "query_pre_entry_by_name_mobile",
+  "query_process_efficiency_metric",
+  "query_publish_task",
+  "query_school_family_task_list",
+  "query_student_card_records",
+  "query_student_circle_posts",
+  "query_student_diploma_detail",
+  "query_student_homework_detail",
+  "query_submit_statistics",
+  "query_teacher_classes",
+  "query_today",
+  "query_trend_by_student",
+  "query_user_roles_in_org",
+  "query_week",
+  "search_candidates",
+  "search_category",
+  "search_company",
+  "search_company_talents",
+  "search_personal_talents",
+  "search_project_workflow_status",
+  "search_task_ids_by_tql",
+  "statistics_school",
+  "update_actual_work_hour_record",
+  "update_project_info",
+  "update_task_remark",
+  "update_task_title"
+ ]
+}

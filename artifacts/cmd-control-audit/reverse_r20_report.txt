@@ -1,0 +1,176 @@
+total=148 schema_rpc=0 identity_name=1 unmatched=147
+code_attr=22 no_trace=125
+--- no_trace ---
+add_project_members
+assign_task_assignees
+autoSubmitApprovalProcess
+check_class_conversation_exists
+check_class_group_exists
+check_countdown_open
+context_graph_ask
+context_item_list
+context_item_progress
+context_set_create
+context_set_list
+context_set_metadata_get
+context_set_permission_get
+context_set_permission_grant
+context_set_permission_list
+context_sources_get
+context_wiki_page_get
+context_wiki_tree
+contract_review_get_status
+contract_review_prepare_upload
+create_actual_work_hour_record
+create_dingtalk_audio_talk_call
+create_primary_doc
+form.deploy_list
+get_actual_work_hours_by_task_id
+get_ai_message_summary_list
+get_card_finish_info
+get_card_list
+get_card_ranking
+get_card_user_statistic
+get_class_conversation
+get_class_conversation_id
+get_class_same_name_students
+get_college_dept_chain
+get_college_overview_statistics
+get_college_standard_structure
+get_confirm_entry_form
+get_confirm_termination_form
+get_countdown_detail
+get_edu_org_type
+get_emp_step_infos
+get_group_conversation_info
+get_homework
+get_homework_content_detail
+get_interview_detail
+get_notice
+get_org_class_list
+get_org_step_participate_status
+get_project_member_list
+get_project_task_types
+get_report
+get_request_evidence
+get_school_periods
+get_school_structure
+get_task_detail
+get_user_role_in_class
+is_in_class_group
+listBoundChildren
+list_business_types
+list_context_set_ids
+list_diploma_by_student
+list_diploma_by_teacher
+list_employee_data_sources
+list_form_statistic_fields
+list_groups_by_conversation_ids
+list_homework_by_student
+list_homework_by_teacher
+list_interviews
+list_jobs
+list_my_sign_tasks
+list_notice_by_student
+list_notice_by_teacher
+list_org_task_priorities
+list_process_efficiency_metrics
+list_projects
+list_report_by_student
+list_report_by_teacher
+list_unfinished_homework
+page_query_customer_list
+queryTravelOaTemplateList
+query_all_task
+query_children_in_org
+query_class_by_guardian_name
+query_class_by_homework
+query_class_by_teacher_name
+query_class_circle_posts
+query_class_homework_detail
+query_class_teachers
+query_classes_student_info
+query_detail_by_class
+query_detail_by_student
+query_digital_account
+query_diploma_detail
+query_diploma_statistics
+query_headmaster_by_className
+query_multi_user_sub_tasks
+query_notice_confirm_status
+query_patriarch_in_org
+query_pending_terminations
+query_pre_entry_by_name_mobile
+query_process_efficiency_metric
+query_publish_task
+query_school_family_task_list
+query_student_card_records
+query_student_circle_posts
+query_student_diploma_detail
+query_student_homework_detail
+query_submit_statistics
+query_teacher_classes
+query_today
+query_trend_by_student
+query_user_roles_in_org
+query_week
+search_candidates
+search_category
+search_company
+search_company_talents
+search_personal_talents
+search_project_workflow_status
+search_task_ids_by_tql
+statistics_school
+update_actual_work_hour_record
+update_project_info
+update_task_remark
+update_task_title
+--- code_attr candidates ---
+== adjust_mail_rule
+    internal/helpers/mail.go:3558 helper {'use': (3546, 'adjust'), 'clipath': (3748, 'mail calendar list')}
+== append_task
+    internal/helpers/oa.go:2200 helper {'use': (2178, 'append-task'), 'clipath': (2289, 'oa approval template list')}
+== batch_update_message
+    internal/helpers/mail.go:1743 helper {'use': (1698, 'batch-update'), 'clipath': (1871, 'mail draft create')}
+== bind_local_agent
+    internal/app/runner.go:187 helper {'use': None, 'clipath': None}
+== commit_todo_file_upload
+    internal/helpers/todo.go:2054 helper {'use': (1686, 'create'), 'clipath': None}
+== create_mail_rule
+    internal/helpers/mail.go:3479 helper {'use': (3427, 'create'), 'clipath': None}
+== get_dws_auth_code
+    internal/helpers/deap_agent.go:29 helper {'use': None, 'clipath': (192, 'dingtalk-tag manage login')}
+== get_email_by_internet_message_id
+    internal/helpers/mail.go:1347 helper {'use': (1324, 'verify'), 'clipath': (1412, 'mail message reply')}
+== get_inst_revert_activities
+    internal/helpers/oa.go:2225 helper {'use': (2213, 'revert-activities'), 'clipath': (2289, 'oa approval template list')}
+== get_mailbox_profile
+    internal/helpers/mail.go:197 helper {'use': (175, 'profile'), 'clipath': (246, 'mail mailbox shared-with-me')}
+== get_mcp_server_url
+    internal/app/mcp_url_command.go:34 helper {'use': None, 'clipath': (103, 'mcp url get')}
+== get_message_crypto_policy
+    internal/msgcrypto/message/message.go:282 helper {'use': None, 'clipath': None}
+== get_recall_detail
+    internal/helpers/mail.go:2508 helper {'use': (2485, 'recall-detail'), 'clipath': (2582, 'mail draft send')}
+== get_user_todos
+    internal/helpers/todo.go:300 helper {'use': (277, 'list'), 'clipath': (317, 'todo task list')}
+    internal/helpers/todo.go:1843 helper {'use': (1686, 'create'), 'clipath': None}
+== init_todo_file_upload
+    internal/helpers/todo.go:2035 helper {'use': (1686, 'create'), 'clipath': None}
+== list_mail_rules
+    internal/helpers/mail.go:3420 helper {'use': (3405, 'list'), 'clipath': None}
+== oa_ding_user
+    internal/helpers/oa.go:1857 helper {'use': (1848, 'ding-info'), 'clipath': (1886, 'oa approval list-executed')}
+== pat.batch_plan
+    internal/pat/chmod.go:200 helper {'use': None, 'clipath': None}
+== recall_sent_message
+    internal/helpers/mail.go:2476 helper {'use': (2455, 'recall'), 'clipath': (2582, 'mail draft send')}
+== search_market_mcps
+    internal/app/mcp_market_command.go:33 helper {'use': None, 'clipath': None}
+    internal/app/mcp_market_command.go:262 helper {'use': (64, 'search'), 'clipath': None}
+== update_mail_rule
+    internal/helpers/mail.go:3522 helper {'use': (3484, 'update'), 'clipath': (3748, 'mail calendar list')}
+== upload_media
+    internal/helpers/image_upload.go:43 helper {'use': None, 'clipath': None}
+    internal/helpers/chat_personal_emotion.go:33 helper {'use': None, 'clipath': (67, 'chat emotion list')}

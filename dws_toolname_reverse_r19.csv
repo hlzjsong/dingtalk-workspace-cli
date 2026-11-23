@@ -1,0 +1,280 @@
+﻿序号,toolName,对应 CLI 指令,等价 shortcut / 复用入口,产品域,服务,读写,映射依据,备注
+1,get_message_crypto_policy,（无独立指令，伴随以下入口）,chat message list / list-all / search-advanced；chat +messages-list；chat +chat-messages；chat +search-msg；chat +at-me,chat,im,read,代码调用点回溯（callMCP* 字面量）,无独立指令；仅作为消息读取链路的前置解密策略决策（PolicyDecision）伴随出现
+2,get_user_id_by_open_dingtalk_id,contact user get-by-open-dingtalk-id,,contact,contact,read,schema interface_ref（rpc 名直接命中）,
+3,get_user_todos,todo task list --query-all,,todo,todo,read,代码调用点回溯（callMCP* 字面量）,默认发 get_user_todos_in_current_org；仅 --query-all 时改发 get_user_todos（本地路由旗标）
+4,get_authorized_emp_rosterInfo,contact user profile get,contact +get-roster,contact,hrmregister,read,schema interface_ref（rpc 名直接命中）,
+5,query_detail_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+6,get_digital_employee_detail,dingtalk-tag manage detail,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+7,batch_ding_decrypt_messages,chat crypto decrypt,chat message list / list-all / search-advanced（内嵌自动批量解密）；chat +messages-list；chat +chat-messages；chat +search-msg；chat +at-me,chat,im,write(解密取明文),代码调用点回溯（callMCP* 字面量）,单条显式解密也复用该 batch rpc；显式 decrypt 不回查策略
+8,get_report_columns_value,attendance report query-data,attendance +query-report-data,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+9,init_conversation_file_upload,chat conversation-file upload；chat message send --file；chat message send-by-bot --file,chat +messages-send --file,chat,im,write,代码调用点回溯（callMCP* 字面量）,三步复合上传第 1 步（init→HTTP PUT→commit），与 commit_conversation_file_upload 永远成对；无各自独立指令
+10,list_comments,aitable comment list；doc comment list；drive comment list-v2；markdown comment list,doc +comment-list；doc +inspect,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+11,commit_conversation_file_upload,chat conversation-file upload；chat message send --file；chat message send-by-bot --file,chat +messages-send --file,chat,im,write,代码调用点回溯（callMCP* 字面量）,三步复合上传第 3 步，同上
+12,upload_media,oa approval image upload；chat emotion favorite --file-path,,oa/chat,dingtalk-file,write,代码调用点回溯（callMCP* 字面量）,图片上传原语；OA 审批图片与个人收藏表情本地图片两处入口
+13,query_org_apply_list,contact org apply-list,,contact,contact,write,schema interface_ref（rpc 名直接命中）,
+14,list_report_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+15,query_children_in_org,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+16,query_process_efficiency_metric,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+17,record_upsert,aitable record upsert,,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+18,query_trend_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+19,get_mailbox_profile,mail mailbox profile,,mail,mail,read,代码调用点回溯（callMCP* 字面量）,
+20,list_notice_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+21,get_card_list,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+22,get_checkin_record,attendance checkin records,attendance +get-checkin-record,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,外勤签到记录，非考勤打卡
+23,get_app_widget,aitable app widget get,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+24,get_workflow,aitable workflow get,aitable +workflow-deploy；aitable +workflow-get,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+25,get_record_write_result,aitable +record-write-result,aitable +record-batch-create / +record-batch-update / +record-upsert（写后核对步）；aitable +build-plan / +build-plan-verify（verify 步）,aitable,aitable,read,代码调用点回溯（callMCP* 字面量）,写后只读核对工具；独立入口为 +record-write-result
+26,query_school_family_task_list,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+27,get_class_detail,attendance class get,attendance +get-class,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,此处 class 为考勤班次，非教育班级
+28,get_mcp_server_url,mcp url get,,mcp,,read,代码调用点回溯（callMCP* 字面量）,
+29,update_a2ui_card,chat message update-a2ui-card,,chat,im,write,schema interface_ref（rpc 名直接命中）,
+30,get_group_detail,attendance group get,attendance +get-group,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,考勤组全量信息
+31,get_cell_doc,aitable base get-primary-doc-id；aitable record primary-doc-get,aitable +base-get-primary-doc-id；aitable +record-primary-doc-get,aitable,aitable,read,代码调用点回溯（callMCP* 字面量）,兼容回退旧名 get_base_primary_doc_id
+32,query_user_roles_in_org,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+33,get_ai_message_summary_list,—（未找到对应指令）,,IM/群与 AI 摘要,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+34,calculate_approve_duration,attendance +calculate-approve-duration,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,仅 shortcut 入口
+35,list_unfinished_homework,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+36,query_multi_user_sub_tasks,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+37,get_org_class_list,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+38,query_student_homework_detail,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+39,create_and_send_a2ui_card,chat message send-a2ui-card,,chat,im,write,schema interface_ref（rpc 名直接命中）,
+40,match_plans_for_supply,attendance approve supply-plans,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+41,get_card_finish_info,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+42,list_homework_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+43,favorite_personal_emotion,chat emotion favorite,本地图片走 --file-path 时前置 upload_media,chat,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,--file-path 传本地图片时先经 dingtalk-file/upload_media 上传
+44,list_digital_employees,dingtalk-tag manage list,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+45,query_detail_by_class,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+46,list_report_by_teacher,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+47,get_edu_org_type,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+48,get_school_periods,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+49,get_leave_balance_quota,attendance vacation balance,attendance +get-leave-balance,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+50,update_form_field_hidden,aitable form field hide,aitable +form-field-hide；aitable +form-questions-remove,aitable,aitable-helper,write,代码调用点回溯（callMCP* 字面量）,
+51,get_card_ranking,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+52,create_workflow,aitable workflow create,aitable +workflow-deploy（create 分支）,aitable,aitable,write,代码调用点回溯（callMCP* 字面量）,
+53,update_form_field,aitable form field update,aitable +form-field-update,aitable,aitable-helper,write,代码调用点回溯（callMCP* 字面量）,
+54,query_minutes_by_tag_id,minutes tag query,,minutes,minutes,read,schema interface_ref（rpc 名直接命中）,
+55,get_ai_field_task_status,aitable field task-status,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+56,list_form_fields,aitable form field list,aitable +form-field-list,aitable,aitable-helper,read,代码调用点回溯（callMCP* 字面量）,
+57,update_workflow,aitable workflow update,aitable +workflow-deploy（update 分支）,aitable,aitable,write,代码调用点回溯（callMCP* 字面量）,
+58,check_supply_qualification,attendance approve supply-check,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+59,get_school_structure,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+60,query_class_circle_posts,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+61,get_class_conversation_id,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+62,list_authorized_roster_fields,contact user profile fields,contact +list-roster-fields,contact,hrmregister,read,schema interface_ref（rpc 名直接命中）,
+63,enable_workflow,aitable workflow enable,aitable +workflow-deploy；aitable +workflow-enable,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+64,query_classes_student_info,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+65,query_dismission_employee_list,contact user dismission search,,contact,hrmregister,read,schema interface_ref（rpc 名直接命中）,
+66,get_thread,mail thread get,,mail,mail,read,schema interface_ref（rpc 名直接命中）,
+67,list_diploma_by_student,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+68,list_page_widgets,aitable app widget list,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+69,query_notice_confirm_status,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+70,create_comment,aitable comment create；doc comment create；drive comment create-v2,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+71,get_leave_time_by_leave_names,attendance report query-leave,attendance +query-report-leave,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+72,pat.batch_plan,pat chmod,,pat,pat,write,代码调用点回溯（callMCP* 字面量）,chmod 流程内部的批量授权计划步骤，非独立指令
+73,get_share_form_config,aitable form share get；aitable form share url,aitable +form-share-get,aitable,aitable-helper,read,代码调用点回溯（callMCP* 字面量）,
+74,create_upload_session,minutes upload create；minutes upload create-and-notify,,minutes,minutes,write,schema interface_ref（rpc 名直接命中）,
+75,search_market_mcps,mcp market search,,mcp,,read,代码调用点回溯（callMCP* 字面量）,
+76,query_at_approve_template,attendance approve templates,attendance +get-approve-template,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+77,query_self_setting,attendance selfsetting get,attendance +get-self-setting,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+78,statistics_school,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+79,list_roles,aitable advperm role-list,aitable +role-list,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+80,list_field_groups,aitable field-group list,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+81,send_draft,mail draft send,,mail,mail,write,schema interface_ref（rpc 名直接命中）,
+82,get_report,—（未找到对应指令）,,考勤/日程疑似,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+83,query_student_card_records,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+84,get_report_columns,attendance report columns,attendance +list-report-columns,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+85,query_class_by_guardian_name,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+86,get_cell_height_of_view,aitable view get row-height,aitable +view-get-row-height,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+87,get_frozen_columns_of_view,aitable view get frozen-cols,aitable +view-get-frozen-cols,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+88,get_view_lock_status,aitable view get lock,aitable +view-get-lock,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+89,list_pending_approvals,oa approval list-pending,,oa,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,市场名；实际发出 rpc 为 get_todo_tasks；实际 rpc: get_todo_tasks
+90,oa_ding_user,oa approval ding-info,,oa,oa,read,代码调用点回溯（callMCP* 字面量）,返回被催办人 userId，供 ding message send 串联
+91,query_student_circle_posts,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+92,get_complex_overtime_setting,attendance +get-complex-overtime-setting,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,仅 shortcut 入口
+93,user_ownness_update,contact user update-ownness,,contact,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+94,get_adjustment_rule_detail,attendance adjustment get,attendance +get-adjustment-rule,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+95,get_hidden_fields_of_view,aitable view get hidden-fields,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+96,get_email_by_internet_message_id,mail message verify,,mail,mail,read,代码调用点回溯（callMCP* 字面量）,
+97,query_class_teachers,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+98,run_ai_field,aitable field run-ai,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+99,query_week,—（未找到对应指令）,,考勤/日程疑似,,,全仓 grep 无字面量命中（含 schema 身份名）,未命中；calendar +week 走日程列表接口而非该 rpc
+100,list_my_sign_tasks,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+101,get_dws_auth_code,dingtalk-tag manage login,,dingtalk-tag,deap-dev,read(高敏感),代码调用点回溯（callMCP* 字面量）,login 内部申请临时 AuthCode 步骤，不输出凭证
+102,bind_local_agent,dingtalk-tag connect,,dingtalk-tag,deap-dev,write,代码调用点回溯（callMCP* 字面量）,"代码以 action+""_local_agent"" 拼接（bind/unbind/rebind）；connect 建立服务端设备绑定"
+103,query_all_task,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+104,get_user_role_in_class,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+105,listBoundChildren,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+106,queryContractDetails,contract record get（别名 detail）,,contract,contract,read,代码调用点回溯（callMCP* 字面量）,
+107,edit_message,chat message edit,chat +messages-edit,chat,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+108,query_teacher_classes,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+109,self_user_profile_update,contact user update-self,,contact,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+110,get_sheet_revision,sheet revision-get,,sheet,sheet,read,schema interface_ref（rpc 名直接命中）,
+111,get_task_detail,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,未命中；todo task get 实际发 get_todo_detail，疑似名称漂移（待核实）
+112,query_pre_entry_by_name_mobile,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+113,query_de_run_status,dingtalk-tag run run-status,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+114,list_ding_receiver_status,ding message receiver-status,ding +receiver-status,ding,im,read,代码调用点回溯（callMCP* 字面量）,
+115,query_class_homework_detail,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+116,query_de_trace,dingtalk-tag run trace,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+117,create_field_group,aitable field-group create,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+118,get_leave_balance_records_v2,attendance vacation records,attendance +get-leave-records,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+119,query_empty_records,aitable record query-empty,aitable +record-query-empty,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+120,query_publish_task,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+121,get_role,aitable advperm role-get,aitable +role-get,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+122,disable_workflow,aitable workflow disable,aitable +workflow-deploy；aitable +workflow-disable,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+123,get_homework_content_detail,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+124,query_user_roles,aitable advperm role-query-user,aitable +role-query-user,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+125,get_cell_infos,sheet range read,sheet +read,sheet,sheet,read,代码调用点回溯（callMCP* 字面量）,unpinned remote adapter，schema 不 pin rpc 名
+126,list_nsheet_nodes,aitable section list-nodes,aitable +section-list-nodes,aitable,aitable-helper,read,schema interface_ref（rpc 名直接命中）,
+127,get_app_page,aitable app page get,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+128,list_employee_data_sources,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+129,list_notice_by_teacher,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+130,query_patriarch_in_org,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+131,batch_query_group_chat_settings,chat group user-settings query,,chat,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,
+132,get_homework,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+133,update_share_form,aitable form share update,aitable +form-share-update,aitable,aitable-helper,write,代码调用点回溯（callMCP* 字面量）,
+134,get_interview_detail,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+135,get_notice,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+136,get_sheet,sheet info,,sheet,sheet,read,schema interface_ref（rpc 名直接命中）,
+137,listAccountInfo,contract account list,,contract,contract,read,代码调用点回溯（callMCP* 字面量）,
+138,list_app_pages,aitable app page list,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+139,list_builtin_ai_field_plugins,aitable field ai-plugins,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+140,search_task_ids_by_tql,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+141,create_app_widget,aitable app widget create,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+142,get_dashboard_widget_templates,aitable chart templates,,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+143,get_user_id_by_dingtalk_id,contact user get-by-dingtalk-id,,contact,contact,read,schema interface_ref（rpc 名直接命中）,
+144,context_set_metadata_get,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+145,create_form_view,aitable form create,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+146,list_conv_categories_by_conv,chat category list-by-conv,,chat,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,
+147,move_nsheet_node,aitable section move-node,aitable +section-move-node,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+148,patch_role,aitable advperm role-update,aitable +role-update,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+149,query_submit_statistics,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+150,update_field_group,aitable field-group update,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+151,list_context_set_ids,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+152,list_groups_by_conversation_ids,—（未找到对应指令）,,IM/群与 AI 摘要,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+153,send_ding_by_message,ding message send-by-message,,ding,im,write,代码调用点回溯（callMCP* 字面量）,
+154,update_form_info,aitable form update,aitable +form-update,aitable,aitable-helper,write,代码调用点回溯（callMCP* 字面量）,
+155,get_overtime_rule_detail,attendance overtime get,attendance +get-overtime-rule,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+156,list_system_templates,minutes template list-system,,minutes,minutes,read,schema interface_ref（rpc 名直接命中）,
+157,query_headmaster_by_className,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+158,contract_review_prepare_upload,—（未找到对应指令）,,智能合同审查,,,全仓 grep 无字面量命中（含 schema 身份名）,contract 主族已封装，审查（review）子族未封装
+159,create_charts,aitable chart batch-create,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+160,get_countdown_detail,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+161,list_homework_by_teacher,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+162,queryTravelOaTemplateList,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+163,set_cell_height_of_view,aitable view update row-height,aitable +view-set-row-height,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+164,autoSubmitApprovalProcess,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+165,context_wiki_tree,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+166,create_mail_rule,mail rule create,,mail,mail,write,代码调用点回溯（callMCP* 字面量）,
+167,get_card_user_statistic,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+168,get_inst_revert_activities,oa approval revert-activities,,oa,oa,read,代码调用点回溯（callMCP* 字面量）,退回前必调，获取可回退节点
+169,get_open_dingtalk_id,contact user get-open-dingtalk-id,,contact,contact,read,schema interface_ref（rpc 名直接命中）,
+170,get_range_as_csv,sheet csv-get；sheet export-csv,,sheet,sheet,read,schema interface_ref（rpc 名直接命中）,
+171,query_class_by_teacher_name,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+172,query_pending_terminations,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+173,update_app_widget,aitable app widget update,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+174,check_class_conversation_exists,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+175,context_item_list,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+176,context_item_progress,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+177,context_set_list,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+178,create_digital_employee,dingtalk-tag manage create,,dingtalk-tag,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+179,generateTurnSchedule,attendance schedule import,attendance +import-schedule,attendance,attendance-wukong,write,代码调用点回溯（callMCP* 字面量）,排班制考勤组导入排班
+180,get_employee_career,hrbrain profile career,hrbrain +profile-career,hrbrain,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,hrbrain shortcut 下游可用性标记 unavailable
+181,list_jobs,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,recruit 产品经 PR #1485 批准整体退役；原命令 recruit job list 已下线
+182,search_company,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+183,append_task,oa approval append-task,,oa,oa,write,代码调用点回溯（callMCP* 字面量）,审批加签
+184,assign_task_assignees,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+185,check_countdown_open,—（未找到对应指令）,,互动卡片/倒计时,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+186,context_set_permission_get,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+187,context_set_permission_grant,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+188,create_dingtalk_audio_talk_call,—（未找到对应指令）,,VoIP 通话,,,全仓 grep 无字面量命中（含 schema 身份名）,VoIP 音频通话发起未封装（event 侧仅监听通话邀请事件）
+189,get_app,aitable app get,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+190,get_class_conversation,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+191,get_profile_metadata,hrbrain profile metadata,hrbrain +profile-metadata,hrbrain,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,hrbrain shortcut 下游可用性标记 unavailable
+192,list_form_statistic_fields,—（未找到对应指令）,,AI 表格表单/主键文档,,,全仓 grep 无字面量命中（含 schema 身份名）,aitable form 族无统计字段封装
+193,list_form_views,aitable form list；aitable form get,aitable +form-list；aitable +form-get,aitable,aitable-helper,read,代码调用点回溯（callMCP* 字面量）,form get 拉全量后本地按 viewId 筛单条
+194,list_interviews,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+195,page_query_customer_list,—（未找到对应指令）,,客户/CRM,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+196,query_global_setting,attendance globalsetting get,attendance +get-global-setting,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+197,query_today,—（未找到对应指令）,,考勤/日程疑似,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+198,search_documents,doc search；wiki node search,doc +find-doc；doc +search；drive +search-docs,doc,doc,read,schema interface_ref（rpc 名直接命中）,
+199,search_employees,hrbrain search employees,hrbrain +search-employees；hrbrain +search-employees-structured,hrbrain,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,hrbrain shortcut 下游可用性标记 unavailable
+200,submit_form,aitable form submit,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+201,update_mail_rule,mail rule update,,mail,mail,write,代码调用点回溯（callMCP* 字面量）,
+202,update_task_remark,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+203,update_task_title,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+204,add_role_members,aitable advperm role-members-add,aitable +role-members-add,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+205,add_tags_to_minutes,minutes tag add,,minutes,minutes,write,schema interface_ref（rpc 名直接命中）,
+206,batch_update_message,mail message batch-update,,mail,mail,write,代码调用点回溯（callMCP* 字面量）,批量已读/加标签/移标签
+207,can_leave_check,attendance approve leave-check,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+208,context_graph_ask,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+209,context_set_create,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+210,context_sources_get,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+211,context_wiki_page_get,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+212,get_actual_work_hours_by_task_id,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+213,get_all_sheets,sheet list,sheet +list-sheets,sheet,sheet,read,schema interface_ref（rpc 名直接命中）,
+214,get_confirm_entry_form,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+215,get_leave_time,attendance approve leave-duration,,attendance,attendance-wukong,read,代码调用点回溯（callMCP* 字面量）,
+216,get_search_fields,hrbrain search fields,hrbrain +search-fields,hrbrain,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,hrbrain shortcut 下游可用性标记 unavailable
+217,is_in_class_group,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+218,list_business_types,—（未找到对应指令）,,OA 疑似,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+219,list_files,drive list,drive +list（另被 drive status/latest、+recycle-restore 内部复用）,drive,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,
+220,list_mail_rules,mail rule list,,mail,mail,read,代码调用点回溯（callMCP* 字面量）,
+221,list_projects,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+222,list_tags,mail tag list,mail +tag-list,mail,mail,read,schema interface_ref（rpc 名直接命中）,
+223,query_class_by_homework,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+224,query_diploma_statistics,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+225,query_records,aitable record get；aitable record query,aitable +find-record；aitable +record-upsert-by-key,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+226,save_self_setting,attendance selfsetting save,,attendance,attendance-wukong,write,代码调用点回溯（callMCP* 字面量）,
+227,search_category,—（未找到对应指令）,,其他,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+228,set_frozen_columns_of_view,aitable view update frozen-cols,aitable +view-set-frozen-cols,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+229,add_label,contact label create,,contact,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+230,add_project_members,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+231,adjust_mail_rule,mail rule adjust,,mail,mail,write,代码调用点回溯（callMCP* 字面量）,收信规则排序
+232,align_dashboard,aitable dashboard arrange,aitable +dashboard-arrange,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+233,check_class_group_exists,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+234,commit_todo_file_upload,todo task add-attachment,,todo,todo,write,代码调用点回溯（callMCP* 字面量）,三步复合上传第 3 步，与 init_todo_file_upload 成对；无独立指令
+235,context_set_permission_list,—（未找到对应指令）,,Context Set/知识上下文,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+236,contract_review_get_status,—（未找到对应指令）,,智能合同审查,,,全仓 grep 无字面量命中（含 schema 身份名）,contract 主族已封装，审查（review）子族未封装
+237,create_actual_work_hour_record,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+238,create_app_page,aitable app page create,,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,
+239,create_primary_doc,—（未找到对应指令）,,AI 表格表单/主键文档,,,全仓 grep 无字面量命中（含 schema 身份名）,未命中；aitable record primary-doc-create 实际发 create_cell_doc，疑似名称漂移（待核实）
+240,create_section,aitable section create,aitable +section-create,aitable,aitable-helper,write,schema interface_ref（rpc 名直接命中）,
+241,form.deploy_list,—（未找到对应指令）,,AI 表格表单/主键文档,,,全仓 grep 无字面量命中（含 schema 身份名）,aitable form 族无 deploy 封装
+242,get_class_same_name_students,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+243,get_college_dept_chain,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+244,get_college_overview_statistics,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+245,get_college_standard_structure,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+246,get_confirm_termination_form,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+247,get_document_info,doc info,doc +create；doc +inspect；drive +copy；drive +move；wiki +wiki-new-doc,doc,doc,read,schema interface_ref（rpc 名直接命中）,
+248,get_emp_step_infos,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+249,get_group_conversation_info,—（未找到对应指令）,,IM/群与 AI 摘要,,,全仓 grep 无字面量命中（含 schema 身份名）,chat group 族已封装，但该 rpc 未命中
+250,get_org_step_participate_status,—（未找到对应指令）,,组织大脑/入离职流程,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+251,get_project_member_list,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+252,get_project_task_types,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+253,get_recall_detail,mail sent-message recall-detail,,mail,mail,read,代码调用点回溯（callMCP* 字面量）,
+254,get_request_evidence,—（未找到对应指令）,,OA 疑似,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+255,get_tables,aitable table get；aitable table list,aitable +base-bootstrap；aitable +list-tables；aitable +table-get,aitable,aitable,read,schema interface_ref（rpc 名直接命中）,
+256,init_todo_file_upload,todo task add-attachment,,todo,todo,write,代码调用点回溯（callMCP* 字面量）,三步复合上传第 1 步，同上
+257,join_group_by_invite_url,chat group join-by-invite-url,,chat,im,write,schema interface_ref（rpc 名直接命中）,
+258,list_custom_templates,minutes template list-custom,,minutes,minutes,read,schema interface_ref（rpc 名直接命中）,
+259,list_diploma_by_teacher,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+260,list_org_task_priorities,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+261,list_process_efficiency_metrics,—（未找到对应指令）,,OA 审批扩展,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+262,list_skills,dingtalk-tag capability skill list,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+263,list_team_invite,contact org invite-list,,contact,contact,read,schema interface_ref（rpc 名直接命中）,
+264,list_user_mail_contacts,mail contact list,mail +contact-list,mail,mail,read,schema interface_ref（rpc 名直接命中）,
+265,query_digital_account,—（未找到对应指令）,,数字员工,,,全仓 grep 无字面量命中（含 schema 身份名）,dingtalk-tag manage 族已封装，但该 rpc 未命中
+266,query_diploma_detail,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+267,query_profile_data,hrbrain profile query,hrbrain +query-profile,hrbrain,,read,schema 身份名（清单名=工具身份名，非 rpc 名）,hrbrain shortcut 下游可用性标记 unavailable
+268,query_skill,dingtalk-tag capability skill query,,dingtalk-tag,deap-dev,read,schema interface_ref（rpc 名直接命中）,
+269,query_student_diploma_detail,—（未找到对应指令）,,教育/家校,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+270,recall_sent_message,mail sent-message recall,,mail,mail,write,代码调用点回溯（callMCP* 字面量）,仅支持撤回同组织未读邮件
+271,search_candidates,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+272,search_company_talents,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+273,search_personal_talents,—（未找到对应指令）,,招聘（recruit 已退役）,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+274,search_project_workflow_status,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+275,send_personal_emotion,chat emotion send,,chat,,write,schema 身份名（清单名=工具身份名，非 rpc 名）,
+276,update_actual_work_hour_record,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+277,update_leave_balance,attendance vacation save-balance,attendance +save-leave-balance,attendance,attendance-wukong,write,代码调用点回溯（callMCP* 字面量）,SET 覆盖写入，非累加
+278,update_project_info,—（未找到对应指令）,,项目/任务协作,,,全仓 grep 无字面量命中（含 schema 身份名）,当前 CLI 未封装该工具
+279,update_role_members,aitable advperm role-members-update,aitable +role-members-update,aitable,aitable,write,schema interface_ref（rpc 名直接命中）,

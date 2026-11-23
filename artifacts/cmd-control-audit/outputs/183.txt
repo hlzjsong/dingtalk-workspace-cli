@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "cannot read file test_upload.txt: stat test_upload.txt: no such file or directory"
+  }
+}

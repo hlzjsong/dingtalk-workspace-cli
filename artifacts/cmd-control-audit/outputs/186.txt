@@ -1,0 +1,9 @@
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "internal",
+    "exit_code": 5,
+    "message": "读取上传文件失败: lstat /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/test_upload.txt: no such file or directory"
+  }
+}

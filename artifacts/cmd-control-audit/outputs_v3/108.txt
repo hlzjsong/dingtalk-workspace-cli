@@ -1,0 +1,10 @@
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "COMMENT_FORBIDDEN",
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"COMMENT_FORBIDDEN\",\"details\":{},\"message\":\"No permission for this comment operation\",\"retryable\":false,\"traceId\":null,\"type\":\"AUTH_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"No permission for this comment operation\"}"
+  }
+}

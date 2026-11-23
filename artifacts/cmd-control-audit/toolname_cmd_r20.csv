@@ -1,0 +1,149 @@
+toolName,dws指令,服务,形态,备注
+add_project_members,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+adjust_mail_rule,mail rule adjust,mail,直接指令(Schema排除),调整收信规则排序/启用
+append_task,oa approval append-task,oa,直接指令(Schema排除),审批任务加签
+assign_task_assignees,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+autoSubmitApprovalProcess,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+batch_update_message,mail message batch-update,mail,直接指令(Schema排除),批量更新邮件(已读/标签等)
+bind_local_agent,dingtalk-tag connect,deap-dev,命令内部步骤,设备绑定写请求，runner 禁重试；unbind/rebind 同族
+check_class_conversation_exists,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+check_class_group_exists,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+check_countdown_open,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+commit_todo_file_upload,todo task add-attachment,todo,命令内部步骤,附件三步上传第3步(提交)；主 rpc add_todo_attachment
+context_graph_ask,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_item_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_item_progress,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_create,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_metadata_get,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_permission_get,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_permission_grant,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_set_permission_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_sources_get,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_wiki_page_get,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+context_wiki_tree,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+contract_review_get_status,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+contract_review_prepare_upload,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+create_actual_work_hour_record,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+create_dingtalk_audio_talk_call,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+create_mail_rule,mail rule create,mail,直接指令(Schema排除),创建收信规则
+create_primary_doc,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+form.deploy_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_actual_work_hours_by_task_id,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_ai_message_summary_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_card_finish_info,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_card_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_card_ranking,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_card_user_statistic,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_class_conversation,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_class_conversation_id,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_class_same_name_students,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_college_dept_chain,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_college_overview_statistics,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_college_standard_structure,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_confirm_entry_form,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_confirm_termination_form,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_countdown_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_dws_auth_code,dingtalk-tag manage login,deap-dev,命令内部步骤,内部申请临时 AuthCode 换票，不对外输出
+get_edu_org_type,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_email_by_internet_message_id,mail message verify,mail,直接指令(Schema排除),按互联网 Message-ID 校验/定位邮件
+get_emp_step_infos,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_group_conversation_info,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_homework,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_homework_content_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_inst_revert_activities,oa approval revert-activities,oa,直接指令(Schema排除),查询审批实例可退回节点
+get_interview_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_mailbox_profile,mail mailbox profile,mail,直接指令(Schema排除),查询邮箱账号资料
+get_mcp_server_url,mcp url get,mcp,直接指令,按市场 mcpId 取 Streamable HTTP URL
+get_message_crypto_policy,(无独立指令),im,内部自动触发,chat message list/search、chat +messages-list/+chat-search 等读路径按加解密策略自动查询；显式 chat crypto decrypt 不查策略
+get_notice,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_org_class_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_org_step_participate_status,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_project_member_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_project_task_types,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_recall_detail,mail sent-message recall-detail,mail,直接指令(Schema排除),查询已发送邮件撤回详情
+get_report,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_request_evidence,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_school_periods,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_school_structure,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_task_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_user_role_in_class,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+get_user_todos,todo task list --query-all,todo,旗标变体,默认发 get_user_todos_in_current_org；显式 --query-all 才发 get_user_todos
+init_todo_file_upload,todo task add-attachment,todo,命令内部步骤,附件三步上传第1步(初始化)
+is_in_class_group,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+listBoundChildren,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_business_types,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_context_set_ids,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_diploma_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_diploma_by_teacher,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_employee_data_sources,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_form_statistic_fields,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_groups_by_conversation_ids,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_homework_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_homework_by_teacher,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_interviews,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_jobs,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_mail_rules,mail rule list,mail,直接指令(Schema排除),列出收信规则
+list_my_sign_tasks,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_notice_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_notice_by_teacher,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_org_task_priorities,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_pending_approvals,oa approval list-pending,oa,直接指令(身份名),schema 身份名=list_pending_approvals，实际发 get_todo_tasks；等价 shortcut oa +pending
+list_process_efficiency_metrics,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_projects,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_report_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_report_by_teacher,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+list_unfinished_homework,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+oa_ding_user,oa approval ding-info,oa,直接指令(Schema排除),查询审批 DING 提醒信息
+page_query_customer_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+pat.batch_plan,pat chmod,pat,命令内部步骤,预览/计划阶段 rpc；正式授权发 pat.batch_grant
+queryTravelOaTemplateList,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_all_task,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_children_in_org,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_by_guardian_name,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_by_homework,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_by_teacher_name,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_circle_posts,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_homework_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_class_teachers,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_classes_student_info,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_detail_by_class,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_detail_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_digital_account,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_diploma_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_diploma_statistics,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_headmaster_by_className,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_multi_user_sub_tasks,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_notice_confirm_status,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_patriarch_in_org,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_pending_terminations,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_pre_entry_by_name_mobile,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_process_efficiency_metric,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_publish_task,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_school_family_task_list,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_student_card_records,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_student_circle_posts,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_student_diploma_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_student_homework_detail,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_submit_statistics,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_teacher_classes,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_today,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_trend_by_student,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_user_roles_in_org,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+query_week,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+recall_sent_message,mail sent-message recall,mail,直接指令(Schema排除),撤回已发送邮件
+search_candidates,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_category,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_company,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_company_talents,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_market_mcps,mcp market search,mcp,直接指令,按关键词搜索 MCP 市场
+search_personal_talents,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_project_workflow_status,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+search_task_ids_by_tql,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+statistics_school,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+update_actual_work_hour_record,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+update_mail_rule,mail rule update,mail,直接指令(Schema排除),更新收信规则
+update_project_info,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+update_task_remark,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+update_task_title,(未封装),,无对应指令,internal/pkg 无 rpc 字面量，schema 无同名/改名封装
+upload_media,oa approval image upload / chat message send / chat +messages-send / chat emotion favorite --file-path,dingtalk-file,多命令复用,通用图片上传原语：OA审批图片、chat markdown 本地图片、个人收藏表情本地文件

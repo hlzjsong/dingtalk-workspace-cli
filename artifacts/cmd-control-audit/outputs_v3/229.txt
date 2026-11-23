@@ -1,0 +1,9 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "categoryId": 1795056645107
+  },
+  "success": true
+}

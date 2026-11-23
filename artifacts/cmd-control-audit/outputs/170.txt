@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "flag --file-size is required and must be a positive integer"
+  }
+}

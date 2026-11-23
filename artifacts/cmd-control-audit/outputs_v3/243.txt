@@ -1,0 +1,9 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "freeBenefitRestEnough": false
+  },
+  "success": true
+}

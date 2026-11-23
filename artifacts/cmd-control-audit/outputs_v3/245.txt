@@ -1,0 +1,11 @@
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "currentPage": 1,
+    "data": [],
+    "totalCount": 0
+  },
+  "success": true
+}

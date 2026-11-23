@@ -1,0 +1,2174 @@
+{
+ "resolved": {
+  "favorite_personal_emotion": [
+   {
+    "cli_path": "chat emotion favorite",
+    "product": "chat",
+    "effect": "write",
+    "summary": "新增当前用户的个人收藏表情，支持已有 mediaId 或本地图片文件",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "chat emotion favorite",
+    "product": "chat",
+    "effect": "write",
+    "summary": "新增当前用户的个人收藏表情，支持已有 mediaId 或本地图片文件",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "list_pending_approvals": [
+   {
+    "cli_path": "oa approval list-pending",
+    "product": "oa",
+    "effect": "read",
+    "summary": "查询当前登录用户待处理的审批任务列表",
+    "rpc": "get_todo_tasks",
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "oa approval list-pending",
+    "product": "oa",
+    "effect": "read",
+    "summary": "查询当前登录用户待处理的审批任务列表",
+    "rpc": "get_todo_tasks",
+    "source": "schema_identity_name"
+   }
+  ],
+  "user_ownness_update": [
+   {
+    "cli_path": "contact user update-ownness",
+    "product": "contact",
+    "effect": "write",
+    "summary": "更新指定用户的个人状态文本（如「居家办公中」）",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "contact user update-ownness",
+    "product": "contact",
+    "effect": "write",
+    "summary": "更新指定用户的个人状态文本（如「居家办公中」）",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "edit_message": [
+   {
+    "cli_path": "chat message edit",
+    "product": "chat",
+    "effect": "write",
+    "summary": "编辑当前用户已发送消息的 Markdown 内容",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "chat message edit",
+    "product": "chat",
+    "effect": "write",
+    "summary": "编辑当前用户已发送消息的 Markdown 内容",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "self_user_profile_update": [
+   {
+    "cli_path": "contact user update-self",
+    "product": "contact",
+    "effect": "write",
+    "summary": "更新当前登录用户自己的昵称或头像",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "contact user update-self",
+    "product": "contact",
+    "effect": "write",
+    "summary": "更新当前登录用户自己的昵称或头像",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "batch_query_group_chat_settings": [
+   {
+    "cli_path": "chat group user-settings query",
+    "product": "chat",
+    "effect": "read",
+    "summary": "批量查询当前用户自己的群会话设置（置顶/免打扰/群昵称/群备注）",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "chat group user-settings query",
+    "product": "chat",
+    "effect": "read",
+    "summary": "批量查询当前用户自己的群会话设置（置顶/免打扰/群昵称/群备注）",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "list_conv_categories_by_conv": [
+   {
+    "cli_path": "chat category list-by-conv",
+    "product": "chat",
+    "effect": "read",
+    "summary": "查询指定会话所属的自定义会话分组",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "chat category list-by-conv",
+    "product": "chat",
+    "effect": "read",
+    "summary": "查询指定会话所属的自定义会话分组",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "create_digital_employee": [
+   {
+    "cli_path": "dingtalk-tag manage create",
+    "product": "dingtalk-tag",
+    "effect": "write",
+    "summary": "创建新的草稿态 DEAP 数字员工",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "dingtalk-tag manage create",
+    "product": "dingtalk-tag",
+    "effect": "write",
+    "summary": "创建新的草稿态 DEAP 数字员工",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "get_employee_career": [
+   {
+    "cli_path": "hrbrain profile career",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "查询员工在公司内的职业历程",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "hrbrain profile career",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "查询员工在公司内的职业历程",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "get_profile_metadata": [
+   {
+    "cli_path": "hrbrain profile metadata",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "查询员工档案元数据结构，用于构造档案数据查询参数",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "hrbrain profile metadata",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "查询员工档案元数据结构，用于构造档案数据查询参数",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "search_employees": [
+   {
+    "cli_path": "hrbrain search employees",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "按关键词、部门、职务、职级、人才池等条件搜索员工",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "hrbrain search employees",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "按关键词、部门、职务、职级、人才池等条件搜索员工",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "get_search_fields": [
+   {
+    "cli_path": "hrbrain search fields",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "获取当前操作人有权限使用的高级搜索字段与操作符列表",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "hrbrain search fields",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "获取当前操作人有权限使用的高级搜索字段与操作符列表",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "list_files": [
+   {
+    "cli_path": "drive list",
+    "product": "drive",
+    "effect": "read",
+    "summary": "获取文件/文件夹列表",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "drive list",
+    "product": "drive",
+    "effect": "read",
+    "summary": "获取文件/文件夹列表",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "add_label": [
+   {
+    "cli_path": "contact label create",
+    "product": "contact",
+    "effect": "write",
+    "summary": "创建通讯录角色（标签）或角色组",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "contact label create",
+    "product": "contact",
+    "effect": "write",
+    "summary": "创建通讯录角色（标签）或角色组",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "query_profile_data": [
+   {
+    "cli_path": "hrbrain profile query",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "按模块批量查询员工档案数据",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "hrbrain profile query",
+    "product": "hrbrain",
+    "effect": "read",
+    "summary": "按模块批量查询员工档案数据",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ],
+  "send_personal_emotion": [
+   {
+    "cli_path": "chat emotion send",
+    "product": "chat",
+    "effect": "write",
+    "summary": "以当前用户身份发送个人收藏表情",
+    "rpc": null,
+    "source": "schema_identity_name"
+   },
+   {
+    "cli_path": "chat emotion send",
+    "product": "chat",
+    "effect": "write",
+    "summary": "以当前用户身份发送个人收藏表情",
+    "rpc": null,
+    "source": "schema_identity_name"
+   }
+  ]
+ },
+ "remaining": {
+  "get_message_crypto_policy": [
+   {
+    "site": "internal/msgcrypto/message/message.go:282",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "get_user_todos": [
+   {
+    "site": "internal/helpers/todo.go:300",
+    "back": [
+     [
+      "Use",
+      277,
+      "list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      317,
+      "todo task list"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/todo.go:1843",
+    "back": [
+     [
+      "CLIPath",
+      1715,
+      "todo tag create"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "batch_ding_decrypt_messages": [
+   {
+    "site": "internal/msgcrypto/message/message.go:181",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/msgcrypto/message/message.go:237",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "get_report_columns_value": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2367",
+    "back": [
+     [
+      "CLIPath",
+      2324,
+      "attendance +query-report-data"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2432,
+      "attendance +list-leave-types"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3558",
+    "back": [
+     [
+      "Use",
+      3522,
+      "query-data"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3578,
+      "attendance report query-data"
+     ]
+    ]
+   }
+  ],
+  "init_conversation_file_upload": [
+   {
+    "site": "internal/shortcut/chat/send_extensions.go:185",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/chat.go:3134",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "commit_conversation_file_upload": [
+   {
+    "site": "internal/shortcut/chat/send_extensions.go:185",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/chat.go:3154",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "upload_media": [
+   {
+    "site": "internal/helpers/image_upload.go:43",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/chat_personal_emotion.go:33",
+    "back": [],
+    "fwd": [
+     [
+      "CLIPath",
+      67,
+      "chat emotion list"
+     ]
+    ]
+   }
+  ],
+  "get_mailbox_profile": [
+   {
+    "site": "internal/helpers/mail.go:197",
+    "back": [
+     [
+      "Use",
+      175,
+      "profile"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      246,
+      "mail mailbox shared-with-me"
+     ]
+    ]
+   }
+  ],
+  "get_checkin_record": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2770",
+    "back": [
+     [
+      "CLIPath",
+      2706,
+      "attendance +get-checkin-record"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/attendance.go:4774",
+    "back": [
+     [
+      "Use",
+      4734,
+      "records"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      4795,
+      "attendance checkin records"
+     ]
+    ]
+   }
+  ],
+  "get_record_write_result": [
+   {
+    "site": "internal/shortcut/aitable/record_batch.go:266",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/build_plan.go:696",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/record_write_reconcile.go:40",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/record_write_reconcile.go:148",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/record_write_reconcile.go:195",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/record_write_reconcile.go:209",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "get_class_detail": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1382",
+    "back": [
+     [
+      "CLIPath",
+      1354,
+      "attendance +get-class"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1494,
+      "attendance +get-adjustment-rule"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1601",
+    "back": [
+     [
+      "Use",
+      1592,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1616,
+      "attendance class get"
+     ]
+    ]
+   }
+  ],
+  "get_mcp_server_url": [
+   {
+    "site": "internal/app/mcp_url_command.go:34",
+    "back": [],
+    "fwd": [
+     [
+      "CLIPath",
+      103,
+      "mcp url get"
+     ]
+    ]
+   }
+  ],
+  "get_group_detail": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1910",
+    "back": [
+     [
+      "CLIPath",
+      1801,
+      "attendance +search-group"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/attendance.go:2225",
+    "back": [
+     [
+      "Use",
+      2215,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2240,
+      "attendance group get"
+     ]
+    ]
+   }
+  ],
+  "get_cell_doc": [
+   {
+    "site": "internal/shortcut/aitable/primary_doc.go:67",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/aitable.go:373",
+    "back": [
+     [
+      "CLIPath",
+      334,
+      "aitable +base-get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      483,
+      "aitable +table-get"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:1536",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:2518",
+    "back": [
+     [
+      "Use",
+      2502,
+      "get-primary-doc-id"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2532,
+      "aitable base get-primary-doc-id"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:4721",
+    "back": [
+     [
+      "Use",
+      4707,
+      "primary-doc-get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      4735,
+      "aitable record primary-doc-get"
+     ]
+    ]
+   }
+  ],
+  "calculate_approve_duration": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:859",
+    "back": [
+     [
+      "CLIPath",
+      615,
+      "attendance +calculate-approve-duration"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      881,
+      "attendance +check-companion-schedules"
+     ]
+    ]
+   }
+  ],
+  "match_plans_for_supply": [
+   {
+    "site": "internal/helpers/attendance.go:1308",
+    "back": [
+     [
+      "Use",
+      1285,
+      "supply-plans"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1321,
+      "attendance approve supply-plans"
+     ]
+    ]
+   }
+  ],
+  "get_leave_balance_quota": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2478",
+    "back": [
+     [
+      "CLIPath",
+      2433,
+      "attendance +list-leave-types"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2501,
+      "attendance +get-leave-records"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3771",
+    "back": [
+     [
+      "Use",
+      3749,
+      "balance"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3786,
+      "attendance vacation balance"
+     ]
+    ]
+   }
+  ],
+  "update_form_field_hidden": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:2005",
+    "back": [
+     [
+      "CLIPath",
+      1924,
+      "aitable +form-field-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2033,
+      "aitable +form-share-get"
+     ]
+    ]
+   },
+   {
+    "site": "internal/shortcut/aitable/parity_form.go:113",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:6979",
+    "back": [
+     [
+      "Use",
+      6960,
+      "hide"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6998,
+      "aitable form field hide"
+     ]
+    ]
+   }
+  ],
+  "create_workflow": [
+   {
+    "site": "internal/shortcut/aitable/workflow_deploy.go:56",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:7390",
+    "back": [
+     [
+      "Use",
+      7359,
+      "create"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      7404,
+      "aitable workflow create"
+     ]
+    ]
+   }
+  ],
+  "update_form_field": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:1984",
+    "back": [
+     [
+      "CLIPath",
+      1924,
+      "aitable +form-field-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2033,
+      "aitable +form-share-get"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:6935",
+    "back": [
+     [
+      "Use",
+      6905,
+      "update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6945,
+      "aitable form field update"
+     ]
+    ]
+   }
+  ],
+  "list_form_fields": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:1946",
+    "back": [
+     [
+      "CLIPath",
+      1924,
+      "aitable +form-field-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2033,
+      "aitable +form-share-get"
+     ]
+    ]
+   },
+   {
+    "site": "internal/shortcut/aitable/parity_form.go:187",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:1558",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:6876",
+    "back": [
+     [
+      "Use",
+      6862,
+      "list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6890,
+      "aitable form field list"
+     ]
+    ]
+   }
+  ],
+  "update_workflow": [
+   {
+    "site": "internal/shortcut/aitable/workflow_deploy.go:59",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:7487",
+    "back": [
+     [
+      "Use",
+      7457,
+      "update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      7498,
+      "aitable workflow update"
+     ]
+    ]
+   }
+  ],
+  "check_supply_qualification": [
+   {
+    "site": "internal/helpers/attendance.go:1377",
+    "back": [
+     [
+      "Use",
+      1356,
+      "supply-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1404,
+      "attendance approve supply-check"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1379",
+    "back": [
+     [
+      "Use",
+      1356,
+      "supply-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1404,
+      "attendance approve supply-check"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1391",
+    "back": [
+     [
+      "Use",
+      1356,
+      "supply-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1404,
+      "attendance approve supply-check"
+     ]
+    ]
+   }
+  ],
+  "get_leave_time_by_leave_names": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2402",
+    "back": [
+     [
+      "CLIPath",
+      2324,
+      "attendance +query-report-data"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2432,
+      "attendance +list-leave-types"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3637",
+    "back": [
+     [
+      "Use",
+      3605,
+      "query-leave"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3657,
+      "attendance report query-leave"
+     ]
+    ]
+   }
+  ],
+  "pat.batch_plan": [
+   {
+    "site": "internal/pat/chmod.go:200",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "get_share_form_config": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:2057",
+    "back": [
+     [
+      "CLIPath",
+      2034,
+      "aitable +form-share-get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2083,
+      "aitable +form-share-update"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:1553",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:6488",
+    "back": [
+     [
+      "Use",
+      6473,
+      "url"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6506,
+      "aitable form share url"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:6493",
+    "back": [
+     [
+      "Use",
+      6473,
+      "url"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6506,
+      "aitable form share url"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:6494",
+    "back": [
+     [
+      "Use",
+      6473,
+      "url"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6506,
+      "aitable form share url"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:7027",
+    "back": [
+     [
+      "Use",
+      7013,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      7046,
+      "aitable form share get"
+     ]
+    ]
+   }
+  ],
+  "search_market_mcps": [
+   {
+    "site": "internal/app/mcp_market_command.go:33",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/app/mcp_market_command.go:262",
+    "back": [
+     [
+      "Use",
+      64,
+      "search"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "query_at_approve_template": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:588",
+    "back": [
+     [
+      "CLIPath",
+      555,
+      "attendance +get-approve-template"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      614,
+      "attendance +calculate-approve-duration"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:987",
+    "back": [
+     [
+      "Use",
+      963,
+      "templates"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1002,
+      "attendance approve templates"
+     ]
+    ]
+   }
+  ],
+  "query_self_setting": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2205",
+    "back": [
+     [
+      "CLIPath",
+      2175,
+      "attendance +get-self-setting"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2323,
+      "attendance +query-report-data"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3138",
+    "back": [
+     [
+      "Use",
+      3047,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3153,
+      "attendance selfsetting get"
+     ]
+    ]
+   }
+  ],
+  "get_report_columns": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2302",
+    "back": [
+     [
+      "CLIPath",
+      2175,
+      "attendance +get-self-setting"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2323,
+      "attendance +query-report-data"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3485",
+    "back": [
+     [
+      "Use",
+      3479,
+      "columns"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3498,
+      "attendance report columns"
+     ]
+    ]
+   }
+  ],
+  "oa_ding_user": [
+   {
+    "site": "internal/helpers/oa.go:1857",
+    "back": [
+     [
+      "Use",
+      1848,
+      "ding-info"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1886,
+      "oa approval list-executed"
+     ]
+    ]
+   }
+  ],
+  "get_complex_overtime_setting": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1053",
+    "back": [
+     [
+      "CLIPath",
+      1004,
+      "attendance +get-complex-overtime-setting"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1079,
+      "attendance +get-schedule"
+     ]
+    ]
+   }
+  ],
+  "get_adjustment_rule_detail": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1515",
+    "back": [
+     [
+      "CLIPath",
+      1495,
+      "attendance +get-adjustment-rule"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1538,
+      "attendance +search-adjustment-rule"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1876",
+    "back": [
+     [
+      "Use",
+      1866,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1891,
+      "attendance adjustment get"
+     ]
+    ]
+   }
+  ],
+  "get_email_by_internet_message_id": [
+   {
+    "site": "internal/helpers/mail.go:1347",
+    "back": [
+     [
+      "Use",
+      1324,
+      "verify"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1412,
+      "mail message reply"
+     ]
+    ]
+   }
+  ],
+  "get_dws_auth_code": [
+   {
+    "site": "internal/helpers/deap_agent.go:29",
+    "back": [],
+    "fwd": [
+     [
+      "CLIPath",
+      192,
+      "dingtalk-tag manage login"
+     ]
+    ]
+   }
+  ],
+  "bind_local_agent": [
+   {
+    "site": "internal/app/runner.go:187",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "queryContractDetails": [
+   {
+    "site": "internal/helpers/contract.go:137",
+    "back": [
+     [
+      "Use",
+      125,
+      "get"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "list_ding_receiver_status": [
+   {
+    "site": "internal/shortcut/ding/ding.go:85",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/ding.go:328",
+    "back": [
+     [
+      "Use",
+      319,
+      "receiver-status"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "get_leave_balance_records_v2": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2562",
+    "back": [
+     [
+      "CLIPath",
+      2502,
+      "attendance +get-leave-records"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2705,
+      "attendance +get-checkin-record"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3841",
+    "back": [
+     [
+      "Use",
+      3815,
+      "records"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3856,
+      "attendance vacation records"
+     ]
+    ]
+   }
+  ],
+  "get_cell_infos": [
+   {
+    "site": "internal/shortcut/sheet/sheet.go:239",
+    "back": [
+     [
+      "CLIPath",
+      174,
+      "sheet +read"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/sheet/sheet.go:241",
+    "back": [
+     [
+      "CLIPath",
+      174,
+      "sheet +read"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/sheet_info.go:136",
+    "back": [],
+    "fwd": []
+   }
+  ],
+  "update_share_form": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:2192",
+    "back": [
+     [
+      "CLIPath",
+      2084,
+      "aitable +form-share-update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2387,
+      "aitable +dashboard-config-example"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:1526",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:7158",
+    "back": [
+     [
+      "Use",
+      7062,
+      "update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      7174,
+      "aitable form share update"
+     ]
+    ]
+   }
+  ],
+  "listAccountInfo": [
+   {
+    "site": "internal/helpers/contract.go:547",
+    "back": [
+     [
+      "Use",
+      490,
+      "list"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "send_ding_by_message": [
+   {
+    "site": "internal/helpers/ding.go:399",
+    "back": [
+     [
+      "Use",
+      370,
+      "send-by-message"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/ding.go:401",
+    "back": [
+     [
+      "Use",
+      370,
+      "send-by-message"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/ding.go:405",
+    "back": [
+     [
+      "Use",
+      370,
+      "send-by-message"
+     ]
+    ],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/ding.go:410",
+    "back": [
+     [
+      "Use",
+      370,
+      "send-by-message"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "update_form_info": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:1902",
+    "back": [
+     [
+      "CLIPath",
+      1762,
+      "aitable +form-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1923,
+      "aitable +form-field-list"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:6770",
+    "back": [
+     [
+      "Use",
+      6738,
+      "update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6781,
+      "aitable form update"
+     ]
+    ]
+   }
+  ],
+  "get_overtime_rule_detail": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1688",
+    "back": [
+     [
+      "CLIPath",
+      1660,
+      "attendance +get-overtime-rule"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1721,
+      "attendance +search-overtime-rule"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:2001",
+    "back": [
+     [
+      "Use",
+      1991,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2016,
+      "attendance overtime get"
+     ]
+    ]
+   }
+  ],
+  "create_mail_rule": [
+   {
+    "site": "internal/helpers/mail.go:3479",
+    "back": [
+     [
+      "Use",
+      3427,
+      "create"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "get_inst_revert_activities": [
+   {
+    "site": "internal/helpers/oa.go:2225",
+    "back": [
+     [
+      "Use",
+      2213,
+      "revert-activities"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2289,
+      "oa approval template list"
+     ]
+    ]
+   }
+  ],
+  "generateTurnSchedule": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:1183",
+    "back": [
+     [
+      "CLIPath",
+      1080,
+      "attendance +get-schedule"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1214,
+      "attendance +search-class"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:4344",
+    "back": [
+     [
+      "Use",
+      4282,
+      "import"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      4365,
+      "attendance schedule import"
+     ]
+    ]
+   }
+  ],
+  "append_task": [
+   {
+    "site": "internal/helpers/oa.go:2200",
+    "back": [
+     [
+      "Use",
+      2178,
+      "append-task"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2289,
+      "oa approval template list"
+     ]
+    ]
+   }
+  ],
+  "list_form_views": [
+   {
+    "site": "internal/shortcut/aitable/aitable.go:1783",
+    "back": [
+     [
+      "CLIPath",
+      1762,
+      "aitable +form-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1923,
+      "aitable +form-field-list"
+     ]
+    ]
+   },
+   {
+    "site": "internal/shortcut/aitable/aitable.go:1834",
+    "back": [
+     [
+      "CLIPath",
+      1762,
+      "aitable +form-list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1923,
+      "aitable +form-field-list"
+     ]
+    ]
+   },
+   {
+    "site": "internal/shortcut/aitable/parity_form.go:53",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/shortcut/aitable/parity_form.go:113",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:1559",
+    "back": [],
+    "fwd": []
+   },
+   {
+    "site": "internal/helpers/aitable.go:6534",
+    "back": [
+     [
+      "Use",
+      6522,
+      "list"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6547,
+      "aitable form list"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/aitable.go:6647",
+    "back": [
+     [
+      "Use",
+      6632,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      6679,
+      "aitable form get"
+     ]
+    ]
+   }
+  ],
+  "query_global_setting": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2282",
+    "back": [
+     [
+      "CLIPath",
+      2175,
+      "attendance +get-self-setting"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2323,
+      "attendance +query-report-data"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:3329",
+    "back": [
+     [
+      "Use",
+      3306,
+      "get"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3346,
+      "attendance globalsetting get"
+     ]
+    ]
+   }
+  ],
+  "update_mail_rule": [
+   {
+    "site": "internal/helpers/mail.go:3522",
+    "back": [
+     [
+      "Use",
+      3484,
+      "update"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "batch_update_message": [
+   {
+    "site": "internal/helpers/mail.go:1743",
+    "back": [
+     [
+      "Use",
+      1698,
+      "batch-update"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1871,
+      "mail draft create"
+     ]
+    ]
+   }
+  ],
+  "can_leave_check": [
+   {
+    "site": "internal/helpers/attendance.go:1218",
+    "back": [
+     [
+      "Use",
+      1174,
+      "leave-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1245,
+      "attendance approve leave-check"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1220",
+    "back": [
+     [
+      "Use",
+      1174,
+      "leave-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1245,
+      "attendance approve leave-check"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:1232",
+    "back": [
+     [
+      "Use",
+      1174,
+      "leave-check"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1245,
+      "attendance approve leave-check"
+     ]
+    ]
+   }
+  ],
+  "get_leave_time": [
+   {
+    "site": "internal/helpers/attendance.go:1124",
+    "back": [
+     [
+      "Use",
+      1098,
+      "leave-duration"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      1137,
+      "attendance approve leave-duration"
+     ]
+    ]
+   }
+  ],
+  "list_mail_rules": [
+   {
+    "site": "internal/helpers/mail.go:3420",
+    "back": [
+     [
+      "Use",
+      3405,
+      "list"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "save_self_setting": [
+   {
+    "site": "internal/helpers/attendance.go:3251",
+    "back": [
+     [
+      "Use",
+      3181,
+      "save"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3266,
+      "attendance selfsetting save"
+     ]
+    ]
+   }
+  ],
+  "adjust_mail_rule": [
+   {
+    "site": "internal/helpers/mail.go:3558",
+    "back": [
+     [
+      "Use",
+      3546,
+      "adjust"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      3748,
+      "mail calendar list"
+     ]
+    ]
+   }
+  ],
+  "commit_todo_file_upload": [
+   {
+    "site": "internal/helpers/todo.go:2054",
+    "back": [
+     [
+      "CLIPath",
+      1715,
+      "todo tag create"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "get_recall_detail": [
+   {
+    "site": "internal/helpers/mail.go:2508",
+    "back": [
+     [
+      "Use",
+      2485,
+      "recall-detail"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2582,
+      "mail draft send"
+     ]
+    ]
+   }
+  ],
+  "init_todo_file_upload": [
+   {
+    "site": "internal/helpers/todo.go:2035",
+    "back": [
+     [
+      "CLIPath",
+      1715,
+      "todo tag create"
+     ]
+    ],
+    "fwd": []
+   }
+  ],
+  "recall_sent_message": [
+   {
+    "site": "internal/helpers/mail.go:2476",
+    "back": [
+     [
+      "Use",
+      2455,
+      "recall"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2582,
+      "mail draft send"
+     ]
+    ]
+   }
+  ],
+  "update_leave_balance": [
+   {
+    "site": "internal/shortcut/attendance/attendance.go:2680",
+    "back": [
+     [
+      "CLIPath",
+      2502,
+      "attendance +get-leave-records"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      2705,
+      "attendance +get-checkin-record"
+     ]
+    ]
+   },
+   {
+    "site": "internal/helpers/attendance.go:4150",
+    "back": [
+     [
+      "Use",
+      4090,
+      "save-balance"
+     ]
+    ],
+    "fwd": [
+     [
+      "CLIPath",
+      4165,
+      "attendance vacation save-balance"
+     ]
+    ]
+   }
+  ]
+ },
+ "no_trace": [
+  "query_detail_by_student",
+  "list_report_by_student",
+  "query_children_in_org",
+  "query_process_efficiency_metric",
+  "query_trend_by_student",
+  "list_notice_by_student",
+  "get_card_list",
+  "query_school_family_task_list",
+  "query_user_roles_in_org",
+  "get_ai_message_summary_list",
+  "list_unfinished_homework",
+  "query_multi_user_sub_tasks",
+  "get_org_class_list",
+  "query_student_homework_detail",
+  "get_card_finish_info",
+  "list_homework_by_student",
+  "query_detail_by_class",
+  "list_report_by_teacher",
+  "get_edu_org_type",
+  "get_school_periods",
+  "get_card_ranking",
+  "get_school_structure",
+  "query_class_circle_posts",
+  "get_class_conversation_id",
+  "query_classes_student_info",
+  "list_diploma_by_student",
+  "query_notice_confirm_status",
+  "statistics_school",
+  "get_report",
+  "query_student_card_records",
+  "query_class_by_guardian_name",
+  "query_student_circle_posts",
+  "query_class_teachers",
+  "query_week",
+  "list_my_sign_tasks",
+  "query_all_task",
+  "get_user_role_in_class",
+  "listBoundChildren",
+  "query_teacher_classes",
+  "get_task_detail",
+  "query_pre_entry_by_name_mobile",
+  "query_class_homework_detail",
+  "query_publish_task",
+  "get_homework_content_detail",
+  "list_employee_data_sources",
+  "list_notice_by_teacher",
+  "query_patriarch_in_org",
+  "get_homework",
+  "get_interview_detail",
+  "get_notice",
+  "search_task_ids_by_tql",
+  "context_set_metadata_get",
+  "query_submit_statistics",
+  "list_context_set_ids",
+  "list_groups_by_conversation_ids",
+  "query_headmaster_by_className",
+  "contract_review_prepare_upload",
+  "get_countdown_detail",
+  "list_homework_by_teacher",
+  "queryTravelOaTemplateList",
+  "autoSubmitApprovalProcess",
+  "context_wiki_tree",
+  "get_card_user_statistic",
+  "query_class_by_teacher_name",
+  "query_pending_terminations",
+  "check_class_conversation_exists",
+  "context_item_list",
+  "context_item_progress",
+  "context_set_list",
+  "list_jobs",
+  "search_company",
+  "assign_task_assignees",
+  "check_countdown_open",
+  "context_set_permission_get",
+  "context_set_permission_grant",
+  "create_dingtalk_audio_talk_call",
+  "get_class_conversation",
+  "list_form_statistic_fields",
+  "list_interviews",
+  "page_query_customer_list",
+  "query_today",
+  "update_task_remark",
+  "update_task_title",
+  "context_graph_ask",
+  "context_set_create",
+  "context_sources_get",
+  "context_wiki_page_get",
+  "get_actual_work_hours_by_task_id",
+  "get_confirm_entry_form",
+  "is_in_class_group",
+  "list_business_types",
+  "list_projects",
+  "query_class_by_homework",
+  "query_diploma_statistics",
+  "search_category",
+  "add_project_members",
+  "check_class_group_exists",
+  "context_set_permission_list",
+  "contract_review_get_status",
+  "create_actual_work_hour_record",
+  "create_primary_doc",
+  "form.deploy_list",
+  "get_class_same_name_students",
+  "get_college_dept_chain",
+  "get_college_overview_statistics",
+  "get_college_standard_structure",
+  "get_confirm_termination_form",
+  "get_emp_step_infos",
+  "get_group_conversation_info",
+  "get_org_step_participate_status",
+  "get_project_member_list",
+  "get_project_task_types",
+  "get_request_evidence",
+  "list_diploma_by_teacher",
+  "list_org_task_priorities",
+  "list_process_efficiency_metrics",
+  "query_digital_account",
+  "query_diploma_detail",
+  "query_student_diploma_detail",
+  "search_candidates",
+  "search_company_talents",
+  "search_personal_talents",
+  "search_project_workflow_status",
+  "update_actual_work_hour_record",
+  "update_project_info"
+ ]
+}

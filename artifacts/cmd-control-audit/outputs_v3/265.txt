@@ -1,0 +1,46 @@
+{
+  "attempts": 0,
+  "complete": false,
+  "createStatus": "unknown",
+  "operation": "minutes.speaker_insights",
+  "recovery": {
+    "nextAction": "Resume reads with the same profile; never repeat create. Confirmation is still required.",
+    "nextCommand": [
+      "dws",
+      "minutes",
+      "+speaker-insights",
+      "--id",
+      "76327569643533303937333135345f34393339343438385f32",
+      "--resume",
+      "--timeout",
+      "180",
+      "--interval",
+      "3"
+    ],
+    "taskId": "",
+    "taskUuid": "76327569643533303937333135345f34393339343438385f32"
+  },
+  "retryable": false,
+  "stage": "create",
+  "state": "unsupported_shape",
+  "taskId": "",
+  "taskUuid": "76327569643533303937333135345f34393339343438385f32"
+}
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "BUSINESS_ERROR",
+    "server_key": "minutes",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。root.success当前值：false， 预期值：true，所有值：{\"success\":false,\"errorCode\":\"000\",\"errorMsg\":\"downstream submit empty\"} ",
+    "trace_id": "2103d0f017950566837383981e05b8"
+  }
+}

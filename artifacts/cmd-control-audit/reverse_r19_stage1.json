@@ -1,0 +1,1911 @@
+{
+ "matched": {
+  "get_user_id_by_open_dingtalk_id": [
+   {
+    "cli_path": "contact user get-by-open-dingtalk-id",
+    "product": "contact",
+    "service": "contact",
+    "effect": "read",
+    "summary": "根据开放钉钉号ID获取用户 userId"
+   }
+  ],
+  "get_authorized_emp_rosterInfo": [
+   {
+    "cli_path": "contact user profile get",
+    "product": "contact",
+    "service": "hrmregister",
+    "effect": "read",
+    "summary": "按字段 code 查询指定员工花名册字段值"
+   }
+  ],
+  "get_digital_employee_detail": [
+   {
+    "cli_path": "dingtalk-tag manage detail",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "按 agentUuid 查询数字员工草稿或已发布详情"
+   }
+  ],
+  "list_comments": [
+   {
+    "cli_path": "aitable comment list",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "分页查询一条 AI 表格记录的评论和回复。"
+   },
+   {
+    "cli_path": "doc comment list",
+    "product": "doc",
+    "service": "doc-comment",
+    "effect": "read",
+    "summary": "查询文档评论列表"
+   },
+   {
+    "cli_path": "drive comment list-v2",
+    "product": "drive",
+    "service": "doc-comment",
+    "effect": "read",
+    "summary": "查询 Drive 本地文件的全局评论，返回 commentKey 和解决状态"
+   },
+   {
+    "cli_path": "markdown comment list",
+    "product": "markdown",
+    "service": "doc-comment",
+    "effect": "read",
+    "summary": "查询原生 Markdown 文件的全文和划词评论，返回 commentKey、topicId 和解决状态"
+   }
+  ],
+  "query_org_apply_list": [
+   {
+    "cli_path": "contact org apply-list",
+    "product": "contact",
+    "service": "contact",
+    "effect": "write",
+    "summary": "查询用户申请加入企业的记录列表（查询会把未读申请标记为已读）"
+   }
+  ],
+  "record_upsert": [
+   {
+    "cli_path": "aitable record upsert",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "批量创建或更新（有 recordId 更新，无则创建）。"
+   }
+  ],
+  "get_app_widget": [
+   {
+    "cli_path": "aitable app widget get",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "获取已知 widgetId 的完整配置与布局。"
+   }
+  ],
+  "get_workflow": [
+   {
+    "cli_path": "aitable workflow get",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "获取工作流详情（含 flowSchema）。"
+   }
+  ],
+  "update_a2ui_card": [
+   {
+    "cli_path": "chat message update-a2ui-card",
+    "product": "chat",
+    "service": "im",
+    "effect": "write",
+    "summary": "更新已发送 A2UI 卡片的内容和状态"
+   }
+  ],
+  "create_and_send_a2ui_card": [
+   {
+    "cli_path": "chat message send-a2ui-card",
+    "product": "chat",
+    "service": "im",
+    "effect": "write",
+    "summary": "创建并向群聊或单聊发送 A2UI 卡片"
+   }
+  ],
+  "list_digital_employees": [
+   {
+    "cli_path": "dingtalk-tag manage list",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "分页查找当前用户可管理或参与的数字员工"
+   }
+  ],
+  "query_minutes_by_tag_id": [
+   {
+    "cli_path": "minutes tag query",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "read",
+    "summary": "根据用户的标签或分组 ID 查询该标签下的听记列表。"
+   }
+  ],
+  "get_ai_field_task_status": [
+   {
+    "cli_path": "aitable field task-status",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "按本轮真实 taskId、字段和固定记录集合查询已有行状态，不重新触发 AI。按提供方确认的能力读取本轮状态：successTerminalVerifiable=false 或省略时不推断成功历史能力，旧窗口查询的缺失行保持 unknown；确认历史能力后可返回固定 taskId 终态及写回版本。resultVersionAvailable 不等于结果可读，当前 resultReadableVerified 仍为 false。入口须已部署。"
+   }
+  ],
+  "list_authorized_roster_fields": [
+   {
+    "cli_path": "contact user profile fields",
+    "product": "contact",
+    "service": "hrmregister",
+    "effect": "read",
+    "summary": "查询当前用户有权查看的花名册字段"
+   }
+  ],
+  "enable_workflow": [
+   {
+    "cli_path": "aitable workflow enable",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "启用工作流。"
+   }
+  ],
+  "query_dismission_employee_list": [
+   {
+    "cli_path": "contact user dismission search",
+    "product": "contact",
+    "service": "hrmregister",
+    "effect": "read",
+    "summary": "查询离职员工列表"
+   }
+  ],
+  "get_thread": [
+   {
+    "cli_path": "mail thread get",
+    "product": "mail",
+    "service": "mail",
+    "effect": "read",
+    "summary": "获取指定邮件会话的详情"
+   }
+  ],
+  "list_page_widgets": [
+   {
+    "cli_path": "aitable app widget list",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "列出页面 Widget，获取 widgetId 和稳定存储顺序。"
+   }
+  ],
+  "create_comment": [
+   {
+    "cli_path": "aitable comment create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "在一条 AI 表格记录上创建评论，可包含文本、@人员和已上传图片。"
+   },
+   {
+    "cli_path": "doc comment create",
+    "product": "doc",
+    "service": "doc-comment",
+    "effect": "write",
+    "summary": "创建文档评论"
+   },
+   {
+    "cli_path": "drive comment create-v2",
+    "product": "drive",
+    "service": "doc-comment",
+    "effect": "write",
+    "summary": "在 Drive 本地文件上创建一条全局评论"
+   }
+  ],
+  "create_upload_session": [
+   {
+    "cli_path": "minutes upload create",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "write",
+    "summary": "创建文件上传会话，获取预签名上传URL。"
+   },
+   {
+    "cli_path": "minutes upload create-and-notify",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "write",
+    "summary": "创建文件上传会话，并在听记生成后推送闪记卡片消息。"
+   }
+  ],
+  "list_roles": [
+   {
+    "cli_path": "aitable advperm role-list",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "列出 Base 下全部角色（含系统角色与自定义）。"
+   }
+  ],
+  "list_field_groups": [
+   {
+    "cli_path": "aitable field-group list",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "查询字段编组"
+   }
+  ],
+  "send_draft": [
+   {
+    "cli_path": "mail draft send",
+    "product": "mail",
+    "service": "mail",
+    "effect": "write",
+    "summary": "发送草稿箱中已有的邮件草稿"
+   }
+  ],
+  "get_cell_height_of_view": [
+   {
+    "cli_path": "aitable view get row-height",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "读取行高"
+   }
+  ],
+  "get_frozen_columns_of_view": [
+   {
+    "cli_path": "aitable view get frozen-cols",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "读取冻结列"
+   }
+  ],
+  "get_view_lock_status": [
+   {
+    "cli_path": "aitable view get lock",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "读取视图锁状态"
+   }
+  ],
+  "get_hidden_fields_of_view": [
+   {
+    "cli_path": "aitable view get hidden-fields",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "读取视图中被隐藏的字段 ID。"
+   }
+  ],
+  "run_ai_field": [
+   {
+    "cli_path": "aitable field run-ai",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "异步提交 AI 字段任务，按字段保留 submitted/conflict/failed/unknown；submitted 需真实非空 taskId，仅证明受理。"
+   }
+  ],
+  "get_sheet_revision": [
+   {
+    "cli_path": "sheet revision-get",
+    "product": "sheet",
+    "service": "sheet",
+    "effect": "read",
+    "summary": "获取在线电子表格工作簿当前 Delta revision，作为 changeset 查询锚点。"
+   }
+  ],
+  "query_de_run_status": [
+   {
+    "cli_path": "dingtalk-tag run run-status",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "按来源 ID 查数字员工单次执行状态"
+   }
+  ],
+  "query_de_trace": [
+   {
+    "cli_path": "dingtalk-tag run trace",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "在服务端授权后查询数字员工完整执行 Trace"
+   }
+  ],
+  "create_field_group": [
+   {
+    "cli_path": "aitable field-group create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "创建字段编组"
+   }
+  ],
+  "query_empty_records": [
+   {
+    "cli_path": "aitable record query-empty",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "查询完全未填用户字段的空行。"
+   }
+  ],
+  "get_role": [
+   {
+    "cli_path": "aitable advperm role-get",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "获取单角色完整配置（含 subRoles）。"
+   }
+  ],
+  "disable_workflow": [
+   {
+    "cli_path": "aitable workflow disable",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "禁用工作流（高危，需确认；status 变 STOP）。"
+   }
+  ],
+  "query_user_roles": [
+   {
+    "cli_path": "aitable advperm role-query-user",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "查询用户命中角色，返回 enabled 和 roles 配置（不含成员）。"
+   }
+  ],
+  "list_nsheet_nodes": [
+   {
+    "cli_path": "aitable section list-nodes",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "read",
+    "summary": "列出 Base 导航全部节点。"
+   }
+  ],
+  "get_app_page": [
+   {
+    "cli_path": "aitable app page get",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "获取已知 pageId 的应用页面元数据和 Widget 摘要。"
+   }
+  ],
+  "get_sheet": [
+   {
+    "cli_path": "sheet info",
+    "product": "sheet",
+    "service": "sheet",
+    "effect": "read",
+    "summary": "获取指定工作表详情（行列数、非空范围、合并区等）。"
+   }
+  ],
+  "list_app_pages": [
+   {
+    "cli_path": "aitable app page list",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "按导航顺序列出应用页面；无 App 时会初始化默认空 App。"
+   }
+  ],
+  "list_builtin_ai_field_plugins": [
+   {
+    "cli_path": "aitable field ai-plugins",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "发现内置 AI 字段插件与配置结构。"
+   }
+  ],
+  "create_app_widget": [
+   {
+    "cli_path": "aitable app widget create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "使用完整 config 和 layout 在应用页面创建 Widget。收尾：生成最终回复前，按用户请求、已确认的交付范围及当前状态清点最终目标，对有当前有效、身份与用途匹配入口的目标，按宿主规则逐目标完成登记与呈现，并核对正文链接，不以父级入口合并替代。成功回执、relation=target 或过程对象不自动成为最终产物；正文链接不替代规定的登记。过程已展示链接或宿主已呈现卡片，最终 Markdown 正文仍须保留最终目标的有效具名完整链接（`[对象名称](完整URL)`）；过程去重不免除此要求。缺少适用入口时说明缺口。业务核验与宿主交付分别判断。链接保真必经步骤：仅当存在明确识别为 JSON 格式的原始业务回执文件时，展示前必须先调用本地 JSON 解析器，从该回执文件提取每条实际待展示的业务 URL，并与实际链接严格比较；核对成功后才生成展示内容。CSV、XLS、XLSX 等非 JSON 导入附件不是业务回执，不作为 JSON 解析；没有上述 JSON 回执文件时，直接使用当前命令的结构化回执核对并展示链接，不因非 JSON 附件阻断成功结果展示。不手抄 JSON 充作源数据，不将聊天摘要当原文；源文件不可用时不伪造输入文件。只提取允许展示的业务 URL，凭据及失效入口不回显。此核对只读本地文件，不调用 DWS、网络或宿主；百分号编码中的字母大小写须原样保留，即使访问等价也不可互换。过程与链接：对用户本次要求处理且有当前有效、适用入口的对象，必须逐对象展示具名完整链接。不同对象不合并为单条 Base 入口，不以父级替代已有目标深链；过程内已展示的同对象同有效入口可去重。仅有父级入口时明确说明，不冒充目标直达。内部自动对象不自动纳入，用户要求的对象不因自动创建而排除。入口取实际返回的 url/links 或已确认可用的 shareFormUrl；target/parent 仅表调用关系。按链接的对象类型与对象 ID 判断入口身份，不按 relation 字面含义判断；身份匹配的 links 即使 relation=parent 仍是当前对象入口，只有链接身份确属父级时才称父级入口。links[].name 对应同项 URL 对象；缺名用类型或任务标签，仅在仍无法区分时附 ID，不编造名称。凭据按既有规则脱敏；其余业务对象 URL（含参数顺序及百分号编码）须逐字符完整原样保留，不重建。先逐对象提取本条回执的完整原始 URL，直接用于该对象的链接目标；不套用其他对象的 URL 替换 ID。直接从本条回执复制完整 URL，不重新键入、解码再编码或统一大小写；同一批链接各自保留编码，前一条的 %3d 不决定后一条的编码，如 %3D 不改为 %3d。发送前将实际待发送链接与本条回执逐字符比对，有一处不同就修正；只声称原样保留不算核对。缺链仅按本工具明确规则及真实标识回退，否则说明缺口、不臆造；表单管理页不得冒充填写页。交付给填写者且填写入口未就绪时，只说明缺口，不展示或登记管理页链接；即使注明非填写入口，也不将管理页列为可交付内容。只有用户明确要求管理操作或接收者为管理者时，才交付当前可用的管理页，并注明管理页，非填写入口。边界：登记或展示失败、能力不可用或结果未确认时，保留业务结果并说明缺口，不为补链接或交付重放业务写入。业务回执或展示请求提交不证明卡片已登记、已渲染或面板已打开；链接有无不证明写入完成、定位成功、访问权限或分享状态。"
+   }
+  ],
+  "get_dashboard_widget_templates": [
+   {
+    "cli_path": "aitable chart templates",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "按类型读取结构化图表模板及可用的服务端增强说明；仅在 MCP 入口已部署时使用。documentation 缺失时依据随包指南与模板继续语义明确的配置，仅具体必需信息无法确认时停止；说明不得提交为 config，示例 ID 必须绑定真实资源。"
+   }
+  ],
+  "get_user_id_by_dingtalk_id": [
+   {
+    "cli_path": "contact user get-by-dingtalk-id",
+    "product": "contact",
+    "service": "contact",
+    "effect": "read",
+    "summary": "根据钉钉号获取用户 userId"
+   }
+  ],
+  "create_form_view": [
+   {
+    "cli_path": "aitable form create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "创建表单视图（推荐路径；也可用 view create FormDesigner）。"
+   }
+  ],
+  "move_nsheet_node": [
+   {
+    "cli_path": "aitable section move-node",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "移动导航节点到新父文件夹。"
+   }
+  ],
+  "patch_role": [
+   {
+    "cli_path": "aitable advperm role-update",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "增量更新自定义角色（PATCH）。"
+   }
+  ],
+  "update_field_group": [
+   {
+    "cli_path": "aitable field-group update",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "更新字段编组名称或说明"
+   }
+  ],
+  "list_system_templates": [
+   {
+    "cli_path": "minutes template list-system",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "read",
+    "summary": "浏览可选的系统纪要模板目录。"
+   }
+  ],
+  "create_charts": [
+   {
+    "cli_path": "aitable chart batch-create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "在同一仪表盘提交 1～20 张图表。保留逐项 chartId 和 failed/accepted/verified/unknown；accepted 不等于持久化，未知项先只读核验，禁止直接重放。入口须已部署；不自动重排。"
+   }
+  ],
+  "set_cell_height_of_view": [
+   {
+    "cli_path": "aitable view update row-height",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "更新行高"
+   }
+  ],
+  "get_open_dingtalk_id": [
+   {
+    "cli_path": "contact user get-open-dingtalk-id",
+    "product": "contact",
+    "service": "contact",
+    "effect": "read",
+    "summary": "按手机号或钉钉号获取用户 openDingTalkId"
+   }
+  ],
+  "get_range_as_csv": [
+   {
+    "cli_path": "sheet export-csv",
+    "product": "sheet",
+    "service": "sheet",
+    "effect": "read",
+    "summary": "同步导出单个工作表为纯 RFC4180 CSV（可落盘，截断即报错）。"
+   },
+   {
+    "cli_path": "sheet csv-get",
+    "product": "sheet",
+    "service": "sheet",
+    "effect": "read",
+    "summary": "以 CSV 文本读取指定区域。"
+   }
+  ],
+  "update_app_widget": [
+   {
+    "cli_path": "aitable app widget update",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "更新 Widget；config 是全量替换，修改前应先读取当前配置。收尾：生成最终回复前，按用户请求、已确认的交付范围及当前状态清点最终目标，对有当前有效、身份与用途匹配入口的目标，按宿主规则逐目标完成登记与呈现，并核对正文链接，不以父级入口合并替代。成功回执、relation=target 或过程对象不自动成为最终产物；正文链接不替代规定的登记。过程已展示链接或宿主已呈现卡片，最终 Markdown 正文仍须保留最终目标的有效具名完整链接（`[对象名称](完整URL)`）；过程去重不免除此要求。缺少适用入口时说明缺口。业务核验与宿主交付分别判断。链接保真必经步骤：仅当存在明确识别为 JSON 格式的原始业务回执文件时，展示前必须先调用本地 JSON 解析器，从该回执文件提取每条实际待展示的业务 URL，并与实际链接严格比较；核对成功后才生成展示内容。CSV、XLS、XLSX 等非 JSON 导入附件不是业务回执，不作为 JSON 解析；没有上述 JSON 回执文件时，直接使用当前命令的结构化回执核对并展示链接，不因非 JSON 附件阻断成功结果展示。不手抄 JSON 充作源数据，不将聊天摘要当原文；源文件不可用时不伪造输入文件。只提取允许展示的业务 URL，凭据及失效入口不回显。此核对只读本地文件，不调用 DWS、网络或宿主；百分号编码中的字母大小写须原样保留，即使访问等价也不可互换。过程与链接：对用户本次要求处理且有当前有效、适用入口的对象，必须逐对象展示具名完整链接。不同对象不合并为单条 Base 入口，不以父级替代已有目标深链；过程内已展示的同对象同有效入口可去重。仅有父级入口时明确说明，不冒充目标直达。内部自动对象不自动纳入，用户要求的对象不因自动创建而排除。入口取实际返回的 url/links 或已确认可用的 shareFormUrl；target/parent 仅表调用关系。按链接的对象类型与对象 ID 判断入口身份，不按 relation 字面含义判断；身份匹配的 links 即使 relation=parent 仍是当前对象入口，只有链接身份确属父级时才称父级入口。links[].name 对应同项 URL 对象；缺名用类型或任务标签，仅在仍无法区分时附 ID，不编造名称。凭据按既有规则脱敏；其余业务对象 URL（含参数顺序及百分号编码）须逐字符完整原样保留，不重建。先逐对象提取本条回执的完整原始 URL，直接用于该对象的链接目标；不套用其他对象的 URL 替换 ID。直接从本条回执复制完整 URL，不重新键入、解码再编码或统一大小写；同一批链接各自保留编码，前一条的 %3d 不决定后一条的编码，如 %3D 不改为 %3d。发送前将实际待发送链接与本条回执逐字符比对，有一处不同就修正；只声称原样保留不算核对。缺链仅按本工具明确规则及真实标识回退，否则说明缺口、不臆造；表单管理页不得冒充填写页。交付给填写者且填写入口未就绪时，只说明缺口，不展示或登记管理页链接；即使注明非填写入口，也不将管理页列为可交付内容。只有用户明确要求管理操作或接收者为管理者时，才交付当前可用的管理页，并注明管理页，非填写入口。边界：登记或展示失败、能力不可用或结果未确认时，保留业务结果并说明缺口，不为补链接或交付重放业务写入。业务回执或展示请求提交不证明卡片已登记、已渲染或面板已打开；链接有无不证明写入完成、定位成功、访问权限或分享状态。"
+   }
+  ],
+  "get_app": [
+   {
+    "cli_path": "aitable app get",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "获取应用模式 App、appId 和页面摘要；若尚无 App，会先创建默认 App。"
+   }
+  ],
+  "search_documents": [
+   {
+    "cli_path": "doc search",
+    "product": "doc",
+    "service": "doc",
+    "effect": "read",
+    "summary": "搜索文档（不传关键词返回最近访问）"
+   },
+   {
+    "cli_path": "wiki node search",
+    "product": "wiki",
+    "service": "doc",
+    "effect": "read",
+    "summary": "在指定知识库内搜索文档/文件夹/表格等节点"
+   }
+  ],
+  "submit_form": [
+   {
+    "cli_path": "aitable form submit",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "向已分享表单提交一条记录。"
+   }
+  ],
+  "add_role_members": [
+   {
+    "cli_path": "aitable advperm role-members-add",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "管理员增量追加角色成员，返回写后成员列表。"
+   }
+  ],
+  "add_tags_to_minutes": [
+   {
+    "cli_path": "minutes tag add",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "write",
+    "summary": "为已知听记添加已有的本人自定义标签。"
+   }
+  ],
+  "get_all_sheets": [
+   {
+    "cli_path": "sheet list",
+    "product": "sheet",
+    "service": "sheet",
+    "effect": "read",
+    "summary": "列出电子表格文档内全部工作表的 ID 与名称。"
+   }
+  ],
+  "list_tags": [
+   {
+    "cli_path": "mail tag list",
+    "product": "mail",
+    "service": "mail",
+    "effect": "read",
+    "summary": "列出指定邮箱可用的邮件标签"
+   }
+  ],
+  "query_records": [
+   {
+    "cli_path": "aitable record query",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "查询/搜索记录（filters/sort/分页/--all；cells 键为 fieldId）。"
+   },
+   {
+    "cli_path": "aitable record get",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "按 recordIds 批量取记录（最多 100）。"
+   }
+  ],
+  "set_frozen_columns_of_view": [
+   {
+    "cli_path": "aitable view update frozen-cols",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "更新冻结列"
+   }
+  ],
+  "align_dashboard": [
+   {
+    "cli_path": "aitable dashboard arrange",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "统一按行重排仪表盘，改变图表位置、宽高及叠放关系；仅用户明确要求这种排版时执行。"
+   }
+  ],
+  "create_app_page": [
+   {
+    "cli_path": "aitable app page create",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "在应用模式 App 中创建顶级仪表盘页面。"
+   }
+  ],
+  "create_section": [
+   {
+    "cli_path": "aitable section create",
+    "product": "aitable",
+    "service": "aitable-helper",
+    "effect": "write",
+    "summary": "在 Base 导航树创建文件夹。"
+   }
+  ],
+  "get_document_info": [
+   {
+    "cli_path": "doc info",
+    "product": "doc",
+    "service": "doc",
+    "effect": "read",
+    "summary": "获取节点元信息；dlink 快捷方式额外返回一跳目标 linkSourceInfo，供内容类型路由"
+   }
+  ],
+  "get_tables": [
+   {
+    "cli_path": "aitable table get",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "获取数据表结构（字段+视图目录）。"
+   },
+   {
+    "cli_path": "aitable table list",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "read",
+    "summary": "获取数据表（table get 别名）。"
+   }
+  ],
+  "join_group_by_invite_url": [
+   {
+    "cli_path": "chat group join-by-invite-url",
+    "product": "chat",
+    "service": "im",
+    "effect": "write",
+    "summary": "通过群邀请链接申请加入群聊"
+   }
+  ],
+  "list_custom_templates": [
+   {
+    "cli_path": "minutes template list-custom",
+    "product": "minutes",
+    "service": "minutes",
+    "effect": "read",
+    "summary": "浏览当前用户的个人纪要模板和提示词。"
+   }
+  ],
+  "list_skills": [
+   {
+    "cli_path": "dingtalk-tag capability skill list",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "查询目标数字员工 tenant 下的 Skill 列表"
+   }
+  ],
+  "list_team_invite": [
+   {
+    "cli_path": "contact org invite-list",
+    "product": "contact",
+    "service": "contact",
+    "effect": "read",
+    "summary": "查询企业已发出的成员邀请记录列表"
+   }
+  ],
+  "list_user_mail_contacts": [
+   {
+    "cli_path": "mail contact list",
+    "product": "mail",
+    "service": "mail",
+    "effect": "read",
+    "summary": "分页列出个人保存的邮件联系人"
+   }
+  ],
+  "query_skill": [
+   {
+    "cli_path": "dingtalk-tag capability skill query",
+    "product": "dingtalk-tag",
+    "service": "deap-dev",
+    "effect": "read",
+    "summary": "查询目标数字员工 tenant 下的一个 Skill"
+   }
+  ],
+  "update_role_members": [
+   {
+    "cli_path": "aitable advperm role-members-update",
+    "product": "aitable",
+    "service": "aitable",
+    "effect": "write",
+    "summary": "管理员完整替换角色成员并显式保留默认角色，返回写后成员列表。"
+   }
+  ]
+ },
+ "code_hits": {
+  "get_message_crypto_policy": [
+   [
+    "internal/msgcrypto/message/message.go",
+    282,
+    "data, err := rt.CallMCPReadData(\"im\", \"get_message_crypto_policy\", map[string]any{"
+   ]
+  ],
+  "get_user_todos": [
+   [
+    "internal/helpers/todo.go",
+    300,
+    "toolName = \"get_user_todos\""
+   ],
+   [
+    "internal/helpers/todo.go",
+    1843,
+    "toolName = \"get_user_todos\""
+   ]
+  ],
+  "batch_ding_decrypt_messages": [
+   [
+    "internal/msgcrypto/message/message.go",
+    181,
+    "data, err := rt.CallMCPWriteDataStrict(\"im\", \"batch_ding_decrypt_messages\", map[string]any{"
+   ],
+   [
+    "internal/msgcrypto/message/message.go",
+    237,
+    "data, err := rt.CallMCPWriteDataStrict(\"im\", \"batch_ding_decrypt_messages\", map[string]any{"
+   ]
+  ],
+  "get_report_columns_value": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2367,
+    "return attendanceCallValue(rt, serverWukong, \"get_report_columns_value\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3558,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_report_columns_value\", map[string]any{"
+   ]
+  ],
+  "init_conversation_file_upload": [
+   [
+    "internal/shortcut/chat/send_extensions.go",
+    185,
+    "return rt.Output(map[string]any{\"dry_run\": true, \"executed\": false, \"identity\": \"bot\", \"target\": target, \"file\": map[string]any{\"path\": rt.StrFirst(\"file\", \"fil"
+   ],
+   [
+    "internal/helpers/chat.go",
+    3134,
+    "initText, err := callMCPToolReturnTextOnServer(ctx, \"im\", \"init_conversation_file_upload\", initArgs)"
+   ]
+  ],
+  "commit_conversation_file_upload": [
+   [
+    "internal/shortcut/chat/send_extensions.go",
+    185,
+    "return rt.Output(map[string]any{\"dry_run\": true, \"executed\": false, \"identity\": \"bot\", \"target\": target, \"file\": map[string]any{\"path\": rt.StrFirst(\"file\", \"fil"
+   ],
+   [
+    "internal/helpers/chat.go",
+    3154,
+    "return callMCPToolReturnTextOnServer(ctx, \"im\", \"commit_conversation_file_upload\", commitArgs)"
+   ]
+  ],
+  "upload_media": [
+   [
+    "internal/helpers/image_upload.go",
+    43,
+    "imageUploadTool     = \"upload_media\""
+   ],
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    33,
+    "personalEmotionUploadMediaTool    = \"upload_media\""
+   ]
+  ],
+  "get_mailbox_profile": [
+   [
+    "internal/helpers/mail.go",
+    197,
+    "return callMCPTool(\"get_mailbox_profile\", map[string]any{"
+   ]
+  ],
+  "get_checkin_record": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2770,
+    "return attendanceCallCollection(rt, serverWukong, \"get_checkin_record\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    4774,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_checkin_record\", map[string]any{"
+   ]
+  ],
+  "get_record_write_result": [
+   [
+    "internal/shortcut/aitable/record_batch.go",
+    266,
+    "body.Error.Details.ReconcileTool == \"get_record_write_result\")"
+   ],
+   [
+    "internal/shortcut/aitable/build_plan.go",
+    696,
+    "raw, err := buildPlanCallTool(rt, state, step.ID, \"get_record_write_result\", \"reconcile\", map[string]any{\"baseId\": state.BaseID, \"tableId\": table, \"clientToken\""
+   ],
+   [
+    "internal/shortcut/aitable/record_write_reconcile.go",
+    40,
+    "read, readErr := rt.CallMCPData(serverMain, \"get_record_write_result\", map[string]any{"
+   ],
+   [
+    "internal/shortcut/aitable/record_write_reconcile.go",
+    148,
+    "\"tool\":{\"type\":\"string\",\"const\":\"get_record_write_result\",\"description\":\"计划调用的只读核对工具\"},"
+   ],
+   [
+    "internal/shortcut/aitable/record_write_reconcile.go",
+    195,
+    "\"tool\":      \"get_record_write_result\","
+   ],
+   [
+    "internal/shortcut/aitable/record_write_reconcile.go",
+    209,
+    "data, err := rt.CallMCPReadData(serverMain, \"get_record_write_result\", args)"
+   ]
+  ],
+  "get_class_detail": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1382,
+    "data, err := rt.CallMCPData(serverWukong, \"get_class_detail\", map[string]any{\"classId\": requested})"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1601,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_class_detail\", map[string]any{"
+   ]
+  ],
+  "get_mcp_server_url": [
+   [
+    "internal/app/mcp_url_command.go",
+    34,
+    "mcpMetaURLTool  = \"get_mcp_server_url\""
+   ]
+  ],
+  "get_group_detail": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1910,
+    "return rt.CallMCP(\"get_group_detail\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    2225,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_group_detail\", map[string]any{"
+   ]
+  ],
+  "get_cell_doc": [
+   [
+    "internal/shortcut/aitable/primary_doc.go",
+    67,
+    "data, err := callCompatibleAITableReadData(rt, \"get_cell_doc\", \"get_base_primary_doc_id\", map[string]any{"
+   ],
+   [
+    "internal/shortcut/aitable/aitable.go",
+    373,
+    "return callCompatibleAITableRead(rt, \"get_cell_doc\", \"get_base_primary_doc_id\", map[string]any{"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    1536,
+    "\"get_cell_doc\":                  {},"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    2518,
+    "return callAitableCompatibleReadToolContext(cmd.Context(), \"get_cell_doc\", \"get_base_primary_doc_id\", map[string]any{"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    4721,
+    "return callAitableCompatibleReadToolContext(cmd.Context(), \"get_cell_doc\", \"get_base_primary_doc_id\", map[string]any{"
+   ]
+  ],
+  "calculate_approve_duration": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    859,
+    "return attendanceCallObject(rt, serverWukong, \"calculate_approve_duration\", params)"
+   ]
+  ],
+  "match_plans_for_supply": [
+   [
+    "internal/helpers/attendance.go",
+    1308,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"match_plans_for_supply\", req)"
+   ]
+  ],
+  "favorite_personal_emotion": [
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    197,
+    "text, err := callMCPToolReturnTextOnServer(cmd.Context(), \"im\", \"favorite_personal_emotion\", payload)"
+   ],
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    205,
+    "return callMCPToolOnServer(\"im\", \"favorite_personal_emotion\", payload)"
+   ],
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    226,
+    "return renderLegacyMCPText(\"favorite_personal_emotion\", augmented, false)"
+   ],
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    983,
+    "ProductID: \"chat\", Name: \"favorite_personal_emotion\","
+   ]
+  ],
+  "get_leave_balance_quota": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2478,
+    "return rt.CallMCP(\"get_leave_balance_quota\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3771,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_leave_balance_quota\", map[string]any{"
+   ]
+  ],
+  "update_form_field_hidden": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    2005,
+    "return rt.CallMCP(\"update_form_field_hidden\", map[string]any{"
+   ],
+   [
+    "internal/shortcut/aitable/parity_form.go",
+    113,
+    "tool := map[string]string{\"create\": \"create_form_view\", \"get\": \"list_form_views\", \"submit\": \"submit_form\", \"questions-remove\": \"update_form_field_hidden\"}[op]"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6979,
+    "return callAitableHelperToolContext(cmd.Context(), \"update_form_field_hidden\", map[string]any{"
+   ]
+  ],
+  "create_workflow": [
+   [
+    "internal/shortcut/aitable/workflow_deploy.go",
+    56,
+    "action, tool := \"create\", \"create_workflow\""
+   ],
+   [
+    "internal/helpers/aitable.go",
+    7390,
+    "return executeAitableWorkflowPublish(cmd.Context(), \"create_workflow\", toolArgs)"
+   ]
+  ],
+  "update_form_field": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    1984,
+    "return rt.CallMCP(\"update_form_field\", params)"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6935,
+    "return callAitableHelperToolContext(cmd.Context(), \"update_form_field\", toolArgs)"
+   ]
+  ],
+  "list_form_fields": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    1946,
+    "return rt.CallMCP(\"list_form_fields\", map[string]any{"
+   ],
+   [
+    "internal/shortcut/aitable/parity_form.go",
+    187,
+    "fields, err := rt.CallMCPData(serverHelper, \"list_form_fields\", map[string]any{\"baseId\": args[\"baseId\"], \"tableId\": args[\"tableId\"], \"viewId\": id})"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    1558,
+    "\"list_form_fields\":              {},"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6876,
+    "return callAitableHelperToolContext(cmd.Context(), \"list_form_fields\", map[string]any{"
+   ]
+  ],
+  "update_workflow": [
+   [
+    "internal/shortcut/aitable/workflow_deploy.go",
+    59,
+    "action, tool = \"update\", \"update_workflow\""
+   ],
+   [
+    "internal/helpers/aitable.go",
+    7487,
+    "return executeAitableWorkflowPublish(cmd.Context(), \"update_workflow\", toolArgs)"
+   ]
+  ],
+  "check_supply_qualification": [
+   [
+    "internal/helpers/attendance.go",
+    1377,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"check_supply_qualification\", req)"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1379,
+    "text, err := callMCPToolReturnTextOnServer(context.Background(), \"attendance-wukong\", \"check_supply_qualification\", req)"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1391,
+    "return renderLegacyMCPText(\"check_supply_qualification\", text, false)"
+   ]
+  ],
+  "get_leave_time_by_leave_names": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2402,
+    "return rt.CallMCP(\"get_leave_time_by_leave_names\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3637,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_leave_time_by_leave_names\", map[string]any{"
+   ]
+  ],
+  "pat.batch_plan": [
+   [
+    "internal/pat/chmod.go",
+    200,
+    "patBatchPlanToolName = \"pat.batch_plan\""
+   ]
+  ],
+  "get_share_form_config": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    2057,
+    "return executeFormShareMCP(rt, \"get_share_form_config\", map[string]any{"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    1553,
+    "\"get_share_form_config\":         {},"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6488,
+    "if preview, ok := aitableUnifiedDryRunResult(\"get_share_form_config\", toolArgs); ok {"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6493,
+    "raw, err := callAitableReadWithRetry(cmd.Context(), \"get_share_form_config\", func(ctx context.Context) (string, error) {"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6494,
+    "return callMCPToolReturnTextOnServer(ctx, \"aitable-helper\", \"get_share_form_config\", toolArgs)"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    7027,
+    "result, err := callAitableHelperResult(cmd, \"get_share_form_config\", map[string]any{"
+   ]
+  ],
+  "search_market_mcps": [
+   [
+    "internal/app/mcp_market_command.go",
+    33,
+    "mcpMetaMarketSearchTool = \"search_market_mcps\""
+   ],
+   [
+    "internal/app/mcp_market_command.go",
+    262,
+    "\"tool\":{\"type\":\"string\",\"const\":\"search_market_mcps\",\"description\":\"将调用的市场搜索工具\"},"
+   ]
+  ],
+  "query_at_approve_template": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    588,
+    "return attendanceCallCollection(rt, serverWukong, \"query_at_approve_template\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    987,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"query_at_approve_template\", map[string]any{"
+   ]
+  ],
+  "query_self_setting": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2205,
+    "data, err := rt.CallMCPData(serverWukong, \"query_self_setting\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3138,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"query_self_setting\", map[string]any{"
+   ]
+  ],
+  "get_report_columns": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2302,
+    "return rt.CallMCP(\"get_report_columns\", map[string]any{})"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3485,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_report_columns\", map[string]any{})"
+   ]
+  ],
+  "list_pending_approvals": [
+   [
+    "internal/helpers/oa.go",
+    1369,
+    "Name:           \"list_pending_approvals\","
+   ]
+  ],
+  "oa_ding_user": [
+   [
+    "internal/helpers/oa.go",
+    1857,
+    "return callMCPTool(\"oa_ding_user\", map[string]any{"
+   ]
+  ],
+  "get_complex_overtime_setting": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1053,
+    "return attendanceCallObject(rt, serverWukong, \"get_complex_overtime_setting\", params)"
+   ]
+  ],
+  "user_ownness_update": [
+   [
+    "internal/helpers/contact.go",
+    830,
+    "return callMCPTool(\"user_ownness_update\", map[string]any{"
+   ],
+   [
+    "internal/helpers/contact.go",
+    2906,
+    "Name:           \"user_ownness_update\","
+   ]
+  ],
+  "get_adjustment_rule_detail": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1515,
+    "return attendanceCallObject(rt, serverWukong, \"get_adjustment_rule_detail\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1876,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_adjustment_rule_detail\", map[string]any{"
+   ]
+  ],
+  "get_email_by_internet_message_id": [
+   [
+    "internal/helpers/mail.go",
+    1347,
+    "return callMCPTool(\"get_email_by_internet_message_id\", map[string]any{"
+   ]
+  ],
+  "get_dws_auth_code": [
+   [
+    "internal/helpers/deap_agent.go",
+    29,
+    "deapAgentAuthCodeTool      = \"get_dws_auth_code\""
+   ]
+  ],
+  "bind_local_agent": [
+   [
+    "internal/app/runner.go",
+    187,
+    "case \"bind_local_agent\", \"unbind_local_agent\", \"rebind_local_agent\":"
+   ]
+  ],
+  "queryContractDetails": [
+   [
+    "internal/helpers/contract.go",
+    137,
+    "return callMCPToolOnServer(\"contract\", \"queryContractDetails\", map[string]any{"
+   ]
+  ],
+  "edit_message": [
+   [
+    "internal/shortcut/chat/messages_edit.go",
+    56,
+    "result, err := rt.CallMCPWriteData(\"im\", \"edit_message\", args)"
+   ],
+   [
+    "internal/helpers/chat.go",
+    5649,
+    "return callMCPToolOnServer(\"im\", \"edit_message\", toolArgs)"
+   ],
+   [
+    "internal/helpers/chat.go",
+    5660,
+    "Name:           \"edit_message\","
+   ]
+  ],
+  "self_user_profile_update": [
+   [
+    "internal/helpers/contact.go",
+    797,
+    "return callMCPTool(\"self_user_profile_update\", toolArgs)"
+   ],
+   [
+    "internal/helpers/contact.go",
+    2874,
+    "Name:           \"self_user_profile_update\","
+   ]
+  ],
+  "list_ding_receiver_status": [
+   [
+    "internal/shortcut/ding/ding.go",
+    85,
+    "data, err := rt.CallMCPData(\"im\", \"list_ding_receiver_status\", map[string]any{\"openDingId\": rt.Str(\"ding-id\")})"
+   ],
+   [
+    "internal/helpers/ding.go",
+    328,
+    "return callMCPToolOnServer(\"im\", \"list_ding_receiver_status\", map[string]any{"
+   ]
+  ],
+  "get_leave_balance_records_v2": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2562,
+    "return attendanceCallCollection(rt, serverWukong, \"get_leave_balance_records_v2\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3841,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_leave_balance_records_v2\", map[string]any{"
+   ]
+  ],
+  "get_cell_infos": [
+   [
+    "internal/shortcut/sheet/sheet.go",
+    239,
+    "return rt.CallMCP(\"get_cell_infos\", params)"
+   ],
+   [
+    "internal/shortcut/sheet/sheet.go",
+    241,
+    "data, err := rt.CallMCPData(\"sheet\", \"get_cell_infos\", params)"
+   ],
+   [
+    "internal/helpers/sheet_info.go",
+    136,
+    "text, err := callMCPToolReturnText(context.Background(), \"get_cell_infos\", toolArgs)"
+   ]
+  ],
+  "batch_query_group_chat_settings": [
+   [
+    "internal/helpers/chat.go",
+    12167,
+    "return callMCPToolOnServer(\"im\", \"batch_query_group_chat_settings\", map[string]any{"
+   ],
+   [
+    "internal/helpers/chat.go",
+    12180,
+    "Name:           \"batch_query_group_chat_settings\","
+   ]
+  ],
+  "update_share_form": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    2192,
+    "return executeFormShareMCP(rt, \"update_share_form\", args, true)"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    1526,
+    "if toolName == \"update_share_form\" {"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    7158,
+    "result, err := callAitableHelperResult(cmd, \"update_share_form\", params)"
+   ]
+  ],
+  "listAccountInfo": [
+   [
+    "internal/helpers/contract.go",
+    547,
+    "return callMCPToolOnServer(\"contract\", \"listAccountInfo\", map[string]any{"
+   ]
+  ],
+  "list_conv_categories_by_conv": [
+   [
+    "internal/shortcut/chat/parity_optimization.go",
+    135,
+    "reverse, readErr := rt.CallMCPData(\"im\", \"list_conv_categories_by_conv\", map[string]any{\"openConversationId\": id})"
+   ],
+   [
+    "internal/helpers/chat.go",
+    6834,
+    "return callMCPToolOnServer(\"im\", \"list_conv_categories_by_conv\", map[string]any{"
+   ],
+   [
+    "internal/helpers/chat.go",
+    6847,
+    "Name:           \"list_conv_categories_by_conv\","
+   ]
+  ],
+  "send_ding_by_message": [
+   [
+    "internal/helpers/ding.go",
+    399,
+    "return callMCPToolOnServer(\"im\", \"send_ding_by_message\", toolArgs)"
+   ],
+   [
+    "internal/helpers/ding.go",
+    401,
+    "text, err := callMCPToolReturnTextOnServer(cmd.Context(), \"im\", \"send_ding_by_message\", toolArgs)"
+   ],
+   [
+    "internal/helpers/ding.go",
+    405,
+    "dumpRawToolResponse(\"im\", \"send_ding_by_message\", text)"
+   ],
+   [
+    "internal/helpers/ding.go",
+    410,
+    "return RenderLegacyMCPText(\"send_ding_by_message\", receipt)"
+   ]
+  ],
+  "update_form_info": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    1902,
+    "return rt.CallMCP(\"update_form_info\", params)"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6770,
+    "return callAitableHelperToolContext(cmd.Context(), \"update_form_info\", toolArgs)"
+   ]
+  ],
+  "get_overtime_rule_detail": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1688,
+    "data, err := rt.CallMCPData(serverWukong, \"get_overtime_rule_detail\", map[string]any{\"overtimeId\": requested})"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    2001,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_overtime_rule_detail\", map[string]any{"
+   ]
+  ],
+  "create_mail_rule": [
+   [
+    "internal/helpers/mail.go",
+    3479,
+    "return callMCPTool(\"create_mail_rule\", toolArgs)"
+   ]
+  ],
+  "get_inst_revert_activities": [
+   [
+    "internal/helpers/oa.go",
+    2225,
+    "return callMCPTool(\"get_inst_revert_activities\", map[string]any{"
+   ]
+  ],
+  "create_digital_employee": [
+   [
+    "internal/helpers/deap_agent.go",
+    26,
+    "deapAgentCreateTool        = \"create_digital_employee\""
+   ],
+   [
+    "internal/helpers/deap_agent.go",
+    274,
+    "ProductID: dingtalkTagProductID, Name: \"create_digital_employee\","
+   ]
+  ],
+  "generateTurnSchedule": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    1183,
+    "return rt.CallMCP(\"generateTurnSchedule\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    4344,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"generateTurnSchedule\", map[string]any{"
+   ]
+  ],
+  "get_employee_career": [
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    271,
+    "\"get_employee_career\", \"work-no\", \"workNo\", \"职业历程\", []string{\"careerId\", \"id\", \"workNo\"},"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    584,
+    "return callMCPTool(\"get_employee_career\", map[string]any{"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    597,
+    "Name:           \"get_employee_career\","
+   ]
+  ],
+  "append_task": [
+   [
+    "internal/helpers/oa.go",
+    2200,
+    "return callMCPTool(\"append_task\", map[string]any{"
+   ]
+  ],
+  "get_profile_metadata": [
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    214,
+    "\"get_profile_metadata\", \"work-no\", \"workNo\", \"档案元数据\", []string{\"modelCode\", \"fieldCode\", \"code\"},"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    424,
+    "return callMCPTool(\"get_profile_metadata\", map[string]any{"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    437,
+    "Name:           \"get_profile_metadata\","
+   ]
+  ],
+  "list_form_views": [
+   [
+    "internal/shortcut/aitable/aitable.go",
+    1783,
+    "data, err := rt.CallMCPData(serverHelper, \"list_form_views\", map[string]any{"
+   ],
+   [
+    "internal/shortcut/aitable/aitable.go",
+    1834,
+    "return resolveNamedList(\"list_form_views\", data,"
+   ],
+   [
+    "internal/shortcut/aitable/parity_form.go",
+    53,
+    "raw, err := rt.CallMCPData(serverHelper, \"list_form_views\", map[string]any{\"baseId\": args[\"baseId\"], \"tableId\": args[\"tableId\"]})"
+   ],
+   [
+    "internal/shortcut/aitable/parity_form.go",
+    113,
+    "tool := map[string]string{\"create\": \"create_form_view\", \"get\": \"list_form_views\", \"submit\": \"submit_form\", \"questions-remove\": \"update_form_field_hidden\"}[op]"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    1559,
+    "\"list_form_views\":               {},"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6534,
+    "return callAitableHelperToolContext(cmd.Context(), \"list_form_views\", map[string]any{"
+   ],
+   [
+    "internal/helpers/aitable.go",
+    6647,
+    "raw, err := callMCPToolReturnTextOnServer(cmd.Context(), \"aitable-helper\", \"list_form_views\", map[string]any{"
+   ]
+  ],
+  "query_global_setting": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2282,
+    "return rt.CallMCP(\"query_global_setting\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    3329,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"query_global_setting\", map[string]any{"
+   ]
+  ],
+  "search_employees": [
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    282,
+    "\"search_employees\","
+   ],
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    294,
+    "return hrbrainCallPage(rt, \"search_employees\", params, \"workNo\", \"staffId\", \"userId\")"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    700,
+    "return callMCPTool(\"search_employees\", toolArgs)"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    711,
+    "Name:           \"search_employees\","
+   ]
+  ],
+  "update_mail_rule": [
+   [
+    "internal/helpers/mail.go",
+    3522,
+    "return callMCPTool(\"update_mail_rule\", toolArgs)"
+   ]
+  ],
+  "batch_update_message": [
+   [
+    "internal/helpers/mail.go",
+    1743,
+    "return callMCPTool(\"batch_update_message\", toolArgs)"
+   ]
+  ],
+  "can_leave_check": [
+   [
+    "internal/helpers/attendance.go",
+    1218,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"can_leave_check\", req)"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1220,
+    "text, err := callMCPToolReturnTextOnServer(context.Background(), \"attendance-wukong\", \"can_leave_check\", req)"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    1232,
+    "return renderLegacyMCPText(\"can_leave_check\", text, false)"
+   ]
+  ],
+  "get_leave_time": [
+   [
+    "internal/helpers/attendance.go",
+    1124,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"get_leave_time\", req)"
+   ]
+  ],
+  "get_search_fields": [
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    353,
+    "return hrbrainCallCollection(rt, \"get_search_fields\", nil, \"fieldCode\", \"code\", \"value\")"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    843,
+    "return callMCPTool(\"get_search_fields\", nil)"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    854,
+    "Name:           \"get_search_fields\","
+   ]
+  ],
+  "list_files": [
+   [
+    "internal/shortcut/drive/catalog_operations.go",
+    255,
+    "data, err = rt.CallMCPData(\"drive\", \"list_files\", map[string]any{\"parentId\": parentIDs[0], \"maxResults\": 50})"
+   ],
+   [
+    "internal/shortcut/drive/drive.go",
+    98,
+    "Tool:           \"list_files\","
+   ],
+   [
+    "internal/helpers/drive_latest.go",
+    147,
+    "\"tool\":   \"list_files\","
+   ],
+   [
+    "internal/helpers/drive_latest.go",
+    162,
+    "text, err := callMCPToolReturnText(ctx, \"list_files\", buildArgs(pageToken))"
+   ],
+   [
+    "internal/helpers/drive_status.go",
+    231,
+    "return callMCPReadToolReturnTextOnServer(ctx, \"drive\", \"list_files\", args)"
+   ],
+   [
+    "internal/helpers/drive_status.go",
+    233,
+    "return callMCPToolReturnText(ctx, \"list_files\", args)"
+   ],
+   [
+    "internal/helpers/drive_list_filter.go",
+    192,
+    "\"tool\":      \"list_files\","
+   ],
+   [
+    "internal/helpers/drive_list_filter.go",
+    198,
+    "text, err := callMCPToolReturnText(context.Background(), \"list_files\", argsMap)"
+   ],
+   [
+    "internal/helpers/drive.go",
+    799,
+    "return callMCPTool(\"list_files\", argsMap)"
+   ],
+   [
+    "internal/helpers/drive.go",
+    810,
+    "Name:           \"list_files\","
+   ],
+   [
+    "internal/helpers/drive_depth.go",
+    128,
+    "toolName:             \"list_files\","
+   ]
+  ],
+  "list_mail_rules": [
+   [
+    "internal/helpers/mail.go",
+    3420,
+    "return callMCPTool(\"list_mail_rules\", map[string]any{"
+   ]
+  ],
+  "save_self_setting": [
+   [
+    "internal/helpers/attendance.go",
+    3251,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"save_self_setting\", map[string]any{"
+   ]
+  ],
+  "add_label": [
+   [
+    "internal/helpers/contact.go",
+    282,
+    "return callMCPTool(\"add_label\", map[string]any{"
+   ],
+   [
+    "internal/helpers/contact.go",
+    2057,
+    "Name:           \"add_label\","
+   ]
+  ],
+  "adjust_mail_rule": [
+   [
+    "internal/helpers/mail.go",
+    3558,
+    "return callMCPTool(\"adjust_mail_rule\", map[string]any{"
+   ]
+  ],
+  "commit_todo_file_upload": [
+   [
+    "internal/helpers/todo.go",
+    2054,
+    "return callMCPToolReturnTextOnServer(ctx, \"todo\", \"commit_todo_file_upload\","
+   ]
+  ],
+  "get_recall_detail": [
+   [
+    "internal/helpers/mail.go",
+    2508,
+    "return callMCPTool(\"get_recall_detail\", map[string]any{"
+   ]
+  ],
+  "init_todo_file_upload": [
+   [
+    "internal/helpers/todo.go",
+    2035,
+    "initText, err := callMCPToolReturnTextOnServer(ctx, \"todo\", \"init_todo_file_upload\","
+   ]
+  ],
+  "query_profile_data": [
+   [
+    "internal/shortcut/hrbrain/hrbrain.go",
+    236,
+    "return hrbrainCallCollection(rt, \"query_profile_data\", map[string]any{\"workNo\": rt.Str(\"work-no\"), \"dataQueries\": queries}, \"modelCode\", \"moduleCode\")"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    480,
+    "return callMCPTool(\"query_profile_data\", map[string]any{"
+   ],
+   [
+    "internal/helpers/hrbrain.go",
+    494,
+    "Name:           \"query_profile_data\","
+   ]
+  ],
+  "recall_sent_message": [
+   [
+    "internal/helpers/mail.go",
+    2476,
+    "return callMCPTool(\"recall_sent_message\", map[string]any{"
+   ]
+  ],
+  "send_personal_emotion": [
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    114,
+    "return callMCPToolOnServer(\"im\", \"send_personal_emotion\", payload)"
+   ],
+   [
+    "internal/helpers/chat_personal_emotion.go",
+    954,
+    "ProductID: \"chat\", Name: \"send_personal_emotion\","
+   ]
+  ],
+  "update_leave_balance": [
+   [
+    "internal/shortcut/attendance/attendance.go",
+    2680,
+    "return rt.CallMCP(\"update_leave_balance\", map[string]any{"
+   ],
+   [
+    "internal/helpers/attendance.go",
+    4150,
+    "return callMCPToolOnServer(\"attendance-wukong\", \"update_leave_balance\", map[string]any{"
+   ]
+  ]
+ },
+ "no_trace": [
+  "query_detail_by_student",
+  "list_report_by_student",
+  "query_children_in_org",
+  "query_process_efficiency_metric",
+  "query_trend_by_student",
+  "list_notice_by_student",
+  "get_card_list",
+  "query_school_family_task_list",
+  "query_user_roles_in_org",
+  "get_ai_message_summary_list",
+  "list_unfinished_homework",
+  "query_multi_user_sub_tasks",
+  "get_org_class_list",
+  "query_student_homework_detail",
+  "get_card_finish_info",
+  "list_homework_by_student",
+  "query_detail_by_class",
+  "list_report_by_teacher",
+  "get_edu_org_type",
+  "get_school_periods",
+  "get_card_ranking",
+  "get_school_structure",
+  "query_class_circle_posts",
+  "get_class_conversation_id",
+  "query_classes_student_info",
+  "list_diploma_by_student",
+  "query_notice_confirm_status",
+  "statistics_school",
+  "get_report",
+  "query_student_card_records",
+  "query_class_by_guardian_name",
+  "query_student_circle_posts",
+  "query_class_teachers",
+  "query_week",
+  "list_my_sign_tasks",
+  "query_all_task",
+  "get_user_role_in_class",
+  "listBoundChildren",
+  "query_teacher_classes",
+  "get_task_detail",
+  "query_pre_entry_by_name_mobile",
+  "query_class_homework_detail",
+  "query_publish_task",
+  "get_homework_content_detail",
+  "list_employee_data_sources",
+  "list_notice_by_teacher",
+  "query_patriarch_in_org",
+  "get_homework",
+  "get_interview_detail",
+  "get_notice",
+  "search_task_ids_by_tql",
+  "context_set_metadata_get",
+  "query_submit_statistics",
+  "list_context_set_ids",
+  "list_groups_by_conversation_ids",
+  "query_headmaster_by_className",
+  "contract_review_prepare_upload",
+  "get_countdown_detail",
+  "list_homework_by_teacher",
+  "queryTravelOaTemplateList",
+  "autoSubmitApprovalProcess",
+  "context_wiki_tree",
+  "get_card_user_statistic",
+  "query_class_by_teacher_name",
+  "query_pending_terminations",
+  "check_class_conversation_exists",
+  "context_item_list",
+  "context_item_progress",
+  "context_set_list",
+  "list_jobs",
+  "search_company",
+  "assign_task_assignees",
+  "check_countdown_open",
+  "context_set_permission_get",
+  "context_set_permission_grant",
+  "create_dingtalk_audio_talk_call",
+  "get_class_conversation",
+  "list_form_statistic_fields",
+  "list_interviews",
+  "page_query_customer_list",
+  "query_today",
+  "update_task_remark",
+  "update_task_title",
+  "context_graph_ask",
+  "context_set_create",
+  "context_sources_get",
+  "context_wiki_page_get",
+  "get_actual_work_hours_by_task_id",
+  "get_confirm_entry_form",
+  "is_in_class_group",
+  "list_business_types",
+  "list_projects",
+  "query_class_by_homework",
+  "query_diploma_statistics",
+  "search_category",
+  "add_project_members",
+  "check_class_group_exists",
+  "context_set_permission_list",
+  "contract_review_get_status",
+  "create_actual_work_hour_record",
+  "create_primary_doc",
+  "form.deploy_list",
+  "get_class_same_name_students",
+  "get_college_dept_chain",
+  "get_college_overview_statistics",
+  "get_college_standard_structure",
+  "get_confirm_termination_form",
+  "get_emp_step_infos",
+  "get_group_conversation_info",
+  "get_org_step_participate_status",
+  "get_project_member_list",
+  "get_project_task_types",
+  "get_request_evidence",
+  "list_diploma_by_teacher",
+  "list_org_task_priorities",
+  "list_process_efficiency_metrics",
+  "query_digital_account",
+  "query_diploma_detail",
+  "query_student_diploma_detail",
+  "search_candidates",
+  "search_company_talents",
+  "search_personal_talents",
+  "search_project_workflow_status",
+  "update_actual_work_hour_record",
+  "update_project_info"
+ ]
+}

@@ -1,0 +1,7 @@
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--records JSON parse failed: invalid character 'r' looking for beginning of object key string\n  hint: records must be a JSON array like '[{\"recordId\":\"recXXX\",\"cells\":{\"fldId\":\"value\"}}]'"
+  }
+}

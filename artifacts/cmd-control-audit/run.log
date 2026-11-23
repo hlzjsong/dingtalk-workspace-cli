@@ -1,0 +1,215 @@
+[000] denied_permission        rc=4   0.7s dws chat group update-settings --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --setting-key 
+[001] denied_permission        rc=4   0.9s dws aitable export data --base-id R1zknDm0WR3e9YpECdkKkvpQVBQEx5rG --scope all --export-fo 
+[002] denied_permission        rc=4   1.0s dws chat +chat-search --query DWS 
+[003] denied_permission        rc=5   0.8s dws chat +chat-members-list --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --single-page code=5
+[004] denied_permission        rc=4   0.7s dws chat bot search --query 秦磊 
+[005] denied_permission        rc=4   0.8s dws chat +search-msg --group cid5ciqoOtl+1RwWHI7b0MEog== --query DWS 
+[006] denied_permission        rc=4   0.8s dws chat group rename --id cid5ciqoOtl+1RwWHI7b0MEog== --name 【忽略】DWS自动巡检测试群 
+[007] denied_permission        rc=4   0.6s dws contact user get-self 
+[008] denied_permission        rc=4   0.7s dws aitable base search --query DWS 
+[009] denied_permission        rc=4   0.7s dws aitable base update --base-id Qnp9zOoBVBZzkMqbTlzMwBqkV1DK0g6l --name 【忽略】DWS自动测试R6临时B 
+[010] denied_permission        rc=4   0.8s dws aitable template search --query 项目 
+[011] denied_permission        rc=4   1.6s dws aitable workflow list --base-id Qnp9zOoBVBZzkMqbTlzMwBqkV1DK0g6l 
+[012] denied_permission        rc=1   0.9s dws doc +search --query DWS测试 
+[013] denied_permission        rc=1   0.6s dws doc +list --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG 
+[014] denied_permission        rc=4   0.7s dws doc block list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 
+[015] denied_permission        rc=1   0.7s dws drive +list --folder R1zknDm0WR3e9YpECdkKeB2PVBQEx5rG 
+[016] denied_permission        rc=4   1.2s dws drive +info --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 
+[017] denied_permission        rc=4   0.6s dws drive +star-list 
+[018] denied_permission        rc=4   0.8s dws drive +star-add --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 
+[019] denied_permission        rc=4   1.3s dws drive +inspect --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 
+[020] denied_permission        rc=4   1.2s dws drive quota 
+[021] denied_permission        rc=4   0.8s dws drive permission list --node Gl6Pm2Db8D3mpNBdCy4ZZe9vJxLq0Ee4 
+[022] denied_permission        rc=4   0.7s dws doc template list 
+[023] denied_permission        rc=4   0.7s dws oa +list-forms 
+[024] denied_permission        rc=4   0.8s dws oa approval list-pending --create-time-from 2026-08-01 --create-time-to 2026-11-16 
+[025] denied_permission        rc=4   0.7s dws oa +my-initiated 
+[026] denied_permission        rc=4   0.8s dws calendar event list --start 2026-11-09 --end 2026-11-23 
+[027] denied_permission        rc=4   1.1s dws calendar event get --id dlJNblUzTGd2d1VCZXZtVVJGWC9wZz09 
+[028] denied_permission        rc=4   0.8s dws calendar busy search --start 2026-11-09 --end 2026-11-23 --users 1047680 
+[029] denied_permission        rc=4   0.7s dws calendar room list-groups 
+[030] denied_permission        rc=4   0.7s dws calendar attendee list --event dWxrdnhSUkIrZE5FU1VKN24welZpdz09 
+[031] denied_permission        rc=4   0.7s dws calendar book list 
+[032] denied_permission        rc=4   0.8s dws todo +get-my-tasks 
+[033] denied_permission        rc=4   0.7s dws todo task get --task-id 58933219661 
+[034] denied_permission        rc=4   0.8s dws minutes +list-mine 
+[035] denied_permission        rc=4   0.7s dws minutes +list-shared 
+[036] denied_permission        rc=1   0.7s dws minutes +detail --id 76327569643533303937333135345f34393339343438385f32 --artifacts ba 
+[037] denied_permission        rc=1   1.1s dws minutes +detail --id 76327569643533303937333135345f34393339343438385f32 --artifacts ke 
+[038] denied_permission        rc=1   0.9s dws minutes +detail --ids 76327569643533303937333135345f34393339343438385f32,7632756964353 
+[039] denied_permission        rc=1   0.8s dws minutes +action-items --id 76327569643533303937333135345f34393339343438385f32 
+[040] denied_permission        rc=4   0.6s dws minutes audio-memo list 
+[041] denied_permission        rc=4   0.7s dws minutes mind-graph status --id 76327569643533303937333135345f34393339343438385f32 
+[042] denied_permission        rc=4   0.6s dws report template list 
+[043] denied_permission        rc=4   0.7s dws report template get --name 工作日报 
+[044] denied_permission        rc=4   0.6s dws report inbox list --start 2026-11-09T00:00:00+08:00 --end 2026-11-16T23:59:59+08:00 -- 
+[045] denied_permission        rc=4   1.1s dws report outbox list --start 2026-11-09T00:00:00+08:00 --end 2026-11-16T23:59:59+08:00 - 
+[046] denied_permission        rc=4   0.6s dws report +report-latest 
+[047] denied_permission        rc=4   0.7s dws devdoc article search --query MCP 
+[048] denied_permission        rc=4   0.7s dws ding +list 
+[049] denied_permission        rc=4   0.9s dws wiki +space-list 
+[050] denied_permission        rc=4   0.6s dws sheet range read --node mExel2BLV54XxenNu7XQXAOvWgk9rpMq 
+[051] denied_permission        rc=4   0.7s dws whiteboard +query --node o14dA3GK8g5NE7B2IvzjkngwV9ekBD76 --view all 
+[052] denied_permission        rc=4   0.8s dws aitable chart widgets-example 
+[053] denied_permission        rc=4   0.7s dws aitable dashboard config-example 
+[054] denied_permission        rc=4   0.8s dws aitable +chart-widgets-example 
+[055] denied_permission        rc=4   0.6s dws aitable +dashboard-config-example 
+[056] denied_permission        rc=4   0.8s dws aitable workflow edit-example 
+[057] denied_permission        rc=4   0.6s dws attendance adjustment search 
+[058] denied_permission        rc=4   0.7s dws attendance class search 
+[059] denied_permission        rc=4   0.9s dws attendance group search 
+[060] denied_permission        rc=4   0.6s dws attendance approve leave-types 
+[061] denied_permission        rc=4   1.1s dws attendance overtime search 
+[062] denied_permission        rc=4   1.0s dws attendance +list-leave-types 
+[063] denied_permission        rc=4   0.7s dws attendance +search-adjustment-rule 
+[064] denied_permission        rc=4   0.7s dws attendance +search-class 
+[065] denied_permission        rc=4   0.9s dws attendance +search-overtime-rule 
+[066] denied_permission        rc=4   0.8s dws attendance vacation types 
+[067] denied_permission        rc=4   0.7s dws calendar event list 
+[068] denied_permission        rc=4   0.7s dws calendar event suggest 
+[069] denied_permission        rc=4   0.7s dws calendar +agenda 
+[070] denied_permission        rc=4   0.7s dws calendar +book-list 
+[071] denied_permission        rc=4   1.1s dws calendar +conflicts 
+[072] denied_permission        rc=4   0.8s dws calendar +free-slots 
+[073] denied_permission        rc=4   0.9s dws calendar +my-free 
+[074] denied_permission        rc=4   0.8s dws calendar +next-event 
+[075] denied_permission        rc=4   0.6s dws calendar +room-groups 
+[076] denied_permission        rc=4   0.8s dws calendar +today 
+[077] denied_permission        rc=4   0.6s dws calendar +tomorrow 
+[078] denied_permission        rc=4   1.1s dws calendar +week 
+[079] denied_permission        rc=4   0.8s dws chat list-all-conversations 
+[080] denied_permission        rc=4   0.9s dws chat group list-join-validations 
+[081] denied_permission        rc=4   0.7s dws chat message list-favorites 
+[082] denied_permission        rc=4   0.8s dws chat group list-all 
+[083] denied_permission        rc=4   0.7s dws chat group list-my-groups 
+[084] denied_permission        rc=4   0.6s dws chat emotion list 
+[085] denied_permission        rc=4   0.7s dws chat message list-focused 
+[086] denied_permission        rc=4   0.8s dws chat list-top-conversations 
+[087] denied_permission        rc=4   0.7s dws chat category list 
+[088] denied_permission        rc=4   0.7s dws chat message list-mentions 
+[089] denied_permission        rc=4   0.8s dws chat message search-advanced 
+[090] denied_permission        rc=4   0.7s dws chat message list-all 
+[091] denied_permission        rc=4   0.7s dws chat bot search 
+[092] denied_permission        rc=4   0.6s dws chat +recent-conversations 
+[093] denied_permission        rc=4   0.5s dws chat +at-me 
+[094] denied_permission        rc=4   0.8s dws chat +chat-list 
+[095] denied_permission        rc=4   0.6s dws chat +chat-list-all 
+[096] denied_permission        rc=4   0.6s dws chat +chat-list-join-requests 
+[097] denied_permission        rc=4   0.6s dws chat +chat-list-mine 
+[098] denied_permission        rc=4   0.8s dws chat +conversation-list 
+[099] denied_permission        rc=4   0.7s dws chat +messages-list-unread-conversations 
+[100] denied_permission        rc=4   0.7s dws chat +my-groups 
+[101] denied_permission        rc=4   0.7s dws chat +unread-chats 
+[102] denied_permission        rc=4   0.8s dws chat message list-unread-conversations 
+[103] denied_permission        rc=4   0.6s dws contact ext-field list 
+[104] denied_permission        rc=4   0.7s dws contact +friend-request-list 
+[105] denied_permission        rc=4   0.7s dws contact +friend-list 
+[106] denied_permission        rc=4   0.7s dws contact +me 
+[107] denied_permission        rc=4   0.7s dws contract file-directories 
+[108] denied_permission        rc=4   0.9s dws contract project import-template 
+[109] denied_permission        rc=4   0.7s dws contract record list 
+[110] denied_permission        rc=4   0.7s dws contract record quantity-by-type 
+[111] denied_permission        rc=4   0.8s dws contract subject import-template 
+[112] denied_permission        rc=4   0.8s dws dev app list 
+[113] denied_permission        rc=4   0.6s dws dev mcp service list 
+[114] denied_permission        rc=4   0.7s dws devapp +list 
+[115] ok                       rc=0   0.1s dws dingtalk-tag connect list 
+[116] denied_permission        rc=4   0.6s dws doc list 
+[117] denied_permission        rc=4   0.9s dws doc search 
+[118] denied_permission        rc=1   1.1s dws doc +list 
+[119] denied_permission        rc=1   0.6s dws doc +search 
+[120] denied_permission        rc=1   0.7s dws doc +template-list 
+[121] denied_permission        rc=4   0.7s dws drive star list 
+[122] denied_permission        rc=4   0.7s dws drive list 
+[123] denied_permission        rc=4   1.1s dws drive list-spaces 
+[124] denied_permission        rc=4   0.8s dws drive quota apps 
+[125] denied_permission        rc=4   0.9s dws drive recent 
+[126] denied_permission        rc=4   0.7s dws drive recycle list 
+[127] denied_permission        rc=1   1.0s dws drive +recent 
+[128] denied_permission        rc=4   0.9s dws drive +recycle-list 
+[129] ok                       rc=0   0.7s dws event list 
+[130] denied_permission        rc=4   0.8s dws minutes list all 
+[131] denied_permission        rc=4   0.8s dws minutes list mine 
+[132] denied_permission        rc=4   0.9s dws minutes hot-word list 
+[133] denied_permission        rc=4   0.8s dws minutes list shared 
+[134] denied_permission        rc=4   0.8s dws minutes tag list 
+[135] denied_permission        rc=4   0.7s dws minutes +action-items 
+[136] denied_permission        rc=4   0.8s dws minutes +list-all 
+[137] denied_permission        rc=4   0.9s dws minutes +transcript 
+[138] denied_permission        rc=4   0.9s dws oa approval list-executed 
+[139] denied_permission        rc=4   0.6s dws oa approval list-cc 
+[140] denied_permission        rc=4   0.8s dws oa approval list-submitted 
+[141] denied_permission        rc=4   0.8s dws oa approval list-pending 
+[142] denied_permission        rc=4   0.8s dws oa approval list-forms 
+[143] denied_permission        rc=4   1.2s dws oa +done-approvals 
+[144] denied_permission        rc=4   0.7s dws oa +list-executed 
+[145] denied_permission        rc=4   1.0s dws oa +list-submitted 
+[146] denied_permission        rc=4   0.8s dws report outbox list 
+[147] denied_permission        rc=4   1.2s dws report +outbox-list 
+[148] denied_permission        rc=4   0.7s dws todo task list 
+[149] denied_permission        rc=4   1.2s dws todo tag list 
+[150] denied_permission        rc=4   0.8s dws todo +created-todos 
+[151] denied_permission        rc=4   0.7s dws todo +due-today 
+[152] denied_permission        rc=4   0.8s dws todo +get-related-tasks 
+[153] denied_permission        rc=4   0.6s dws todo +overdue 
+[154] denied_permission        rc=4   1.1s dws whiteboard template personal list 
+[155] denied_permission        rc=4   0.7s dws whiteboard template public list 
+[156] denied_permission        rc=4   1.1s dws wiki space list 
+[157] denied_permission        rc=4   1.2s dws aitable export data --base-id R1zkn... --task-id Export-eyJ1... 
+[158] denied_permission        rc=4   0.6s dws chat group update-settings --conversation-id cid5ciqoOtl+1RwWHI7b0MEog== --setting-key 
+[159] denied_permission        rc=4   0.8s dws aitable base create --name 【忽略】DWS自动测试R7Base 
+[160] denied_permission        rc=4   0.8s dws aitable table create --base-id a9E05... --name 【忽略】R7测试表 
+[161] denied_permission        rc=4   0.8s dws aitable field create --base-id ... --table-id z1kbGkP --name R7测试文本 --type text 
+[162] api_or_business_error    rc=5   0.1s dws aitable record create --base-id ... --table-id z1kbGkP --records [{"cells":{...}}] code=5
+[163] denied_permission        rc=4   0.9s dws aitable record query --base-id ... --table-id z1kbGkP 
+[164] api_or_business_error    rc=5   0.1s dws aitable record update --base-id ... --table-id ... --records [{"recordId":"MI0rKAkHW5" code=5
+[165] denied_permission        rc=4   0.8s dws aitable record delete --base-id ... --table-id ... --record-ids MI0rKAkHW5 --yes 
+[166] denied_permission        rc=4   0.8s dws aitable view create --base-id ... --table-id ... --view-type Grid --name 【忽略】R7视图 
+[167] denied_permission        rc=4   0.7s dws aitable view delete --base-id ... --table-id ... --view-id MRvsbKx --yes 
+[168] denied_permission        rc=4   1.5s dws aitable dashboard create --base-id a9E05... --name 【忽略】R7看板 
+[169] denied_permission        rc=4   1.0s dws aitable dashboard delete --base-id ... --dashboard-id dashboard-7436... --yes 
+[170] api_or_business_error    rc=5   0.1s dws aitable import upload --base-id ... --file-name test_import.csv code=5
+[171] denied_permission        rc=4   0.9s dws aitable attachment upload --base-id ... --file-name r7test.txt --size 36 
+[172] gated_confirmation       rc=3   0.1s dws aitable supabase api-key create --base-id a9E05... 
+[173] api_or_business_error    rc=1   0.7s dws aitable supabase api-key list --base-id a9E05... 
+[174] local_validation         rc=3   0.1s dws aitable supabase api-key revoke --base-id a9E05... 
+[175] denied_permission        rc=4   1.7s dws doc create --title 【忽略】DWS自动测试R7文档 --content ... 
+[176] denied_permission        rc=4   0.8s dws doc +doc-append --node Obva... --text 【忽略】R7追加段 --yes 
+[177] denied_permission        rc=4   0.9s dws doc block insert --node Obva... --content 【忽略】R7插入块 
+[178] denied_permission        rc=4   0.9s dws doc block update --node Obva... --block-id mwj2nmxeqmj6eca9ie --content 【忽略】R7块已更新 
+[179] denied_permission        rc=4   0.7s dws doc block delete --node Obva... --block-id mwj2nmxeqmj6eca9ie --yes 
+[180] denied_permission        rc=4   0.7s dws doc comment create --node Obva... --content 【忽略】R7测试评论 
+[181] denied_permission        rc=4   0.6s dws doc comment delete --node ... --comment-key ... --yes 
+[182] denied_permission        rc=4   0.6s dws drive +delete --node Obva... --yes 
+[183] api_or_business_error    rc=5   0.1s dws doc media insert --node Obva... --file test_upload.txt --yes code=5
+[184] denied_permission        rc=4   0.8s dws drive +create-folder --name 【忽略】R7测试文件夹 --yes 
+[185] local_validation         rc=3   0.1s dws drive mkdir code=3
+[186] api_or_business_error    rc=5   0.1s dws drive +upload --file test_upload.txt --workspace 1nRzl... --yes 
+[187] api_or_business_error    rc=5   0.1s dws doc import --file test_upload.txt --folder R1zkn... --yes code=5
+[188] denied_permission        rc=4   0.7s dws drive comment create-v2 --node Y1OQ... --content 【忽略】R7文件评论 --yes 
+[189] denied_permission        rc=4   0.8s dws drive +delete --node Y1OQ... --yes 
+[190] denied_permission        rc=4   0.7s dws drive permission apply --node Gl6Pm... --role READER --users 1033445 --yes 
+[191] denied_permission        rc=4   1.1s dws minutes upload create --file-name r7fake.mp3 --file-size 1024 --yes 
+[192] denied_permission        rc=4   0.9s dws minutes +summary --id 763275696435313434... --content 【忽略】R7测试纪要覆盖 --yes 
+[193] denied_permission        rc=4   1.0s dws minutes +update --id 763275696435333039... --title 【忽略】R6测试听记 --yes 
+[194] gated_confirmation       rc=3   0.1s dws minutes +prepare-asr --words DWSR7测试热词 code=3
+[195] denied_permission        rc=4   1.0s dws minutes hot-word delete --words DWSR7测试热词 --yes 
+[196] denied_permission        rc=4   1.1s dws sheet csv-put --node kDnRL... --sheet-id Sheet1 --start-cell A1 --csv ... --yes 
+[197] denied_permission        rc=4   0.7s dws sheet range read --node kDnRL... --range A1:B2 
+[198] local_validation         rc=3   0.1s dws report entry submit --template-id 1526df... --contents-file report_contents_r7.json -- code=3
+[199] denied_permission        rc=4   1.0s dws oa approval tasks --instance-id N_B2RjOZTEGzz1a6sjE-Gg01801791450157 
+[200] denied_permission        rc=4   0.7s dws oa approval detail --instance-id N_B2RjOZTEGzz1a6sjE-Gg01801791450157 
+[201] denied_permission        rc=4   0.8s dws oa approval records --instance-id N_B2RjOZTEGzz1a6sjE-Gg01801791450157 
+[202] denied_permission        rc=4   0.7s dws dev app credentials get --unified-app-id 3be8340d-c4fc-4f04-8cf0-761c6b265acf 
+[203] ok                       rc=0  11.5s dws event consume user_im_message_receive_at --duration 10s 
+[204] denied_permission        rc=4   1.3s dws aitable +advperm-enable --base-id a9E05... --yes 
+[205] denied_permission        rc=4   1.3s dws aitable +role-create --base-id a9E05... --name 【忽略】R7测试角色 --yes 
+[206] denied_permission        rc=4   0.6s dws hrbrain talent-pool list 
+
+==== SUMMARY ====
+executed=207 dup_skipped=0
+api_or_business_error    7
+denied_permission        192
+gated_confirmation       2
+local_validation         3
+ok                       3
