@@ -1978,6 +1978,7 @@ func configureLogLevel(flags *GlobalFlags) {
 	defer fileLoggerMu.Unlock()
 	previous := fileLogger
 	fileLogger = logger
+	logging.SetDiagnosticLogger(logger.Logger)
 	slog.SetDefault(defaultLogger)
 	if previous != nil {
 		_ = previous.Close()
@@ -1998,6 +1999,7 @@ func FileLoggerInstance() *slog.Logger {
 func CloseFileLogger() {
 	fileLoggerMu.Lock()
 	defer fileLoggerMu.Unlock()
+	logging.SetDiagnosticLogger(nil)
 	if fileLogger != nil {
 		_ = fileLogger.Close()
 		fileLogger = nil

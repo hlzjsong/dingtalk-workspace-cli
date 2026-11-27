@@ -92,7 +92,14 @@ func MarkAccessTokenStale(configDir string) error {
 // When the stored token no longer matches, the newer token is returned without
 // calling the refresh endpoint. Refresh failures leave the stored credential in
 // place; login/logout remain the only owners of credential deletion.
-func (p *OAuthProvider) ForceRefreshRejectedToken(ctx context.Context, rejectedAccessToken string) (string, error) {
+func (p *OAuthProvider) ForceRefreshRejectedToken(ctx context.Context, rejectedAccessToken string) (result string, resultErr error) {
+	ctx, diagnostic := beginRefreshDiagnostic(ctx, "rejected_access_token")
+	diagnostic.stage = "input_validation"
+	defer func() {
+		if resultErr != nil {
+			diagnostic.record("auth.refresh.request_failed", resultErr)
+		}
+	}()
 	if p == nil || strings.TrimSpace(p.configDir) == "" {
 		return "", fmt.Errorf("config directory is empty")
 	}
@@ -108,6 +115,8 @@ func (p *OAuthProvider) ForceRefreshRejectedToken(ctx context.Context, rejectedA
 	key := newRejectedTokenRefreshKey(p.configDir, profile, rejectedAccessToken)
 	call, leader := beginRejectedTokenRefresh(key)
 	if !leader {
+		diagnostic.stage = "coalesced_wait"
+		diagnostic.record("auth.refresh.coalesced", nil, "request_sent", false)
 		select {
 		case <-call.done:
 			return call.token, call.err
@@ -126,36 +135,55 @@ func (p *OAuthProvider) forceRefreshRejectedTokenOnce(
 	profile string,
 	rejectedAccessToken string,
 	key rejectedTokenRefreshKey,
-) (string, error, bool) {
+) (result string, resultErr error, recordFailure bool) {
+	ctx, diagnostic := beginRefreshDiagnostic(ctx, "rejected_access_token")
+	diagnostic.record("auth.refresh.started", nil)
+	defer func() {
+		if resultErr != nil {
+			diagnostic.record("auth.refresh.failed", resultErr)
+		} else {
+			diagnostic.record("auth.refresh.completed", nil)
+		}
+	}()
+	diagnostic.stage = "acquire_lock"
 	lock, err := oauthAcquireLock(ctx, p.configDir)
 	if err != nil {
 		return "", fmt.Errorf("acquiring dual lock: %w", err), false
 	}
 	defer lock.Release()
+	diagnostic.record("auth.refresh.lock_acquired", nil, "lock_waited", lock.Waited)
+	diagnostic.stage = "load_token"
 
 	data, err := loadOAuthTokenUnderHeldLock(p.configDir, profile)
 	if err != nil {
 		return "", fmt.Errorf("reload rejected token: %w", err), false
 	}
+	diagnostic.token(data)
 	current := strings.TrimSpace(data.AccessToken)
 	if current == "" {
 		clearRejectedTokenRefreshFailure(key)
 		return "", fmt.Errorf("stored access token is empty"), false
 	}
 	if current != rejectedAccessToken {
+		diagnostic.record("auth.refresh.newer_token_reused", nil, "request_sent", false)
 		clearRejectedTokenRefreshFailure(key)
 		return current, nil, false
 	}
 	if cachedErr := recentRejectedTokenRefreshFailure(key); cachedErr != nil {
+		diagnostic.stage = "failure_cooldown"
+		diagnostic.record("auth.refresh.cached_failure", cachedErr, "request_sent", false)
 		return "", cachedErr, false
 	}
+	diagnostic.stage = "refresh_expiry"
 	if !data.IsRefreshTokenValid() {
 		return "", fmt.Errorf("refresh_token 已过期"), true
 	}
+	diagnostic.stage = "persistence_preflight"
 	if err := preflightTokenRefreshPersistence(p.configDir, data); err != nil {
 		return "", fmt.Errorf("本地登录态无法安全更新: %w", err), true
 	}
 
+	diagnostic.stage = "exchange_token"
 	refreshed, err := oauthRefreshToken(p, ctx, data)
 	if err != nil {
 		return "", err, true

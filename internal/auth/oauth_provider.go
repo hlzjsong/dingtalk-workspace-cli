@@ -822,6 +822,9 @@ func (p *OAuthProvider) GetTokenSnapshotForProfile(ctx context.Context, profile 
 func (p *OAuthProvider) getTokenSnapshotForProfile(ctx context.Context, profile string, load func() (*TokenData, error)) (*TokenData, error) {
 	data, err := load()
 	if err != nil {
+		_, diagnostic := beginRefreshDiagnostic(ctx, "token_resolution")
+		diagnostic.stage = "load_token"
+		diagnostic.record("auth.refresh.unavailable", err)
 		if errors.Is(err, ErrTokenDataNotFound) || os.IsNotExist(err) {
 			return nil, fmt.Errorf("%s: %w", i18n.T("未登录，请运行 dws auth login"), ErrTokenDataNotFound)
 		}
@@ -866,6 +869,10 @@ func (p *OAuthProvider) getTokenSnapshotForProfile(ctx context.Context, profile 
 		return nil, fmt.Errorf("%s: %w", i18n.T("refresh_token 刷新失败"), rErr)
 	} else {
 		_ = oauthMarkProfile(p.configDir, profileSelector, ProfileStatusExpired)
+		_, diagnostic := beginRefreshDiagnostic(ctx, "access_token_expiry")
+		diagnostic.stage = "refresh_expiry"
+		diagnostic.token(data)
+		diagnostic.record("auth.refresh.failed", fmt.Errorf("refresh credential unavailable"))
 	}
 
 	if data.isOIDCSession() {
@@ -921,7 +928,17 @@ func (p *OAuthProvider) lockedRefresh(ctx context.Context) (*TokenData, error) {
 	return p.lockedRefreshForProfile(ctx, RuntimeProfile())
 }
 
-func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile string) (*TokenData, error) {
+func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile string) (result *TokenData, resultErr error) {
+	ctx, diagnostic := beginRefreshDiagnostic(ctx, "access_token_expiry")
+	diagnostic.record("auth.refresh.started", nil)
+	defer func() {
+		if resultErr != nil {
+			diagnostic.record("auth.refresh.failed", resultErr)
+		} else {
+			diagnostic.record("auth.refresh.completed", nil)
+		}
+	}()
+	diagnostic.stage = "acquire_lock"
 	// Acquire dual-layer lock (process-level + file-level)
 	lock, err := oauthAcquireLock(ctx, p.configDir)
 	if err != nil {
@@ -931,10 +948,13 @@ func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile str
 
 	// Double-check: re-load from disk — another goroutine/process may have refreshed
 	// while we were waiting for the lock.
+	diagnostic.record("auth.refresh.lock_acquired", nil, "lock_waited", lock.Waited)
+	diagnostic.stage = "load_token"
 	data, err := loadOAuthTokenUnderHeldLock(p.configDir, profile)
 	if err != nil {
 		return nil, err
 	}
+	diagnostic.token(data)
 	if data.IsAccessTokenValid() {
 		if p.logger != nil {
 			if lock.Waited {
@@ -947,9 +967,11 @@ func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile str
 	}
 
 	// Still expired — we need to actually refresh.
+	diagnostic.stage = "refresh_expiry"
 	if !data.IsRefreshTokenValid() {
 		return nil, fmt.Errorf("refresh_token 已过期")
 	}
+	diagnostic.stage = "persistence_preflight"
 	if err := preflightTokenRefreshPersistence(p.configDir, data); err != nil {
 		return nil, fmt.Errorf("%s: %w", i18n.T("本地登录态无法安全更新"), err)
 	}
@@ -957,6 +979,7 @@ func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile str
 	if p.logger != nil {
 		p.logger.Debug("refreshing token (dual-locked)")
 	}
+	diagnostic.stage = "exchange_token"
 	refreshed, rErr := oauthRefreshToken(p, ctx, data)
 	// OIDC credentials stay bound to the selected application and Portal. A
 	// rejected refresh never authorizes reading another credential slot.
@@ -973,14 +996,20 @@ func (p *OAuthProvider) lockedRefreshForProfile(ctx context.Context, profile str
 		"user_id", strings.TrimSpace(data.UserID),
 		"error", rErr,
 	)
+	diagnostic.record("auth.refresh.attempt_failed", rErr, "fallback", "organization_mirror")
+	diagnostic.stage = "organization_mirror"
 	fallback, fErr := p.refreshFromOrgSlot(ctx, data)
 	if fErr != nil {
+		diagnostic.record("auth.refresh.fallback_failed", fErr)
 		logging.AuthDebug("auth.refresh.fallback.unavailable", "error", fErr)
 		// The organization mirror may be absent for long-lived local logins
 		// that predate mirror publication. Recover from the legacy global
 		// slot before giving up.
+		diagnostic.stage = "legacy_recovery"
 		if recovered, recoverErr := p.recoverRefreshFromLegacyGlobalSlot(ctx, data, rErr); recoverErr == nil {
 			return recovered, nil
+		} else {
+			diagnostic.record("auth.refresh.fallback_failed", recoverErr)
 		}
 		return nil, rErr
 	}

@@ -24,6 +24,7 @@ import (
 	"io"
 	"log/slog"
 	"net/http"
+	"net/http/httptrace"
 	"net/url"
 	"os"
 	"slices"
@@ -185,6 +186,7 @@ func (p *OAuthProvider) exchangeCodeViaMCPClientID(ctx context.Context, code, cl
 }
 
 func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *TokenData) (*TokenData, error) {
+	refreshStage(ctx, "credentials")
 	if data.isOIDCSession() {
 		if err := ctx.Err(); err != nil {
 			return nil, err
@@ -207,6 +209,7 @@ func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *Token
 		// Fallback for legacy tokens without stored clientId
 		clientID = ClientID()
 	}
+	refreshStage(ctx, "load_client_secret")
 	clientSecret, secretErr := LoadClientSecretStrict(clientID)
 	if secretErr != nil {
 		return nil, fmt.Errorf("无法刷新 token: Client Secret 存储冲突或不可读，请重新登录: %w", secretErr)
@@ -228,6 +231,7 @@ func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *Token
 		}
 	}
 
+	refreshStage(ctx, "validate_client_credentials")
 	if clientID == "" || clientSecret == "" || strings.HasPrefix(clientSecret, "<") {
 		return nil, fmt.Errorf("无法刷新 token: 缺少 clientId 或 clientSecret，请重新登录")
 	}
@@ -242,6 +246,7 @@ func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *Token
 	if err != nil {
 		return nil, err
 	}
+	refreshStage(ctx, "parse_response")
 	updated, err := p.parseTokenResponse(resp)
 	if err != nil {
 		return nil, err
@@ -261,6 +266,7 @@ func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *Token
 
 	// Refresh runs under lockedRefresh's dual-layer lock; use the lock-free
 	// saver to avoid re-acquiring the non-reentrant lock (deadlock).
+	refreshStage(ctx, "save_token")
 	if err := oauthSaveTokenLocked(p.configDir, updated); err != nil {
 		return nil, fmt.Errorf("保存刷新后的 token 失败（旧 refresh_token 已失效，请重新登录）: %w", err)
 	}
@@ -269,6 +275,7 @@ func (p *OAuthProvider) refreshWithRefreshToken(ctx context.Context, data *Token
 
 // refreshViaMCP refreshes token via MCP proxy.
 func (p *OAuthProvider) refreshViaMCP(ctx context.Context, data *TokenData) (*TokenData, error) {
+	refreshStage(ctx, "credentials")
 	oidcSession := data.isOIDCSession()
 	// Use stored clientId from token data
 	clientID := data.ClientID
@@ -315,6 +322,7 @@ func (p *OAuthProvider) refreshViaMCP(ctx context.Context, data *TokenData) (*To
 	if err != nil {
 		return nil, err
 	}
+	refreshStage(ctx, "parse_response")
 	updated, err := p.parseMCPTokenResponse(resp)
 	if err != nil {
 		if oidcSession {
@@ -348,13 +356,36 @@ func (p *OAuthProvider) refreshViaMCP(ctx context.Context, data *TokenData) (*To
 
 	// Refresh runs under lockedRefresh's dual-layer lock; use the lock-free
 	// saver to avoid re-acquiring the non-reentrant lock (deadlock).
+	refreshStage(ctx, "save_token")
 	if err := oauthSaveTokenLocked(p.configDir, updated); err != nil {
 		return nil, fmt.Errorf("保存刷新后的 token 失败（旧 refresh_token 已失效，请重新登录）: %w", err)
 	}
 	return updated, nil
 }
 
-func (p *OAuthProvider) postJSON(ctx context.Context, endpoint string, body any) ([]byte, error) {
+func (p *OAuthProvider) postJSON(ctx context.Context, endpoint string, body any) (result []byte, resultErr error) {
+	var diagnostic *refreshDiagnostic
+	var networkTrace *refreshHTTPTrace
+	var diagnosticFields []any
+	if requestBody, ok := body.(map[string]string); ok && requestBody["grantType"] == "refresh_token" {
+		ctx, diagnostic = beginRefreshDiagnostic(ctx, "token_exchange")
+		diagnostic.attempt++
+		diagnostic.stage = "http_request"
+		networkTrace = newRefreshHTTPTrace()
+		ctx = httptrace.WithClientTrace(ctx, networkTrace.trace())
+		if deadline, ok := ctx.Deadline(); ok {
+			diagnosticFields = append(diagnosticFields, "context_remaining_ms", time.Until(deadline).Milliseconds())
+		}
+		defer func() {
+			fields := append(networkTrace.fields(), diagnosticFields...)
+			if resultErr != nil {
+				diagnostic.record("auth.refresh.http_failed", resultErr, fields...)
+			} else {
+				diagnostic.record("auth.refresh.http_completed", nil, fields...)
+			}
+		}()
+	}
+	refreshStage(ctx, "create_request")
 	b, err := json.Marshal(body)
 	if err != nil {
 		return nil, fmt.Errorf("marshaling request: %w", err)
@@ -364,19 +395,39 @@ func (p *OAuthProvider) postJSON(ctx context.Context, endpoint string, body any)
 		return nil, fmt.Errorf("creating request: %w", err)
 	}
 	req.Header.Set("Content-Type", "application/json")
+	if diagnostic != nil {
+		// A local request ID links client diagnostics to server-side traces.
+		req.Header.Set("EagleEye-TraceId", strings.ReplaceAll(diagnostic.id, "-", ""))
+	}
 	applyEditionEnterpriseCredentialHeaders(req)
 
 	client := p.httpClient
 	if client == nil {
 		client = oauthHTTPClient
 	}
+	if diagnostic != nil {
+		diagnosticFields = append(diagnosticFields, "client_timeout_ms", client.Timeout.Milliseconds())
+	}
+	refreshStage(ctx, "send_request")
 	resp, err := netpolicy.Do(client, req)
 	if err != nil {
 		return nil, fmt.Errorf("sending request: %w", err)
 	}
 	defer resp.Body.Close()
 
+	refreshStage(ctx, "read_response")
 	data, readErr := io.ReadAll(io.LimitReader(resp.Body, config.MaxResponseBodySize))
+	if diagnostic != nil {
+		diagnosticFields = append(diagnosticFields, "http_status", resp.StatusCode,
+			"response_bytes_read", len(data), "response_limit_reached", len(data) >= config.MaxResponseBodySize,
+			"response_read_failed", readErr != nil, "business_code", refreshBusinessCode(data),
+			"server_network_cause", "not_established_by_http_status")
+		if readErr != nil {
+			reason, evidence := refreshDiagnosticReason(readErr, "read_response")
+			diagnosticFields = append(diagnosticFields, "body_read_reason", reason,
+				"body_read_evidence", evidence, "body_read_error_types", refreshErrorTypes(readErr))
+		}
+	}
 	if resp.StatusCode != http.StatusOK {
 		// Preserve structured HTTP status semantics even when the response
 		// body is truncated. The body is diagnostic-only here, so read it
