@@ -20,12 +20,14 @@ import (
 	"time"
 
 	"github.com/DingTalk-Real-AI/dingtalk-workspace-cli/internal/app"
+	"github.com/DingTalk-Real-AI/dingtalk-workspace-cli/internal/runtimecontext"
 	"github.com/DingTalk-Real-AI/dingtalk-workspace-cli/internal/telemetry"
 )
 
 var (
 	appExecute                = app.ExecuteWithTelemetry
 	runSchemaCacheBuilder     = app.RunSchemaCacheBuilder
+	runRuntimeContextWorker   = runtimecontext.RunWorker
 	resolveTelemetryIdentity  = app.ResolveTelemetryIdentity
 	submitTelemetry           = telemetry.Submit
 	snapshotTelemetryIdentity = startTelemetryIdentity
@@ -39,6 +41,9 @@ func main() {
 }
 
 func run() int {
+	if handled, code := runRuntimeContextWorker(os.Args[1:], os.Stdout); handled {
+		return code
+	}
 	if handled, code := runSchemaCacheBuilder(os.Args[1:], os.Stdout); handled {
 		return code
 	}

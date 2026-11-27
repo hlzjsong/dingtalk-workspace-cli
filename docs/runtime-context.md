@@ -58,6 +58,17 @@ publication preserves unrelated files beside the executable. Previous-version ca
 alone and are not used. Failure of both locations leaves the context unavailable
 without blocking login or business requests.
 
+On Linux (excluding OpenHarmony), UMID initialization runs in a private,
+short-lived invocation of the same executable. A three-second parent deadline
+covers worker startup, payload resolution and native initialization. The parent
+kills and reaps a stalled worker; a native crash, nonzero exit, oversized output
+or invalid response leaves UMID unavailable and login/business requests continue
+without it. Worker output is bounded and captured privately; neither native
+stderr nor the IPC token is forwarded to the terminal or stored on disk.
+The worker independently resolves and verifies the embedded payload, accepts no
+library path override, and does not send telemetry. Other platforms retain
+their existing loader.
+
 ```mermaid
 flowchart TD
     A[20260909 library and format-2 manifest, no ps] --> B[Resolve executable symlinks]

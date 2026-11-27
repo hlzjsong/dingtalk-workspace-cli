@@ -151,6 +151,32 @@ func TestCrossPlatformCoveragePrivateSchemaBuilderBypassesApp(t *testing.T) {
 	}
 }
 
+func TestCrossPlatformCoverageRuntimeWorkerBypassesPublicExecution(t *testing.T) {
+	testseam.Swap(t, &os.Args, []string{"dws", "--_dws-runtime-context-worker=1"})
+	testseam.Swap(t, &runRuntimeContextWorker, func(args []string, output io.Writer) (bool, int) {
+		if len(args) != 1 || args[0] != "--_dws-runtime-context-worker=1" || output != os.Stdout {
+			t.Fatal("worker invocation changed")
+		}
+		return true, 9
+	})
+	testseam.Swap(t, &runSchemaCacheBuilder, func([]string, io.Writer) (bool, int) {
+		t.Fatal("UMID worker entered schema builder")
+		return false, 0
+	})
+	testseam.Swap(t, &snapshotTelemetryIdentity, func([]string) <-chan app.TelemetryIdentity {
+		t.Fatal("UMID worker collected telemetry identity")
+		return nil
+	})
+	testseam.Swap(t, &appExecute, func() (int, string, string) {
+		t.Fatal("UMID worker executed a business command")
+		return 0, "", ""
+	})
+	testseam.Swap(t, &submitTelemetry, func(telemetry.Event) { t.Fatal("UMID worker submitted telemetry") })
+	if code := run(); code != 9 {
+		t.Fatalf("worker exit=%d", code)
+	}
+}
+
 func TestCrossPlatformCoveragePrivateWorkerBypassesApp(t *testing.T) {
 	t.Setenv("DO_NOT_TRACK", "1")
 	testseam.Swap(t, &os.Args, []string{"dws", "--_dws-telemetry-worker=1"})

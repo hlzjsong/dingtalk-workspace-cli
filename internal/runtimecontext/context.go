@@ -161,13 +161,14 @@ type provider struct {
 	start   nativeStarter
 	locate  libraryLocator
 	timeout time.Duration
+	worker  func(time.Duration) Result
 }
 
 func newProvider(start nativeStarter, locate libraryLocator, timeout time.Duration) *provider {
 	return &provider{start: start, locate: locate, timeout: timeout}
 }
 
-var defaultProvider = newProvider(startNative, resolveLibraryPath, defaultTimeout)
+var defaultProvider = newDefaultProvider()
 
 // Resolve initializes and returns the process-scoped context. It never
 // retries: every caller observes the same immutable outcome.
@@ -177,7 +178,11 @@ func Resolve() Result {
 
 func (p *provider) resolve() Result {
 	p.once.Do(func() {
-		p.result = p.initialize()
+		if p.worker != nil {
+			p.result = p.worker(p.timeout)
+		} else {
+			p.result = p.initialize()
+		}
 	})
 	return p.result
 }
