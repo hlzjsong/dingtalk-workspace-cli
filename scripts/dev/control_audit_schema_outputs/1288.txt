@@ -1,0 +1,551 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval template list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "templates": [
+      {
+        "appType": 0,
+        "attendanceType": 2,
+        "flowTitle": "请假",
+        "gmtModified": 1693885593000,
+        "iconName": "leave",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01KlxdBZ1RwCITwWURk_!!6000000002175-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-C585FA2F-F085-4CE1-9652-4B3CD2F57650"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 1,
+        "flowTitle": "补卡申请",
+        "gmtModified": 1577261030000,
+        "iconName": "leave",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01KlxdBZ1RwCITwWURk_!!6000000002175-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A1CE8128-5BF8-417D-A26A-C6D1FBC7DB52"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 7,
+        "flowTitle": "换班",
+        "gmtModified": 1577261030000,
+        "iconName": "relieve",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01C4MeMd1ZCPcxWUe8q_!!6000000003158-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-DF83A9DA-9A6D-4DFB-936E-0477E5971650"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "收款审批",
+        "gmtModified": 1577261030000,
+        "iconName": "collection",
+        "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01ZHTFgB23qCVfYZxIq_!!6000000007306-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-CED8612E-D646-4FD0-9279-9B48B3C65E37"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "工作总结",
+        "gmtModified": 1577261030000,
+        "iconName": "behavior",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01XQZ14h1Yv0ZtgabEj_!!6000000003120-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-50FD99B1-DC48-46B9-AF27-D10A552DCC29"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 4,
+        "flowTitle": "加班",
+        "gmtModified": 1697135360000,
+        "iconName": "timefades",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01iZVS5g1VMi4M2xN0C_!!6000000002639-2-tps-480-480.png",
+        "newProcess": false,
+        "processCode": "PROC-9EF6701B-BE08-4354-BA50-505C7208441B"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "报销",
+        "gmtModified": 1577261030000,
+        "iconName": "biz",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN0169Fn5R24E16X0jVZ6_!!6000000007358-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-D06DF120-A392-4BE3-8FA5-B1E5CEA7CDEC"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "备用金申请",
+        "gmtModified": 1577261030000,
+        "iconName": "biz",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN0169Fn5R24E16X0jVZ6_!!6000000007358-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-AFA08384-E565-4A30-BC02-FB2E65055DC3"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "付款申请",
+        "gmtModified": 1577261030000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A747CE20-5F8B-4B28-B96E-DA3CA7E7EA35"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 3,
+        "flowTitle": "出差",
+        "gmtModified": 1577261030000,
+        "iconName": "trip",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN011JkyFi29g1Ov9ZBPB_!!6000000008096-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A1334C39-996E-4C98-BDCE-E2CEAACAD479"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 5,
+        "flowTitle": "外出",
+        "gmtModified": 1577261030000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A71F411A-3ED2-4EFF-8E93-D7B3A619FEF3"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "招聘需求",
+        "gmtModified": 1577261031000,
+        "iconName": "love",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN0103C48E1liGYy18eGQ_!!6000000004852-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-7984D2E7-98A8-4A56-9FDF-5AC6B2F785AE"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "绩效自评",
+        "gmtModified": 1577261031000,
+        "iconName": "datacurve",
+        "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01CzHOUC1mu0KX4Nx8J_!!6000000005013-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-F52D29AC-B502-4430-9BF5-9DC283C62779"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "调岗申请",
+        "gmtModified": 1577261031000,
+        "iconName": "jobs",
+        "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01YAC0Pa1LM7OrwrIdZ_!!6000000001284-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-2C8C3174-68D0-47E6-8D54-EEEDEFBA9345"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "用车申请",
+        "gmtModified": 1577261031000,
+        "iconName": "out",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01LDNnNJ1kkGg9ZYS1F_!!6000000004721-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-5F4CD188-66E1-47DE-AA0F-DFED9EDBC594"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "物品领用",
+        "gmtModified": 1577261031000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-35E449E0-956C-46B1-8476-6220898BA852"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "通用审批",
+        "gmtModified": 1577261031000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-BEBBC0D3-3A1F-4799-9DA1-2B64A8B74C8B"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "采购",
+        "gmtModified": 1577261031000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-E1C1108F-FBDD-4091-9EEE-3B89D583B80D"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "名片印制申请",
+        "gmtModified": 1577261031000,
+        "iconName": "attendance_supplementary",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01ukBCDi1ZpngnB6WCK_!!6000000003244-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-D42B20C2-1013-4BEA-B09F-DE3BBB5622E5"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "立项申请",
+        "gmtModified": 1577261031000,
+        "iconName": "leave",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01KlxdBZ1RwCITwWURk_!!6000000002175-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-17375543-7473-4B83-8AA7-38BF0DDCC429"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "紧急问题速报",
+        "gmtModified": 1577261031000,
+        "iconName": "inchapter",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN015dbpMp1KFsO3eINRO_!!6000000001135-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-2C4DD9CD-8027-49AA-969F-B5C33A27BFB2"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "设备巡检",
+        "gmtModified": 1577261031000,
+        "iconName": "maintenance",
+        "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01RsBV4N1pL920AQejY_!!6000000005343-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-519FD2CF-7AFD-4A2C-9EF1-2A0995AA3946"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "售后工单",
+        "gmtModified": 1577261031000,
+        "iconName": "love",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN0103C48E1liGYy18eGQ_!!6000000004852-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-04E5C344-B92A-4519-B506-937305AFF479"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "体验极速审批-申请单示例",
+        "gmtModified": 1577261031000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-71F5F4BD-630E-4252-B8BF-62861D7CF506"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "离职交接",
+        "gmtModified": 1577261031000,
+        "iconName": "exchange",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01ST07Gs25ABP9pzgSS_!!6000000007485-2-tps-480-480.png",
+        "newProcess": false,
+        "processCode": "PROC-BFE006E0-6C07-4382-8275-C6366A3B680D"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "入职审批",
+        "gmtModified": 1577261031000,
+        "iconName": "attendance_supplementary",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01ukBCDi1ZpngnB6WCK_!!6000000003244-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-51406C7A-2FC0-41F6-89EB-5261F0FB89C7"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "转正",
+        "gmtModified": 1577261031000,
+        "iconName": "positive",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01jEGQPU22UqQVqiC9f_!!6000000007124-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-0F662D3C-0893-4FC3-B7CF-77A0A43EC42A"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "离职申请",
+        "gmtModified": 1577261031000,
+        "iconName": "departure",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01i06j481JZHYHK2f6O_!!6000000001042-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-DB4741A9-AF31-46C4-9EC9-7F18481BE44F"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "业绩日报",
+        "gmtModified": 1577261031000,
+        "iconName": "daily",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01oGkoEw1hZmlZ0549q_!!6000000004292-2-tps-480-480.png",
+        "newProcess": false,
+        "processCode": "PROC-BA4731CA-F4C5-47A2-8264-6B6A87662057"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 5,
+        "flowTitle": "拜访记录",
+        "gmtModified": 1577281032000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-42F8DBD7-88C5-4FCD-B249-287B7592A80B"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "合同审批申请",
+        "gmtModified": 1577261032000,
+        "iconName": "timefades",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01iZVS5g1VMi4M2xN0C_!!6000000002639-2-tps-480-480.png",
+        "newProcess": false,
+        "processCode": "PROC-B1A4ACD9-D448-43C1-86B0-10AFF4113E8E"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "用印申请",
+        "gmtModified": 1577261032000,
+        "iconName": "tag",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01S7JMRH1L7Sj8f23gW_!!6000000001252-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-66FE2EBB-70E8-43C8-BF99-B45E90F2AA1A"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "钉钉应用市场申请开通试用",
+        "gmtModified": 1648620772000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-D40F88DC-CE98-489E-AEE1-9A4D88920459"
+      },
+      {
+        "appType": 1,
+        "attendanceType": 0,
+        "flowTitle": "群表单test",
+        "gmtModified": 1680231333000,
+        "iconName": "schoolLog#blue",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01E72rIz1vQzmopoq0D_!!6000000006168-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-CCA6083D-134B-4B16-9DC2-F199B4F21D80"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "日常报销",
+        "gmtModified": 1728666440000,
+        "iconName": "behavior",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01XQZ14h1Yv0ZtgabEj_!!6000000003120-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-209DCEA8-89AC-4423-8C25-E0292B4AC47F"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "差旅报销",
+        "gmtModified": 1728666441000,
+        "iconName": "trip",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN011JkyFi29g1Ov9ZBPB_!!6000000008096-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-675C8789-1C23-4753-A104-DCC62E8A4950"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "付款单",
+        "gmtModified": 1728666441000,
+        "iconName": "biz#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01AvRkiO1QaNoev0iPa_!!6000000001992-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A992D0F2-E646-4BA6-BD78-1DDE9EECAC4E"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "收款单",
+        "gmtModified": 1728666441000,
+        "iconName": "collection#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01nnvt1j21gSrHeYuQm_!!6000000007014-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-E22B1F9D-4822-4FD6-BCC5-9B14AD770C51"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "备用金",
+        "gmtModified": 1728666441000,
+        "iconName": "common#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01N8qCer28EiATxILyj_!!6000000007901-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-8813A378-5F7C-4C7C-BC37-5E54D957A323"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "备用金核销",
+        "gmtModified": 1728666442000,
+        "iconName": "work_instructions#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01D5dZ1K1MbyjV0rt8d_!!6000000001454-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-F1659398-A2A3-4E52-B48F-F2A000FA28CA"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "备用金还款",
+        "gmtModified": 1728666442000,
+        "iconName": "propaganda#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01rtAVs41ycqt5OaJvg_!!6000000006600-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-A707AD4B-DC0D-4F11-B891-0910355DE68B"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应收单",
+        "gmtModified": 1728666442000,
+        "iconName": "datacurve#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01oiIgcQ1gC8heWQmDv_!!6000000004105-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-2160813B-828B-4B31-9D51-CEC51B4439E8"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应收坏账",
+        "gmtModified": 1728666442000,
+        "iconName": "leave#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i4/O1CN01Ridjdk28RzefcrHHC_!!6000000007930-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-62384A1F-A1F0-490D-851A-86C1CF177D98"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应收回款",
+        "gmtModified": 1728666442000,
+        "iconName": "exchange#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01OvKAGK1LiYoDrXmKL_!!6000000001333-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-BC5FD489-774C-42FD-8267-B7E97D69DEDD"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应付单",
+        "gmtModified": 1728666443000,
+        "iconName": "biz#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01AvRkiO1QaNoev0iPa_!!6000000001992-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-C422B4B6-EC00-4147-A606-47DC0D4912F8"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应付实付",
+        "gmtModified": 1728666443000,
+        "iconName": "payment#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01nx1AUI28X20h0C6SS_!!6000000007941-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-24739EE5-4446-4606-A5FF-0E4E27CC4736"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "应付免付",
+        "gmtModified": 1728666443000,
+        "iconName": "biz#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01AvRkiO1QaNoev0iPa_!!6000000001992-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-FFC255B8-7E40-44E4-B1E1-2888C7733E18"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "转账申请",
+        "gmtModified": 1728666443000,
+        "iconName": "exchange#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01OvKAGK1LiYoDrXmKL_!!6000000001333-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-D76F4060-AB43-4D18-B6C0-15C9B7179325"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 2,
+        "flowTitle": "教师请假",
+        "gmtModified": 1756707110000,
+        "iconName": "leave",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01KlxdBZ1RwCITwWURk_!!6000000002175-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-E8682493-CB11-40E4-8EA2-BC286C23812E"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "公开发布审批",
+        "gmtModified": 1769410055000,
+        "iconName": "common",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01r8CMaY1suojEoDna3_!!6000000005827-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-E8137204-C0F3-4097-AA09-057101C45889"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "出差",
+        "gmtModified": 1771041974000,
+        "iconName": "trip",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN011JkyFi29g1Ov9ZBPB_!!6000000008096-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-5017E00B-0D79-4E36-8B4A-504B7936F4D5"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "职业评估",
+        "gmtModified": 1771041975000,
+        "iconName": "relieve",
+        "iconUrl": "https://img.alicdn.com/imgextra/i3/O1CN01C4MeMd1ZCPcxWUe8q_!!6000000003158-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-88BDBFB5-0667-4716-85CF-F1BB2C47A728"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "订单审批",
+        "gmtModified": 1771041975000,
+        "iconName": "courier",
+        "iconUrl": "https://img.alicdn.com/imgextra/i2/O1CN01SznrGW26BqSTAE6K8_!!6000000007624-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-0D01B32A-0629-4875-801C-FC18A62CA58D"
+      },
+      {
+        "appType": 0,
+        "attendanceType": 0,
+        "flowTitle": "DWS使用申请",
+        "gmtModified": 1788347911000,
+        "iconName": "out#green",
+        "iconUrl": "https://img.alicdn.com/imgextra/i1/O1CN01GyfJoL1jcC5BpcPdl_!!6000000004568-0-tps-480-480.jpg",
+        "newProcess": false,
+        "processCode": "PROC-CE1E2E22-FB60-4020-B9AC-3F9E23EA59C2"
+      }
+    ]
+  }
+}
+

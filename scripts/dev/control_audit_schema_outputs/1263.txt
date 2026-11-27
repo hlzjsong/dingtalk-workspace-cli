@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval attachment authorize-download --file-infos []
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_parameters",
+    "exit_code": 3,
+    "message": "--file-infos 必须包含 1 至 10 个文件"
+  }
+}
+

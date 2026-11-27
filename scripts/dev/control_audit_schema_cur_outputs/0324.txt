@@ -1,0 +1,62 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance adjustment search
+
+{
+  "code": "0",
+  "message": "success",
+  "result": {
+    "adjustmentList": [
+      {
+        "entityVO": {
+          "adjustStartDay": 1,
+          "applyMap": {
+            "AT_GROUP": [],
+            "DEPT": [],
+            "ORG": [
+              {
+                "applyId": null,
+                "applyName": "全公司（设置了其他规则的除外）",
+                "applyType": null,
+                "orgId": null,
+                "ruleId": null,
+                "ruleType": null
+              }
+            ],
+            "USER": []
+          },
+          "corpId": "ding74c8d8ebf9511726ee0f45d8e4f7c288",
+          "deleted": null,
+          "enable": null,
+          "features": {},
+          "gmtCreate": null,
+          "gmtModified": null,
+          "groupIdAndNames": [],
+          "id": null,
+          "isDefault": true,
+          "maxTimes": 5,
+          "maxTimesForSingleDay": -1,
+          "name": "默认补卡规则",
+          "owner": null,
+          "owners": [],
+          "scopes": "全公司（设置了其他规则的除外）",
+          "settingId": null,
+          "supplyDutyTypes": "11",
+          "supplyTypes": "1111",
+          "validity": 30,
+          "validityDayType": "natureDay"
+        },
+        "permissionVO": {
+          "resourcePermissionMap": {
+            "ALL": 3
+          },
+          "roleType": "SUB_ADMIN"
+        }
+      }
+    ],
+    "corpId": "ding74c8d8ebf9511726ee0f45d8e4f7c288",
+    "currentPage": 1,
+    "totalCount": 1,
+    "totalPage": 1
+  },
+  "success": true
+}
+

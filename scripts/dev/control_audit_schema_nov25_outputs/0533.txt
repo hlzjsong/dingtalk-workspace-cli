@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat clear-all-red-point
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "friendlyHint": "",
+    "retryable": false
+  },
+  "success": true
+}
+

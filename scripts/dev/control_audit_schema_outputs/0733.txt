@@ -1,0 +1,326 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract file-directories
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "data": [
+      {
+        "children": [],
+        "code": "18466258",
+        "directoryType": "system",
+        "fullIdPath": "18466258/",
+        "fullNamePath": "未分类/",
+        "gmtCreate": 1792780048000,
+        "id": 18466258,
+        "isDelete": "n",
+        "key": "unclassified",
+        "level": 1,
+        "name": "未分类",
+        "operations": [],
+        "orderNum": 0,
+        "parentId": 18466257
+      },
+      {
+        "children": [
+          {
+            "children": [],
+            "code": "18466265",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466259/18466265/",
+            "fullNamePath": "合同/采购合同/",
+            "gmtCreate": 1792780048000,
+            "id": 18466265,
+            "isDelete": "n",
+            "key": "purchaseContract",
+            "level": 2,
+            "name": "采购合同",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 0,
+            "parentId": 18466259
+          },
+          {
+            "children": [],
+            "code": "18466266",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466259/18466266/",
+            "fullNamePath": "合同/销售合同/",
+            "gmtCreate": 1792780048000,
+            "id": 18466266,
+            "isDelete": "n",
+            "key": "salesContract",
+            "level": 2,
+            "name": "销售合同",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 1,
+            "parentId": 18466259
+          },
+          {
+            "children": [],
+            "code": "18466267",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466259/18466267/",
+            "fullNamePath": "合同/合作协议/",
+            "gmtCreate": 1792780048000,
+            "id": 18466267,
+            "isDelete": "n",
+            "key": "cooperationAgreement",
+            "level": 2,
+            "name": "合作协议",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 2,
+            "parentId": 18466259
+          },
+          {
+            "children": [],
+            "code": "18466268",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466259/18466268/",
+            "fullNamePath": "合同/人事合同/",
+            "gmtCreate": 1792780048000,
+            "id": 18466268,
+            "isDelete": "n",
+            "key": "hrContract",
+            "level": 2,
+            "name": "人事合同",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 3,
+            "parentId": 18466259
+          },
+          {
+            "children": [],
+            "code": "18466269",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466259/18466269/",
+            "fullNamePath": "合同/其他合同/",
+            "gmtCreate": 1792780048000,
+            "id": 18466269,
+            "isDelete": "n",
+            "key": "otherContract",
+            "level": 2,
+            "name": "其他合同",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 4,
+            "parentId": 18466259
+          }
+        ],
+        "code": "18466259",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466259/",
+        "fullNamePath": "合同/",
+        "gmtCreate": 1792780048000,
+        "id": 18466259,
+        "isDelete": "n",
+        "key": "contract",
+        "level": 1,
+        "name": "合同",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 1,
+        "parentId": 18466257
+      },
+      {
+        "children": [],
+        "code": "18466260",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466260/",
+        "fullNamePath": "规章制度/",
+        "gmtCreate": 1792780048000,
+        "id": 18466260,
+        "isDelete": "n",
+        "key": "rule",
+        "level": 1,
+        "name": "规章制度",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 2,
+        "parentId": 18466257
+      },
+      {
+        "children": [
+          {
+            "children": [],
+            "code": "18466270",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466261/18466270/",
+            "fullNamePath": "证件照/法人身份证复印件/",
+            "gmtCreate": 1792780048000,
+            "id": 18466270,
+            "isDelete": "n",
+            "key": "directorIdPhoto",
+            "level": 2,
+            "name": "法人身份证复印件",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 0,
+            "parentId": 18466261
+          },
+          {
+            "children": [],
+            "code": "18466271",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466261/18466271/",
+            "fullNamePath": "证件照/公司证照复印件/",
+            "gmtCreate": 1792780048000,
+            "id": 18466271,
+            "isDelete": "n",
+            "key": "companyIdentificationPhotoCopy",
+            "level": 2,
+            "name": "公司证照复印件",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 1,
+            "parentId": 18466261
+          },
+          {
+            "children": [],
+            "code": "18466272",
+            "directoryType": "system_pre_define",
+            "fullIdPath": "18466261/18466272/",
+            "fullNamePath": "证件照/公司证照原件/",
+            "gmtCreate": 1792780048000,
+            "id": 18466272,
+            "isDelete": "n",
+            "key": "companyIdentificationPhoto",
+            "level": 2,
+            "name": "公司证照原件",
+            "operations": [
+              "rename",
+              "move",
+              "delete",
+              "create"
+            ],
+            "orderNum": 2,
+            "parentId": 18466261
+          }
+        ],
+        "code": "18466261",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466261/",
+        "fullNamePath": "证件照/",
+        "gmtCreate": 1792780048000,
+        "id": 18466261,
+        "isDelete": "n",
+        "key": "idPhoto",
+        "level": 1,
+        "name": "证件照",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 3,
+        "parentId": 18466257
+      },
+      {
+        "children": [],
+        "code": "18466262",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466262/",
+        "fullNamePath": "证明文件/",
+        "gmtCreate": 1792780048000,
+        "id": 18466262,
+        "isDelete": "n",
+        "key": "certificationDocument",
+        "level": 1,
+        "name": "证明文件",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 4,
+        "parentId": 18466257
+      },
+      {
+        "children": [],
+        "code": "18466263",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466263/",
+        "fullNamePath": "投标文件/",
+        "gmtCreate": 1792780048000,
+        "id": 18466263,
+        "isDelete": "n",
+        "key": "biddingDocument",
+        "level": 1,
+        "name": "投标文件",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 5,
+        "parentId": 18466257
+      },
+      {
+        "children": [],
+        "code": "18466264",
+        "directoryType": "system_pre_define",
+        "fullIdPath": "18466264/",
+        "fullNamePath": "其他/",
+        "gmtCreate": 1792780048000,
+        "id": 18466264,
+        "isDelete": "n",
+        "key": "other",
+        "level": 1,
+        "name": "其他",
+        "operations": [
+          "rename",
+          "move",
+          "delete",
+          "create"
+        ],
+        "orderNum": 6,
+        "parentId": 18466257
+      }
+    ],
+    "totalCount": 7
+  },
+  "success": true
+}
+

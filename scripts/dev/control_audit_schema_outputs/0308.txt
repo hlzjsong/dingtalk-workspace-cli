@@ -1,0 +1,75 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +get-complex-overtime-setting --users value1,value2
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "value": {
+      "interactMode": 1,
+      "interactModeMap": {
+        "holiday": 1
+      },
+      "overtimeSettingVO": {
+        "corpId": "dingdb164dbca53be868ffe93478753d9884",
+        "default": true,
+        "durationSettings": {
+          "holiday": {
+            "calcType": 3,
+            "durationType": 1,
+            "settings": {
+              "timeUnit": 0
+            },
+            "skipTime": "none",
+            "timeUnit": 0
+          },
+          "restDay": {
+            "calcType": 1,
+            "durationType": 1,
+            "overtimeRedress": true,
+            "overtimeRedressBy": "vacation",
+            "settings": {
+              "lieuTypeVacationCode": "4fd79542-9506-426f-9600-d563c855a6b2",
+              "timeUnit": 30
+            },
+            "skipTime": "none",
+            "timeUnit": 30,
+            "vacationRate": 1
+          },
+          "workDay": {
+            "calcType": 3,
+            "currentDayType": "workDay",
+            "durationType": 1,
+            "enableAfterOffDuty": false,
+            "enableBeforeOnDuty": false,
+            "settings": {
+              "enableAfterOffDuty": false,
+              "enableBeforeOnDuty": false,
+              "startTime": 0,
+              "timeUnit": 0,
+              "timeUnitAfterOffDuty": 0,
+              "timeUnitBeforeOnDuty": 0,
+              "timeUnitBetweenDuty": 0
+            },
+            "skipTime": "none",
+            "startTime": 0,
+            "timeUnit": 0,
+            "timeUnitAfterOffDuty": 0,
+            "timeUnitBeforeOnDuty": 0,
+            "timeUnitBetweenDuty": 0
+          }
+        },
+        "id": 1522490030,
+        "name": "以审批时间计算加班",
+        "overtimeDivisions": [],
+        "owner": "",
+        "roundType": "floor",
+        "settingId": 616535102,
+        "stepType": 1,
+        "stepValue": 1,
+        "warningSettings": [],
+        "workMinutesPerDay": 480
+      }
+    }
+  }
+}
+

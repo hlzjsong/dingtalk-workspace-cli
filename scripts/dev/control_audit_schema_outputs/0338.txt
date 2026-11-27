@@ -1,0 +1,118 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance class search
+
+{
+  "code": "0",
+  "message": "success",
+  "result": {
+    "items": [
+      {
+        "shiftVO": {
+          "id": 1062900019,
+          "name": "A",
+          "sections": [
+            {
+              "punches": [
+                {
+                  "absenteeismLateMinutes": -1,
+                  "across": 0,
+                  "beginMin": 1,
+                  "checkTime": 3600000,
+                  "checkType": "OnDuty",
+                  "endMin": 15,
+                  "flexMinutes": [
+                    0,
+                    15
+                  ],
+                  "freeCheck": false,
+                  "lateBackSetting": {},
+                  "seriousLateMinutes": -1
+                },
+                {
+                  "absenteeismLateMinutes": -1,
+                  "across": 0,
+                  "beginMin": 1,
+                  "checkTime": 36000000,
+                  "checkType": "OffDuty",
+                  "endMin": 25,
+                  "flexMinutes": [
+                    15,
+                    0
+                  ],
+                  "freeCheck": false,
+                  "lateBackSetting": {},
+                  "seriousLateMinutes": -1
+                }
+              ],
+              "rests": [],
+              "workTimeMinutes": null
+            }
+          ],
+          "shiftSetting": {
+            "enableOutsideLateBack": false,
+            "enableRestLateBack": null,
+            "shiftId": 1062900019,
+            "workTimeMinutes": 540
+          }
+        }
+      },
+      {
+        "shiftVO": {
+          "id": 1283540186,
+          "name": "早班",
+          "sections": [
+            {
+              "punches": [
+                {
+                  "absenteeismLateMinutes": -1,
+                  "across": 0,
+                  "beginMin": 1,
+                  "checkTime": 0,
+                  "checkType": "OnDuty",
+                  "endMin": 16,
+                  "flexMinutes": [],
+                  "freeCheck": false,
+                  "lateBackSetting": {},
+                  "seriousLateMinutes": -1
+                },
+                {
+                  "absenteeismLateMinutes": -1,
+                  "across": 0,
+                  "beginMin": 1,
+                  "checkTime": 36000000,
+                  "checkType": "OffDuty",
+                  "endMin": 19,
+                  "flexMinutes": [],
+                  "freeCheck": false,
+                  "lateBackSetting": {},
+                  "seriousLateMinutes": -1
+                }
+              ],
+              "rests": [
+                {
+                  "across": 0,
+                  "checkTime": 14400000,
+                  "checkType": "OnDuty"
+                },
+                {
+                  "across": 0,
+                  "checkTime": 18000000,
+                  "checkType": "OffDuty"
+                }
+              ],
+              "workTimeMinutes": null
+            }
+          ],
+          "shiftSetting": {
+            "enableOutsideLateBack": false,
+            "enableRestLateBack": null,
+            "shiftId": 1283540186,
+            "workTimeMinutes": 540
+          }
+        }
+      }
+    ],
+    "totalCount": 2
+  },
+  "success": true
+}
+

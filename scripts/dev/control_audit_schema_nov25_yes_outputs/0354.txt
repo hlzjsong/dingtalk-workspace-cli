@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +record-start --yes
+
+{
+  "accepted": true,
+  "bound": false,
+  "command": "create",
+  "controlReady": false,
+  "reason": "gateway_did_not_return_task_uuid",
+  "result": {
+    "cmd": "create",
+    "operatorUid": 747225036,
+    "uid": 747225036
+  }
+}
+

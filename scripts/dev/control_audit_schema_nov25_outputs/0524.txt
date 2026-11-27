@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat category create --title SchemaSmoke
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "categoryId": 1795528814355,
+    "friendlyHint": "",
+    "retryable": false
+  },
+  "success": true
+}
+

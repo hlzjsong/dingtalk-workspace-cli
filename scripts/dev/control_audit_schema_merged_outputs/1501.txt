@@ -1,0 +1,26 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki space list
+
+{
+  "hasMore": false,
+  "logId": "213d1ca017955279940505171e0784",
+  "success": true,
+  "wikiSpaces": [
+    {
+      "createTime": 1795527992318,
+      "description": null,
+      "name": "SchemaSmoke",
+      "spaceUrl": "https://pre-alidocs.dingtalk.com/i/spaces/YRBGv65527alAGDA/overview",
+      "updateTime": 1795527992318,
+      "workspaceId": "YRBGv65527alAGDA"
+    },
+    {
+      "createTime": 1795527983246,
+      "description": null,
+      "name": "schema smoke",
+      "spaceUrl": "https://pre-alidocs.dingtalk.com/i/spaces/YRBGv6552YjpKGDA/overview",
+      "updateTime": 1795527983246,
+      "workspaceId": "YRBGv6552YjpKGDA"
+    }
+  ]
+}
+

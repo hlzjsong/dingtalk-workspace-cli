@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message search --query query-smoke
+
+{
+  "arguments": [],
+  "decryptAllowedCount": 0,
+  "decryptCandidateCount": 0,
+  "decryptFailedCount": 0,
+  "decryptedCount": 0,
+  "errorCode": null,
+  "errorMsg": null,
+  "messages": [],
+  "result": {
+    "hasMore": false,
+    "nextCursor": "6zQe4j/Ot7DXY0rYUr28w3gDp3PIiLeuJ4jTT+C20niVxCWRSr/dqIjm6axJhs8udESy2iYt+RsoV5jpzhlm2ViRX01S9o5lxTWP8xsjQJGcOhGzuXDLqzppMqjqe+KsTsUZMb+9It7Ezq5sygCMhGkOmujQpecdzfaPA53rBC49eyh0hxxNOPTiq2PGgZyjCrfRyzw48D8yJdKjfqH1AllT1BbQ7g/MjorPNZO+UjR/GdyjxtZrdDLOaAE6KsOi"
+  },
+  "success": true
+}
+

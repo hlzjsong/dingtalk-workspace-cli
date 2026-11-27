@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag capability skill update --agent-uuid agent-uuid-smoke --skill-id skill-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --enabled、--file 之一"
+  }
+}

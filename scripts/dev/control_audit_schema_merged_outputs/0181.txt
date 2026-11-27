@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable comment list --base-id base-id-smoke --record-id record-id-smoke --table-id table-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"INVALID_COMMENT_REQUEST\",\"details\":{},\"message\":\"baseId must contain only letters and digits\",\"retryable\":false,\"traceId\":null,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"baseId must contain only letters and digits\"}"
+  }
+}
+

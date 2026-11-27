@@ -1,0 +1,30 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +action-items
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "minutes_todos_failed",
+    "exit_code": 1,
+    "message": "{\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"minutes.get:todos\",\"scopeName\":\"获取听记待办\",\"toolName\":\"list_minutes_todos\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}",
+    "hint": "只有 state=known_empty 才能解释为没有行动项；当前状态不得改写为空结果。",
+    "operation": "minutes/list_minutes_todos",
+    "origin": "mcp",
+    "stage": "artifact_read",
+    "execution_started": true,
+    "details": {
+      "artifact": "todos",
+      "complete": false,
+      "error": "{\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"minutes.get:todos\",\"scopeName\":\"获取听记待办\",\"toolName\":\"list_minutes_todos\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}",
+      "itemCount": 0,
+      "observedFields": [],
+      "observedTypes": {},
+      "retryable": false,
+      "state": "failed",
+      "taskUuid": "7632756964353436383634333333343034345f3734373232353033365f35"
+    },
+    "technical_detail": "{\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"minutes.get:todos\",\"scopeName\":\"获取听记待办\",\"toolName\":\"list_minutes_todos\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}"
+  }
+}
+

@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +url-resolve --url https://docs.dingtalk.com/i/nodes/ProbeBase00000000000000000000000
+
+{
+  "status": "resolved",
+  "target": {
+    "schemaVersion": "aitable.target.v1",
+    "source": "url",
+    "kind": "base",
+    "baseId": "ProbeBase00000000000000000000000"
+  },
+  "verificationStatus": "not_requested",
+  "verified": false
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact org invite-switch --open open-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--open 必须是 boolean: strconv.ParseBool: parsing \"open-smoke\": invalid syntax"
+  }
+}

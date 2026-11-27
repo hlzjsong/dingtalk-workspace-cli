@@ -1,0 +1,937 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar event list
+
+{
+  "result": {
+    "events": [
+      {
+        "attendees": [
+          {
+            "displayName": "昊淼",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "重鱼",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "大柚",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "浩军",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "玉澜",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "丞天",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "木翎（主用钉）",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": true
+          },
+          {
+            "displayName": "鹿恩",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "炳昱",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "李晓军",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "柏荣",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "奕皓",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "赤川",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          }
+        ],
+        "categories": [
+          {
+            "displayName": "会议"
+          }
+        ],
+        "description": "开发者体验\u0026服务 - Scrum周看板",
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T09:45:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "extendedProperties": {
+          "privateProperties": {
+            "dingtalkDetailUrl": "dingtalk://dingtalkclient/page/calendar_detail?uniqueId=cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09\u0026folderId=747225036\u0026recurrenceId=1795483800000\u0026redirect_url=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26%26dd_android_full%3Dtrue%26uniqueId%3DcGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09%26folderId%3D747225036%26recurrenceId%3D1795483800000"
+          },
+          "sharedProperties": {
+            "belongCorpId": "ding8196cd9a2b2405da24f2f5cc6abecb85"
+          }
+        },
+        "freeBusy": "BUSY",
+        "iCalUID": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09",
+        "id": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795483800000",
+        "isAllDay": false,
+        "location": "浩军位置",
+        "meetingRooms": [],
+        "onlineMeetingInfo": {
+          "conferenceId": "8dbd4d9e-cc64-4da4-914a-8c7fb21a4254",
+          "extraInfo": {
+            "phones": "[\"+862381045152\",\"+862381045153\"]",
+            "roomCode": "550 773 074"
+          },
+          "internalExtraInfo": {
+            "urlForCalDAV": "dingtalk://dingtalkclient/page/videoConfFromSystemCalendar?confId=8dbd4d9e-cc64-4da4-914a-8c7fb21a4254\u0026calendarId=29057221356"
+          },
+          "type": "dingtalk",
+          "url": "dingtalk://dingtalkclient/page/videoConfFromCalendar?confId=8dbd4d9e-cc64-4da4-914a-8c7fb21a4254\u0026calendarId=29057221356"
+        },
+        "organizer": {
+          "displayName": "浩军",
+          "optional": false,
+          "self": false
+        },
+        "reminders": [
+          {
+            "method": "dingtalk",
+            "minutes": 5
+          }
+        ],
+        "richTextDescription": {
+          "text": "\u003c!DOCTYPE html\u003e\n\u003chtml lang=\"zh-CN\"\u003e\n\u003chead\u003e\n  \u003cmeta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"\u003e\n  \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"\u003e\n  \u003cstyle\u003e\n    img { max-width: 100%; height: auto; }\n  \u003c/style\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n  \u003cdiv\u003e\u003carticle class=\"4ever-article\"\u003e\u003cp style=\"text-align:left;text-indent:0;margin-left:0;margin-top:0;margin-bottom:0\"\u003e\u003cspan data-type=\"text\"\u003e\u003c/span\u003e\u003ca href=\"https://alidocs.dingtalk.com/i/nodes/7QG4Yx2JpOzXoN4Ps4lbeBeyV9dEq3XD\" data-link-href-cangjie=\"https://alidocs.dingtalk.com/i/nodes/7QG4Yx2JpOzXoN4Ps4lbeBeyV9dEq3XD\" target=\"_blank\" rel=\"noopener noreferrer\"\u003e\u003cspan data-type=\"text\"\u003e开发者体验\u0026amp;服务 - Scrum周看板\u003c/span\u003e\u003c/a\u003e\u003cspan data-type=\"text\"\u003e\u003c/span\u003e\u003c/p\u003e\u003c/article\u003e\u003c/div\u003e\n\u003c/body\u003e\n\u003c/html\u003e"
+        },
+        "seriesMasterId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09",
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T09:30:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "confirmed",
+        "summary": "开发者体验周一早会"
+      },
+      {
+        "attendees": [
+          {
+            "displayName": "莫痕（不常用，找有头像的）",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "秋菀",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "易晨（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "少薇",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": false
+          },
+          {
+            "displayName": "饶超",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "徐啸",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "木翎（主用钉）",
+            "optional": false,
+            "responseStatus": "needsAction",
+            "self": true
+          }
+        ],
+        "categories": [
+          {
+            "displayName": "会议"
+          }
+        ],
+        "description": "茶水间工位。\n校战役-早会；",
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T10:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "extendedProperties": {
+          "privateProperties": {
+            "dingtalkDetailUrl": "dingtalk://dingtalkclient/page/calendar_detail?uniqueId=M3B1cU5odzV4SXErVDNiMzhLMzRjQT09\u0026folderId=747225036\u0026recurrenceId=1795484700000\u0026redirect_url=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26%26dd_android_full%3Dtrue%26uniqueId%3DM3B1cU5odzV4SXErVDNiMzhLMzRjQT09%26folderId%3D747225036%26recurrenceId%3D1795484700000"
+          },
+          "sharedProperties": {
+            "belongCorpId": "ding8196cd9a2b2405da24f2f5cc6abecb85"
+          }
+        },
+        "freeBusy": "BUSY",
+        "iCalUID": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09",
+        "id": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795484700000",
+        "isAllDay": false,
+        "location": null,
+        "meetingRooms": [
+          {
+            "responseStatus": null,
+            "roomId": null,
+            "roomName": null
+          }
+        ],
+        "onlineMeetingInfo": {
+          "conferenceId": null,
+          "extraInfo": {
+            "phones": null,
+            "roomCode": null
+          },
+          "internalExtraInfo": {
+            "urlForCalDAV": null
+          },
+          "type": null,
+          "url": null
+        },
+        "organizer": {
+          "displayName": "易晨（主用钉）",
+          "optional": false,
+          "self": false
+        },
+        "reminders": [
+          {
+            "method": "dingtalk",
+            "minutes": 15
+          }
+        ],
+        "richTextDescription": {
+          "text": null
+        },
+        "seriesMasterId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09",
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T09:45:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "cancelled",
+        "summary": "校战役-早会"
+      },
+      {
+        "attendees": [
+          {
+            "displayName": "贵重",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "大野",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "文靖",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "小僧😊",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "金涛",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "子理",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "烛明",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "展新",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "老汪",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "季航",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "句望",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "劲宏",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "克比",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "度尽（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "合德",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "卓剑",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "提辖😋",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "棱石",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "大柚",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "昕卉",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "柳暗（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "心存🐯（主 用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "南苑",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "易晨（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "世离",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "华佗(主用钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "心随",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "吞天🔆主用钉",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "成钰",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "修群-主用钉",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "天翊",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "索羽(主用钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "徐晓迪（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "库珀",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "贾才",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "参省（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "王耀波",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "朴文（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "子帆(主用钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "岚逸（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "佩普",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "峰砺",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "红军",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "锦玄",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "骏之",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "言亮",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "越川",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "秦岭",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "麟一",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "忠素",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "栢里（baili）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "锡之",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "晨凉-陈亮",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "子弈",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "晓晴",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "戴荔春",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "仟晨",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "张松明(加少)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "管亥（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "虚衿",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "阿溯",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "李媛",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "砥默",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "笑晕",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "波吉",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "步定",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "南析",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "今沐",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "云玄",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "灰一",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "雨乐1",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "标准钉钉-霍恩",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "丹栀",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "玉澜",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "昌河",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "曼寻",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "曳枫",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "弈宇（Alpha）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "🥳砺之",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "烁星（主用钉）🐤",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "尚余",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "半圭",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "仲泉（标准钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "星迎",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "至开",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "砚烬(主用钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "飞帆",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "愚拙",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "之桐",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "木翎（主用钉）",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": true
+          },
+          {
+            "displayName": "鹿恩",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "鲤遇",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "翁学忠",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "寻澄",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "江筠(标准钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "灿鸿(主用钉)",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "寒岱",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "昌̸̯̍̌东̸̘̯̈̈",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "米霍克",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          },
+          {
+            "displayName": "梁远涵",
+            "optional": false,
+            "responseStatus": "accepted",
+            "self": false
+          }
+        ],
+        "categories": [
+          {
+            "displayName": "会议"
+          }
+        ],
+        "description": "",
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T21:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "extendedProperties": {
+          "privateProperties": {
+            "dingtalkDetailUrl": "dingtalk://dingtalkclient/page/calendar_detail?uniqueId=TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09\u0026folderId=747225036\u0026redirect_url=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26%26dd_android_full%3Dtrue%26uniqueId%3DTjRmS1dZQTNqTXZsek9FWGVyMDN0QT09%26folderId%3D747225036"
+          },
+          "sharedProperties": {
+            "belongCorpId": "ding8196cd9a2b2405da24f2f5cc6abecb85"
+          }
+        },
+        "freeBusy": "BUSY",
+        "iCalUID": "TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09",
+        "id": "TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09",
+        "isAllDay": false,
+        "location": "D1-1505",
+        "meetingRooms": [
+          {
+            "responseStatus": null,
+            "roomId": null,
+            "roomName": null
+          }
+        ],
+        "onlineMeetingInfo": {
+          "conferenceId": "8b9a854a-f07d-4916-8e6e-93e746949d9b",
+          "extraInfo": {
+            "phones": "[\"+862381747495\",\"+862381747493\"]",
+            "roomCode": "286 268 207"
+          },
+          "internalExtraInfo": {
+            "urlForCalDAV": "dingtalk://dingtalkclient/page/videoConfFromSystemCalendar?confId=8b9a854a-f07d-4916-8e6e-93e746949d9b\u0026calendarId=28917855553"
+          },
+          "type": "dingtalk",
+          "url": "dingtalk://dingtalkclient/page/videoConfFromCalendar?confId=8b9a854a-f07d-4916-8e6e-93e746949d9b\u0026appendCalendarId=1\u0026calendarId=28917855553"
+        },
+        "organizer": {
+          "displayName": "越川",
+          "optional": false,
+          "self": false
+        },
+        "reminders": [
+          {
+            "method": "dingtalk",
+            "minutes": 15
+          }
+        ],
+        "richTextDescription": {
+          "text": null
+        },
+        "seriesMasterId": null,
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T19:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "confirmed",
+        "summary": "AI工程之夜 11期"
+      }
+    ],
+    "hasMore": false,
+    "searchRange": {
+      "endTimeISO": "2026-11-24T23:59:59+08:00",
+      "hint": "未显式指定 --start/--end，已默认查询当天 00:00:00 ~ 23:59:59（CLI 本地时区）。如需其它区间请显式传入 --start 和 --end。",
+      "startTimeISO": "2026-11-24T00:00:00+08:00"
+    }
+  },
+  "success": true
+}
+

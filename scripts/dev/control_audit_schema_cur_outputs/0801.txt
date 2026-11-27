@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev app webapp get --unified-app-id unified-app-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "62001",
+    "message": "business error: code 62001",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "operation": "tools/call",
+    "server_key": "devapp",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

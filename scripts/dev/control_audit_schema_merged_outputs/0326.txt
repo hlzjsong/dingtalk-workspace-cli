@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance approve leave-duration --end 2027-01-15T11:00:00+08:00 --leave-code leave-code-smoke --start 2027-01-15T10:00:00+08:00
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "BUSINESS_ERROR",
+    "server_key": "attendance-wukong",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。ServiceResult.接口调用成功当前值：false， 预期值：true，所有值：{\"success\":false,\"errorCode\":\"1002\",\"errorMsg\":\"假期类型不存在\"} ",
+    "trace_id": "212b872a17955286490931835e0979"
+  }
+}

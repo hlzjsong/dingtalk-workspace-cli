@@ -1,0 +1,27 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval list-cc
+
+{
+  "result": {
+    "hasMore": false,
+    "values": [
+      {
+        "activityId": null,
+        "appType": 0,
+        "formMassage": "管理范围:所在部门及以下\u003cbr\u003e权限:OA审批\u003cbr\u003e申请理由:管理应用，需要申请权限。",
+        "originatorId": "435519652735471500",
+        "originatorName": "谭福华",
+        "originatorPhoto": null,
+        "pcUrl": "https://aflow.dingtalk.com/dingtalk/mobile/homepage.htm?corpid=ding74c8d8ebf9511726ee0f45d8e4f7c288\u0026dd_share=false\u0026showmenu=true\u0026dd_progress=false\u0026back=native\u0026procInstId=Z6xCy87FTrSC-d3SPyQWUA03321781232285\u0026swfrom=oa\u0026dinghash=approval#approval",
+        "processCreateTime": "1781232286000",
+        "processEndTime": "1786069978000",
+        "processInstanceId": "Z6xCy87FTrSC-d3SPyQWUA03321781232285",
+        "processType": 0,
+        "status": "COMPLETED",
+        "taskId": null,
+        "title": "谭福华提交的子管理员权限申请"
+      }
+    ]
+  },
+  "success": true
+}
+

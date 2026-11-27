@@ -1,0 +1,8 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive recycle list
+
+{
+  "hasMore": false,
+  "recycleItems": [],
+  "success": true
+}
+

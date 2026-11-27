@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group user-settings set --items []
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--items must not be empty"
+  }
+}

@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev mcp service list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "services": [],
+    "success": true,
+    "totalCount": 0
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message remove-text-emotion --background-id background-id-smoke --emotion-id emotion-id-smoke --emotion-name SchemaSmoke --message-id schema smoke --msg-id schema smoke --text text-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "missing required flag: --conversation-id (or --group / --id / --chat / --open-conversation-id)\n  usage: dws chat message remove-text-emotion [flags]\n  example:\n  dws chat message remove-text-emotion --conversation-id <openConversationId> --message-id <openMsgId> --emotion-id <emotionId> --emotion-name \"赞\" --text \"nice\" --background-id <backgroundId>",
+    "reason": "missing_required_flag"
+  }
+}

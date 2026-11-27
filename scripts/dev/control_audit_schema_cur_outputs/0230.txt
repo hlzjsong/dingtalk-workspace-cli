@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable record create-sub --base-id base-id-smoke --parent-record-id parent-record-id-smoke --records [{"cells":{"fld1":"value"}}] --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] Cannot resolve document for baseId base-id-smoke (code: INVALID_BASE_ID)"
+  }
+}

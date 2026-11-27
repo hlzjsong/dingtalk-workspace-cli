@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive search --query query-smoke
+
+{
+  "drive_results": {
+    "hasMore": false,
+    "items": [],
+    "success": true
+  }
+}
+

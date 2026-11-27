@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws devapp +list
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "missing_item_id",
+    "exit_code": 1,
+    "message": "响应 items[13] 缺少稳定身份字段",
+    "operation": "devapp/list_dev_app",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

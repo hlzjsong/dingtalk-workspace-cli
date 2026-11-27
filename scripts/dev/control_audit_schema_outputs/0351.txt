@@ -1,0 +1,281 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance report columns
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [
+    {
+      "expression": null,
+      "id": "1042917449",
+      "name": "应出勤天数",
+      "unit": null
+    },
+    {
+      "expression": "#MakingUpLackPlug#",
+      "id": "1042917450",
+      "name": "补卡次数",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917451",
+      "name": "出勤班次",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917452",
+      "name": "出勤天数",
+      "unit": null
+    },
+    {
+      "expression": "if #ISRestPlug# then 1 else 0",
+      "id": "1042917453",
+      "name": "休息天数",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917454",
+      "name": "工作时长",
+      "unit": "分钟"
+    },
+    {
+      "expression": null,
+      "id": "1042917455",
+      "name": "迟到次数",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917456",
+      "name": "迟到时长",
+      "unit": "分钟"
+    },
+    {
+      "expression": "#SeriousLateCountPlug#",
+      "id": "1042917457",
+      "name": "严重迟到次数",
+      "unit": null
+    },
+    {
+      "expression": "#LateTimeFunctionPlug#(严重迟到,分钟)",
+      "id": "1042917458",
+      "name": "严重迟到时长",
+      "unit": null
+    },
+    {
+      "expression": "#AbsentLateCountPlug#",
+      "id": "1042917459",
+      "name": "旷工迟到次数",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917460",
+      "name": "早退次数",
+      "unit": null
+    },
+    {
+      "expression": null,
+      "id": "1042917461",
+      "name": "早退时长",
+      "unit": "分钟"
+    },
+    {
+      "expression": "if #AllLackDayPlug# \u003e 0 then 0 else #OnDutyLackCountPlug#",
+      "id": "1042917462",
+      "name": "上班缺卡次数",
+      "unit": null
+    },
+    {
+      "expression": "if #AllLackDayPlug# \u003e 0 then 0 else #OffDutyLackCountPlug#",
+      "id": "1042917463",
+      "name": "下班缺卡次数",
+      "unit": null
+    },
+    {
+      "expression": "#AllLackDayPlug#",
+      "id": "1042917464",
+      "name": "旷工天数",
+      "unit": null
+    },
+    {
+      "expression": "#BusinessTripTimeFunctionPlug#(天)",
+      "id": "1042917465",
+      "name": "出差时长",
+      "unit": null
+    },
+    {
+      "expression": "#OutTimeFunctionPlug#(小时)",
+      "id": "1042917466",
+      "name": "外出时长",
+      "unit": null
+    },
+    {
+      "expression": "#OverTimeApproveFunctionPlug#(小时)",
+      "id": "1042917468",
+      "name": "加班-审批单统计",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeFunctionPlug#(小时,工作日)",
+      "id": "1042917469",
+      "name": "工作日加班",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeFunctionPlug#(小时,休息日)",
+      "id": "1042917470",
+      "name": "休息日加班",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeFunctionPlug#(小时,节假日)",
+      "id": "1042917471",
+      "name": "节假日加班",
+      "unit": null
+    },
+    {
+      "expression": "#AttendResultPlug#",
+      "id": "1042917472",
+      "name": "考勤结果",
+      "unit": null
+    },
+    {
+      "expression": "#PlanNameExtendPlug#",
+      "id": "1042917473",
+      "name": "班次",
+      "unit": null
+    },
+    {
+      "expression": "#FirstOnDutyUserCheckTimePlug#",
+      "id": "1042917474",
+      "name": "上班1打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#FirstOnDutyUserCheckResultPlug#",
+      "id": "1042917475",
+      "name": "上班1打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#FirstOffDutyUserCheckTimePlug#",
+      "id": "1042917476",
+      "name": "下班1打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#FirstOffDutyUserCheckResultPlug#",
+      "id": "1042917477",
+      "name": "下班1打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#SecondOnDutyUserCheckTimePlug#",
+      "id": "1042917478",
+      "name": "上班2打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#SecondOnDutyUserCheckResultPlug#",
+      "id": "1042917479",
+      "name": "上班2打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#SecondOffDutyUserCheckTimePlug#",
+      "id": "1042917480",
+      "name": "下班2打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#SecondOffDutyUserCheckResultPlug#",
+      "id": "1042917481",
+      "name": "下班2打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#ThirdOnDutyUserCheckTimePlug#",
+      "id": "1042917482",
+      "name": "上班3打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#ThirdOnDutyUserCheckResultPlug#",
+      "id": "1042917483",
+      "name": "上班3打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#ThirdOffDutyUserCheckTimePlug#",
+      "id": "1042917484",
+      "name": "下班3打卡时间",
+      "unit": null
+    },
+    {
+      "expression": "#ThirdOffDutyUserCheckResultPlug#",
+      "id": "1042917485",
+      "name": "下班3打卡结果",
+      "unit": null
+    },
+    {
+      "expression": "#ApproveDetailPlug#",
+      "id": "1042917486",
+      "name": "关联的审批单",
+      "unit": null
+    },
+    {
+      "expression": "#AbsentLateCountPlug#",
+      "id": "1042917487",
+      "name": "旷工迟到天数",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,所有类型,全部)",
+      "id": "1221280422",
+      "name": "加班总时长",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,工作日,转加班费)",
+      "id": "1221280423",
+      "name": "工作日（转加班费）",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,休息日,转加班费)",
+      "id": "1221280424",
+      "name": "休息日（转加班费）",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,节假日,转加班费)",
+      "id": "1221280425",
+      "name": "节假日（转加班费）",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,工作日,转调休)",
+      "id": "1221280426",
+      "name": "工作日（转调休）",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,休息日,转调休)",
+      "id": "1221280427",
+      "name": "休息日（转调休）",
+      "unit": null
+    },
+    {
+      "expression": "#OvertimeDurationFunctionPlug#(小时,节假日,转调休)",
+      "id": "1221280428",
+      "name": "节假日（转调休）",
+      "unit": null
+    }
+  ],
+  "success": true
+}
+

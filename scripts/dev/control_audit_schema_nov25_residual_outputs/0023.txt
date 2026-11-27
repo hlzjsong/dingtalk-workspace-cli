@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract review create --file {} --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "hint": "开源 dws 不再提供合同审查业务能力；请勿重试本命令。",
+    "message": "dws contract review create: dws contract review 已下线，不再调用旧版审查 MCP（queryContractReviewBenefit/createContractReviewTask/contractAnalysis/queryContractReviewResult）。",
+    "reason": "command_retired"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance approve supply-plans --time 2026-07-09T10:00:00+08:00
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--time 时间格式不正确，应为 yyyy-MM-dd HH:mm: \"2026-07-09T10:00:00+08:00\""
+  }
+}

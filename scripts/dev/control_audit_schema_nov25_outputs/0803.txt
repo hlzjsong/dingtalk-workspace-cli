@@ -1,0 +1,4 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev connect list
+
+no connectors found
+

@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-members-get --id 1 --users value1,value2
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "details": {
+      "expectedType": "current_d_openDingTalkId",
+      "flag": "--users"
+    },
+    "execution_started": false,
+    "hint": "请传通讯录或消息结果中原样返回的 openDingTalkId；姓名或 userId 请使用对应的混合目标参数",
+    "message": "--users 收到的值不符合当前 D 版本 openDingTalkId 格式",
+    "origin": "client",
+    "reason": "target_type_mismatch",
+    "retryable": false,
+    "stage": "request_validation"
+  }
+}

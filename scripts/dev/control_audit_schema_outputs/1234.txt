@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes permission apply --id 1 --policy 1
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "flag --policy must be an integer between 2 and 4 (2=可编辑, 3=可查看/下载, 4=仅查看)",
+    "code": 3,
+    "message": "flag --policy must be an integer between 2 and 4 (2=可编辑, 3=可查看/下载, 4=仅查看)",
+    "reason": "invalid_parameters"
+  }
+}

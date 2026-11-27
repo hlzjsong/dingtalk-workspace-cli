@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +conversation-info
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--group 或 --open-dingtalk-id 必填其一"
+  }
+}

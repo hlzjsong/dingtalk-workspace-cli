@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail +draft-create --from user@example.com
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "缺少必填参数 --subject：草稿主题"
+  }
+}

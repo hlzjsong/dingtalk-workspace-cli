@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-resource-url --open-conversation-id open-conversation-id-smoke --resource-id resource-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请至少指定 --message-id、--msg-id、--open-message-id 之一"
+  }
+}

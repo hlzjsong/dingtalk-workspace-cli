@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable import upload --base-id base-id-smoke --file-name /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt --file-size 1
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] 无法解析 baseId (code: INVALID_BASE_ID)"
+  }
+}

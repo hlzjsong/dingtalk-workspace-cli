@@ -1,0 +1,218 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive quota apps
+
+{
+  "apps": [
+    {
+      "appId": "suiteikfwzoxpmoef5fzz",
+      "appName": "钉钉文档",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": 0,
+            "type": "SHARE",
+            "used": 7265891159
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 7265891159
+    },
+    {
+      "appId": "suite1fei3jshksfxh14k",
+      "appName": "会议",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 5097091273
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 5097091273
+    },
+    {
+      "appId": "suitemfhywohy0qu3uki2",
+      "appName": "AI 听记",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 2813464842
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 2813464842
+    },
+    {
+      "appId": "suitevrmmvpc8da8zbqwl",
+      "appName": "我的聊天文件",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 810013540
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 810013540
+    },
+    {
+      "appId": "suitelnxquywh25onb4s5",
+      "appName": "企业群聊",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": 0,
+            "type": "SHARE",
+            "used": 20579799
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 20579799
+    },
+    {
+      "appId": "suitetiikx7z421lmb04v",
+      "appName": "钉盘",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": 0,
+            "type": "SHARE",
+            "used": 593389
+          }
+        },
+        {
+          "partitionType": "EXCLUSIVE",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 582720
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 1176109
+    },
+    {
+      "appId": "suiteduz4cqqh4vddne5e",
+      "appName": "日志",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 784238
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 784238
+    },
+    {
+      "appId": "suitedgvf5djclz8xszxq",
+      "appName": "悟空",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 107689
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 107824
+    },
+    {
+      "appId": "suiteylo5uqycghutumpz",
+      "appName": "OA审批",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 0
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 0
+    },
+    {
+      "appId": "suitej2v9ius26tdfqpb4",
+      "appName": "直播",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 0
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 0
+    },
+    {
+      "appId": "suiteseslc3xdrv6ldwgq",
+      "appName": "宜搭",
+      "max": null,
+      "partitions": [
+        {
+          "partitionType": "STANDARD",
+          "quota": {
+            "max": null,
+            "reserved": null,
+            "type": "SHARE",
+            "used": 0
+          }
+        }
+      ],
+      "type": "SHARE",
+      "used": 0
+    }
+  ],
+  "hasMore": false,
+  "logId": "213d1ca017955276658303263e0762",
+  "message": "存储应用列表查询成功。",
+  "success": true
+}
+

@@ -1,0 +1,1338 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message list-all
+
+{
+  "arguments": [],
+  "result": {
+    "conversationMessagesList": [
+      {
+        "messages": [
+          {
+            "content": "2026/11/24 21:34\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[内存利用率]\n内存使用率_应用RULE_1\n共有1台机器[内存利用率]异常，摘要：\n* [11.81.169.217] 内存利用率 [当前值为: 80.147%] 最近5分钟连续大于80%\n11.81.169.217\n近2天共发生362次告警,日均181次,单日峰值251次\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=120691cb75a2447cbbe133eb099d2199&alarmTime=1795527240000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=120691cb75a2447cbbe133eb099d2199&alarmTime=1795527240000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D120691cb75a2447cbbe133eb099d2199](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D120691cb75a2447cbbe133eb099d2199)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:36:39",
+            "flowStatus": "null",
+            "messageId": "msge9ubPkFeyaLU0GQjPLYAXQ==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msge9ubPkFeyaLU0GQjPLYAXQ==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:34\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[内存利用率]\n内存使用率_应用RULE_1\n共有1台机器[内存利用率]异常，摘要：\n* [11.81.169.217] 内存利用率 [当前值为: 80.147%] 最近5分钟连续大于80%\n11.81.169.217\n近2天共发生362次告警,日均181次,单日峰值251次\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=120691cb75a2447cbbe133eb099d2199&alarmTime=1795527240000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=120691cb75a2447cbbe133eb099d2199&alarmTime=1795527240000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D120691cb75a2447cbbe133eb099d2199%2526alarmId%253D120691cb75a2447cbbe133eb099d2199%2526alarmTime%253D1795527240000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D120691cb75a2447cbbe133eb099d2199](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D120691cb75a2447cbbe133eb099d2199)"
+          },
+          {
+            "content": "2026/11/24 21:32\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[内存利用率]\n内存使用率_应用RULE_1\n共有1台机器[内存利用率]异常，摘要：\n* [11.81.169.217] 内存利用率 [当前值为: 80.123%] 最近5分钟连续大于80%\n11.81.169.217\n近2天共发生362次告警,日均181次,单日峰值251次\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=26a34e2f9a38406cbd24e8fdf9fb5470&alarmTime=1795527120000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=26a34e2f9a38406cbd24e8fdf9fb5470&alarmTime=1795527120000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D26a34e2f9a38406cbd24e8fdf9fb5470](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D26a34e2f9a38406cbd24e8fdf9fb5470)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:34:14",
+            "flowStatus": "null",
+            "messageId": "msgy3rTobTsNL955GD/XGAmVg==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgy3rTobTsNL955GD/XGAmVg==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:32\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[内存利用率]\n内存使用率_应用RULE_1\n共有1台机器[内存利用率]异常，摘要：\n* [11.81.169.217] 内存利用率 [当前值为: 80.123%] 最近5分钟连续大于80%\n11.81.169.217\n近2天共发生362次告警,日均181次,单日峰值251次\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=26a34e2f9a38406cbd24e8fdf9fb5470&alarmTime=1795527120000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750484?alarmId=26a34e2f9a38406cbd24e8fdf9fb5470&alarmTime=1795527120000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmId%253D26a34e2f9a38406cbd24e8fdf9fb5470%2526alarmTime%253D1795527120000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D26a34e2f9a38406cbd24e8fdf9fb5470](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D26a34e2f9a38406cbd24e8fdf9fb5470)"
+          },
+          {
+            "content": "报警类型:  无可用机器报警\n运行环境:  singapore-pre\n命名空间:  \n应用ID及描述:  201711(连接器平台新版)\n任务ID及名称:  116605(定时任务ready状态修正)\n任务优先级:  middle\n失败原因:  无可用机器报警\n报警时间:  2026-11-24 21:30:19\nSchedulerX2访问:  pre-sg-schedulerx2.alibaba-inc.com",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:30:19",
+            "messageId": "msgnSmCBpOMt2O30eL0r8awbQ==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgnSmCBpOMt2O30eL0r8awbQ==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "报警类型:  无可用机器报警\n运行环境:  singapore-pre\n命名空间:  \n应用ID及描述:  201711(连接器平台新版)\n任务ID及名称:  116605(定时任务ready状态修正)\n任务优先级:  middle\n失败原因:  无可用机器报警\n报警时间:  2026-11-24 21:30:19\nSchedulerX2访问:  pre-sg-schedulerx2.alibaba-inc.com"
+          },
+          {
+            "content": "2026/11/24 21:20\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 85.583] 最近5分钟最大值: 85.583 < 95,总量 [当前值为: 1630] 最近5分钟求平均: 1503.600 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续11分，已发送4条，被抑制7条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=7eaacbb8d9eb48f380b328446312638e&alarmTime=1795526400000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=7eaacbb8d9eb48f380b328446312638e&alarmTime=1795526400000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D7eaacbb8d9eb48f380b328446312638e](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D7eaacbb8d9eb48f380b328446312638e)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:22:07",
+            "flowStatus": "null",
+            "messageId": "msgDCVjS5amKVZ7gOCyFnq7/w==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgDCVjS5amKVZ7gOCyFnq7/w==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:20\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 85.583] 最近5分钟最大值: 85.583 < 95,总量 [当前值为: 1630] 最近5分钟求平均: 1503.600 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续11分，已发送4条，被抑制7条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=7eaacbb8d9eb48f380b328446312638e&alarmTime=1795526400000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=7eaacbb8d9eb48f380b328446312638e&alarmTime=1795526400000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmId%253D7eaacbb8d9eb48f380b328446312638e%2526alarmTime%253D1795526400000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D7eaacbb8d9eb48f380b328446312638e](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D7eaacbb8d9eb48f380b328446312638e)"
+          },
+          {
+            "content": "2026/11/24 21:16\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[metaq消费成功率]\nmetaq消费成功率_应用RULE_1\n共有1台机器[metaq消费成功率]异常，摘要：\n* [215.66.227.193] metaq消费成功率 [当前值为: 50%] 最近5分钟连续小于70%\n215.66.227.193\n近30天共2300次告警,日均77次,且4条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=f73c501a988247909bd353cdd2b6e13a&alarmTime=1795526160000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=f73c501a988247909bd353cdd2b6e13a&alarmTime=1795526160000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Df73c501a988247909bd353cdd2b6e13a](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Df73c501a988247909bd353cdd2b6e13a)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:18:29",
+            "flowStatus": "null",
+            "messageId": "msgYJRIIF6GCLITBkDhAqZp7w==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgYJRIIF6GCLITBkDhAqZp7w==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:16\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[metaq消费成功率]\nmetaq消费成功率_应用RULE_1\n共有1台机器[metaq消费成功率]异常，摘要：\n* [215.66.227.193] metaq消费成功率 [当前值为: 50%] 最近5分钟连续小于70%\n215.66.227.193\n近30天共2300次告警,日均77次,且4条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=f73c501a988247909bd353cdd2b6e13a&alarmTime=1795526160000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=f73c501a988247909bd353cdd2b6e13a&alarmTime=1795526160000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmId%253Df73c501a988247909bd353cdd2b6e13a%2526alarmTime%253D1795526160000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Df73c501a988247909bd353cdd2b6e13a](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Df73c501a988247909bd353cdd2b6e13a)"
+          },
+          {
+            "content": "2026/11/24 21:15\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 87.571] 最近5分钟最大值: 91.249 < 95,总量 [当前值为: 2108] 最近5分钟求平均: 2385 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续6分，已发送3条，被抑制3条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=28a0d5baae134f769094ead238b34d25&alarmTime=1795526100000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=28a0d5baae134f769094ead238b34d25&alarmTime=1795526100000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D28a0d5baae134f769094ead238b34d25](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D28a0d5baae134f769094ead238b34d25)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:17:39",
+            "flowStatus": "null",
+            "messageId": "msgvjVFyJ+YD72ROXHrlpqSMg==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgvjVFyJ+YD72ROXHrlpqSMg==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:15\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 87.571] 最近5分钟最大值: 91.249 < 95,总量 [当前值为: 2108] 最近5分钟求平均: 2385 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续6分，已发送3条，被抑制3条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=28a0d5baae134f769094ead238b34d25&alarmTime=1795526100000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=28a0d5baae134f769094ead238b34d25&alarmTime=1795526100000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D28a0d5baae134f769094ead238b34d25%2526alarmId%253D28a0d5baae134f769094ead238b34d25%2526alarmTime%253D1795526100000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D28a0d5baae134f769094ead238b34d25](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D28a0d5baae134f769094ead238b34d25)"
+          },
+          {
+            "content": "2026/11/24 21:14\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[metaq消费成功率]\nmetaq消费成功率_应用RULE_1\n共有1台机器[metaq消费成功率]异常，摘要：\n* [215.66.227.193] metaq消费成功率 [当前值为: 61.538%] 最近5分钟连续小于70%\n215.66.227.193\n近30天共2300次告警,日均77次,且4条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=3f12d33d8d3949c7b824958042ca57b3&alarmTime=1795526040000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=3f12d33d8d3949c7b824958042ca57b3&alarmTime=1795526040000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D3f12d33d8d3949c7b824958042ca57b3](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D3f12d33d8d3949c7b824958042ca57b3)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:16:36",
+            "flowStatus": "null",
+            "messageId": "msgCLyWeRGcBxMdsrYTbLO5jw==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgCLyWeRGcBxMdsrYTbLO5jw==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:14\npublish\n昊淼\nlippi-open-sync-server\nlippi-open-sync-server[metaq消费成功率]\nmetaq消费成功率_应用RULE_1\n共有1台机器[metaq消费成功率]异常，摘要：\n* [215.66.227.193] metaq消费成功率 [当前值为: 61.538%] 最近5分钟连续小于70%\n215.66.227.193\n近30天共2300次告警,日均77次,且4条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476)\n[https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=3f12d33d8d3949c7b824958042ca57b3&alarmTime=1795526040000&autoDiagnose=false](https://x.alibaba-inc.com/application/appmonitor/lippi-open-sync-server/alarmConfig/detail/2750476?alarmId=3f12d33d8d3949c7b824958042ca57b3&alarmTime=1795526040000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmId%253D3f12d33d8d3949c7b824958042ca57b3%2526alarmTime%253D1795526040000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D3f12d33d8d3949c7b824958042ca57b3](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D3f12d33d8d3949c7b824958042ca57b3)"
+          },
+          {
+            "content": "报警类型:  无可用机器报警\n运行环境:  singapore-pre\n命名空间:  \n应用ID及描述:  201711(连接器平台新版)\n任务ID及名称:  116605(定时任务ready状态修正)\n任务优先级:  middle\n失败原因:  无可用机器报警\n报警时间:  2026-11-24 21:15:19\nSchedulerX2访问:  pre-sg-schedulerx2.alibaba-inc.com",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:15:19",
+            "messageId": "msglONvM4fH4ZW2MBAjQ4nZ4Q==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msglONvM4fH4ZW2MBAjQ4nZ4Q==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "报警类型:  无可用机器报警\n运行环境:  singapore-pre\n命名空间:  \n应用ID及描述:  201711(连接器平台新版)\n任务ID及名称:  116605(定时任务ready状态修正)\n任务优先级:  middle\n失败原因:  无可用机器报警\n报警时间:  2026-11-24 21:15:19\nSchedulerX2访问:  pre-sg-schedulerx2.alibaba-inc.com"
+          },
+          {
+            "content": "2026/11/24 21:12\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 90.322] 最近5分钟最大值: 91.135 < 95,总量 [当前值为: 2986] 最近5分钟求平均: 2110.200 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=00d6f7a065fd4b2493d01f10cba3d793&alarmTime=1795525920000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=00d6f7a065fd4b2493d01f10cba3d793&alarmTime=1795525920000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D00d6f7a065fd4b2493d01f10cba3d793](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D00d6f7a065fd4b2493d01f10cba3d793)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:14:23",
+            "flowStatus": "null",
+            "messageId": "msg/+gLt5uGm02I1/VlR/qwFA==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msg/+gLt5uGm02I1/VlR/qwFA==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:12\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 90.322] 最近5分钟最大值: 91.135 < 95,总量 [当前值为: 2986] 最近5分钟求平均: 2110.200 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=00d6f7a065fd4b2493d01f10cba3d793&alarmTime=1795525920000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=00d6f7a065fd4b2493d01f10cba3d793&alarmTime=1795525920000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmId%253D00d6f7a065fd4b2493d01f10cba3d793%2526alarmTime%253D1795525920000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D00d6f7a065fd4b2493d01f10cba3d793](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D00d6f7a065fd4b2493d01f10cba3d793)"
+          },
+          {
+            "content": "2026/11/24 21:10\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 89.186] 最近5分钟最大值: 89.186 < 95,总量 [当前值为: 2654] 最近5分钟求平均: 1504.800 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=15b71f63b4ad4c72899d3169a8a04af7&alarmTime=1795525800000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=15b71f63b4ad4c72899d3169a8a04af7&alarmTime=1795525800000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D15b71f63b4ad4c72899d3169a8a04af7](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D15b71f63b4ad4c72899d3169a8a04af7)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:12:12",
+            "flowStatus": "null",
+            "messageId": "msggPtNGqesXpEH1oIOI/fnxA==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msggPtNGqesXpEH1oIOI/fnxA==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:10\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 89.186] 最近5分钟最大值: 89.186 < 95,总量 [当前值为: 2654] 最近5分钟求平均: 1504.800 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=15b71f63b4ad4c72899d3169a8a04af7&alarmTime=1795525800000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=15b71f63b4ad4c72899d3169a8a04af7&alarmTime=1795525800000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmId%253D15b71f63b4ad4c72899d3169a8a04af7%2526alarmTime%253D1795525800000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D15b71f63b4ad4c72899d3169a8a04af7](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D15b71f63b4ad4c72899d3169a8a04af7)"
+          },
+          {
+            "content": "2026/11/24 21:10\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 89.186] 最近5分钟最大值: 89.186 < 90,总量 [当前值为: 2654] 最近5分钟求平均: 1504.800 > 100\n/user/delete\n近2天共发生844次告警,日均422次,单日峰值553次\n新建值班\n开放平台稳定性告警\n报警统计：持续1时31分，已发送7条，被抑制35条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213462144?alarmId=a1390583778644a4a345f0692046842f&alarmTime=1795525800000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213462144?alarmId=a1390583778644a4a345f0692046842f&alarmTime=1795525800000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Da1390583778644a4a345f0692046842f](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Da1390583778644a4a345f0692046842f)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:12:11",
+            "flowStatus": "null",
+            "messageId": "msgx101vMXkEdds8oINKwvFJw==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgx101vMXkEdds8oINKwvFJw==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:10\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率\n共有1条数据触发[warning]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 89.186] 最近5分钟最大值: 89.186 < 90,总量 [当前值为: 2654] 最近5分钟求平均: 1504.800 > 100\n/user/delete\n近2天共发生844次告警,日均422次,单日峰值553次\n新建值班\n开放平台稳定性告警\n报警统计：持续1时31分，已发送7条，被抑制35条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213462144?alarmId=a1390583778644a4a345f0692046842f&alarmTime=1795525800000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213462144?alarmId=a1390583778644a4a345f0692046842f&alarmTime=1795525800000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Da1390583778644a4a345f0692046842f%2526alarmId%253Da1390583778644a4a345f0692046842f%2526alarmTime%253D1795525800000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Da1390583778644a4a345f0692046842f](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Da1390583778644a4a345f0692046842f)"
+          },
+          {
+            "content": "2026/11/24 21:07\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[critical]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 78.811] 最近5分钟最大值: 84.326 < 85,总量 [当前值为: 1312] 最近5分钟求平均: 1306.200 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续29分，已发送5条，被抑制9条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=4d894e92051d41ec88da0f72029a632c&alarmTime=1795525620000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=4d894e92051d41ec88da0f72029a632c&alarmTime=1795525620000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D4d894e92051d41ec88da0f72029a632c](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D4d894e92051d41ec88da0f72029a632c)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:09:38",
+            "flowStatus": "null",
+            "messageId": "msgEQ0glMe+eStG7SLqJeWdkw==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgEQ0glMe+eStG7SLqJeWdkw==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:07\npublish\n子帆\nlippi-oapi\nhttp接口整体情况\nHTTP接口成功率(HOT API)\n共有1条数据触发[critical]报警，摘要：\n* [/user/delete]  成功率  [当前值为: 78.811] 最近5分钟最大值: 84.326 < 85,总量 [当前值为: 1312] 最近5分钟求平均: 1306.200 > 1000\n/user/delete\n近2天共发生963次告警,日均482次,单日峰值635次\n新建值班\n开放平台稳定性告警\n报警统计：持续29分，已发送5条，被抑制9条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/1053?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=4d894e92051d41ec88da0f72029a632c&alarmTime=1795525620000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/218727525?alarmId=4d894e92051d41ec88da0f72029a632c&alarmTime=1795525620000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D4d894e92051d41ec88da0f72029a632c%2526alarmId%253D4d894e92051d41ec88da0f72029a632c%2526alarmTime%253D1795525620000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D4d894e92051d41ec88da0f72029a632c](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D4d894e92051d41ec88da0f72029a632c)"
+          },
+          {
+            "content": "2026/11/24 21:06\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 84.733] 最近3分钟求平均: 59.497 < 90,失败数 [当前值为: 20] 最近3分钟求平均: 87.333 > 50, 采样:  33.61.23.15#Err#213cf4a117955255652267880d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续6分，已发送3条，被抑制3条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=aeeb56d859c64baba34cce4ae4574b6c&alarmTime=1795525560000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=aeeb56d859c64baba34cce4ae4574b6c&alarmTime=1795525560000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Daeeb56d859c64baba34cce4ae4574b6c](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Daeeb56d859c64baba34cce4ae4574b6c)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:08:39",
+            "flowStatus": "null",
+            "messageId": "msgpxaA4bbEYDQ2PxxMdzigPg==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgpxaA4bbEYDQ2PxxMdzigPg==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:06\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 84.733] 最近3分钟求平均: 59.497 < 90,失败数 [当前值为: 20] 最近3分钟求平均: 87.333 > 50, 采样:  33.61.23.15#Err#213cf4a117955255652267880d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续6分，已发送3条，被抑制3条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=aeeb56d859c64baba34cce4ae4574b6c&alarmTime=1795525560000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=aeeb56d859c64baba34cce4ae4574b6c&alarmTime=1795525560000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmId%253Daeeb56d859c64baba34cce4ae4574b6c%2526alarmTime%253D1795525560000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Daeeb56d859c64baba34cce4ae4574b6c](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3Daeeb56d859c64baba34cce4ae4574b6c)"
+          },
+          {
+            "content": "2026/11/24 21:03\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 50.885] 最近3分钟求平均: 48.879 < 90,失败数 [当前值为: 111] 最近3分钟求平均: 115.667 > 50, 采样:  33.84.108.127#Err#0b522e0117955254112466290d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=5dcc2d292afa4b12bd506d6054b69b11&alarmTime=1795525380000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=5dcc2d292afa4b12bd506d6054b69b11&alarmTime=1795525380000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D5dcc2d292afa4b12bd506d6054b69b11](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D5dcc2d292afa4b12bd506d6054b69b11)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:05:37",
+            "flowStatus": "null",
+            "messageId": "msgrZzMIt2Ir46p+AuvaJ0cfQ==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgrZzMIt2Ir46p+AuvaJ0cfQ==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:03\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 50.885] 最近3分钟求平均: 48.879 < 90,失败数 [当前值为: 111] 最近3分钟求平均: 115.667 > 50, 采样:  33.84.108.127#Err#0b522e0117955254112466290d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：持续3分，已发送2条，被抑制1条\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=5dcc2d292afa4b12bd506d6054b69b11&alarmTime=1795525380000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=5dcc2d292afa4b12bd506d6054b69b11&alarmTime=1795525380000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmId%253D5dcc2d292afa4b12bd506d6054b69b11%2526alarmTime%253D1795525380000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D5dcc2d292afa4b12bd506d6054b69b11](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D5dcc2d292afa4b12bd506d6054b69b11)"
+          },
+          {
+            "content": "2026/11/24 21:01\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 51.751] 最近3分钟求平均: 49.603 < 90,失败数 [当前值为: 124] 最近3分钟求平均: 79 > 50, 采样:  33.44.94.91#Err#213d99a317955253133138080d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=87a23959e1d547aab067680badb95ae6&alarmTime=1795525260000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=87a23959e1d547aab067680badb95ae6&alarmTime=1795525260000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D87a23959e1d547aab067680badb95ae6](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D87a23959e1d547aab067680badb95ae6)",
+            "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "conversationTitle": "开放平台稳定性告警群",
+            "createTime": "2026-11-24 21:03:21",
+            "flowStatus": "null",
+            "messageId": "msgwNyLG99PcgUYf8tREUOcUQ==",
+            "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+            "openMessageId": "msgwNyLG99PcgUYf8tREUOcUQ==",
+            "sendType": "robot",
+            "sender": "技术风险",
+            "senderId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DXrkjUloRSiPTH3rx8N2HVNDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "2026/11/24 21:01\npublish\n柏荣\nlippi-connect-workbench\nHSF监控\n第1条规则\n共有1条数据触发[warning]报警，摘要：\n* [com.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction]  成功率  [当前值为: 51.751] 最近3分钟求平均: 49.603 < 90,失败数 [当前值为: 124] 最近3分钟求平均: 79 > 50, 采样:  33.44.94.91#Err#213d99a317955253133138080d009c\ncom.dingtalk.open.connect.apaas.hsf.ActionApi,1.0.0.executeAction\n近30天共1123次告警,日均38次,且1条指标线告警天数超过15天\n新建值班\n开放平台稳定性告警\n报警统计：首次触发\n[https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true](https://x.alibaba-inc.com/custom/38/product/preview/spm/38166?crossTenant=true)\n[https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=87a23959e1d547aab067680badb95ae6&alarmTime=1795525260000&autoDiagnose=false](https://x.alibaba-inc.com/custom/38/alarmConfig/detail/213482089?alarmId=87a23959e1d547aab067680badb95ae6&alarmTime=1795525260000&autoDiagnose=false)\n[https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127](https://tr.alibaba-inc.com/orm/dutyPlan?tabType=overview&targetType=TR_GROUP&type=new&groupId=130127)\n[dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE](dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_side_popup_wnd%3Furl%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE%2526ddtab%253Dtrue&mobileLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopen_mini_app%3FddMode%3Dfloat%26miniAppId%3D102%26panelHeight%3Dpercent70%26containerType%3Donline%26page%3Dhttps%253A%252F%252Fsunfire.alibaba-inc.com%252Fh5%252FchatStream%253FreportId%253D87a23959e1d547aab067680badb95ae6%2526alarmId%253D87a23959e1d547aab067680badb95ae6%2526alarmTime%253D1795525260000%2526language%253DCHINESE)\n[dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D87a23959e1d547aab067680badb95ae6](dingtalk://dingtalkclient/page/link?pc_slide=true&url=https%3A%2F%2Fx.alibaba-inc.com%2Fh5%2Fdetail%3Faction%3Dresolve%26alarmId%3D87a23959e1d547aab067680badb95ae6)"
+          }
+        ],
+        "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+        "singleChat": false,
+        "title": "开放平台稳定性告警群"
+      },
+      {
+        "messages": [
+          {
+            "content": "@易文健(旭宁) 这种所谓的 agent 协作平台都不太敢用。都是注入一堆 hooks 来着",
+            "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "conversationTitle": "Claude Code&&Codex经验交流分享",
+            "createTime": "2026-11-24 21:36:30",
+            "messageId": "msgGqjH8xF537rEZ+Gr7ZVd6Q==",
+            "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "openMessageId": "msgGqjH8xF537rEZ+Gr7ZVd6Q==",
+            "quotedMessage": {
+              "content": "卧槽。。t3code 暴雷遥测窃取隐私了",
+              "createTime": "2026-11-24 21:01:00",
+              "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+              "openMessageId": "msg7/k2T5skOfkFoCJnix6Gmg==",
+              "sendType": "user",
+              "sender": "旭宁",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjzdpJefEUZYbfygcQJTEJ7A"
+            },
+            "sendType": "user",
+            "sender": "云思",
+            "senderId": "DiiiiyuEcqk0gii2Z5KTRDtdJDL0vPTtdIpN",
+            "senderOpenDingTalkId": "DiiiiyuEcqk0gii2Z5KTRDtdJDL0vPTtdIpN",
+            "singleChat": false,
+            "text": "@易文健(旭宁) 这种所谓的 agent 协作平台都不太敢用。都是注入一堆 hooks 来着"
+          },
+          {
+            "content": "@田心泰(田心泰) 应该阿里郎自动跨境的问题吧",
+            "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "conversationTitle": "Claude Code&&Codex经验交流分享",
+            "createTime": "2026-11-24 21:35:57",
+            "messageId": "msgVhsn2vIrLOmpk8U9wmXRmg==",
+            "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "openMessageId": "msgVhsn2vIrLOmpk8U9wmXRmg==",
+            "quotedMessage": {
+              "content": "重开会话也不行  而且设置很多功能打不开    莫非因为我是外包。。。[图片消息](mediaId=@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ)[图片消息](mediaId=@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA)",
+              "createTime": "2026-11-24 21:07:01",
+              "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+              "openMessageId": "msgt3crieUM68Szp7n+4rlKIA==",
+              "sendType": "user",
+              "sender": "田心泰",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjwVdkhWBFoUC4JIW6yGqjy9"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgt3crieUM68Szp7n+4rlKIA==",
+                    "open-conversation-id": "cidkmafplvOsqJpRqrcywWAFQ==",
+                    "resource-id": "@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              },
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgt3crieUM68Szp7n+4rlKIA==",
+                    "open-conversation-id": "cidkmafplvOsqJpRqrcywWAFQ==",
+                    "resource-id": "@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "郑年平",
+            "senderId": "DRkkbgaLykGFnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DRkkbgaLykGFnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@田心泰(田心泰) 应该阿里郎自动跨境的问题吧"
+          },
+          {
+            "content": "重开会话也不行  而且设置很多功能打不开    莫非因为我是外包。。。[图片消息](mediaId=@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ)[图片消息](mediaId=@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA)",
+            "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "conversationTitle": "Claude Code&&Codex经验交流分享",
+            "createTime": "2026-11-24 21:07:01",
+            "messageId": "msgt3crieUM68Szp7n+4rlKIA==",
+            "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "openMessageId": "msgt3crieUM68Szp7n+4rlKIA==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgt3crieUM68Szp7n+4rlKIA==",
+                    "open-conversation-id": "cidkmafplvOsqJpRqrcywWAFQ==",
+                    "resource-id": "@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              },
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgt3crieUM68Szp7n+4rlKIA==",
+                    "open-conversation-id": "cidkmafplvOsqJpRqrcywWAFQ==",
+                    "resource-id": "@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "田心泰",
+            "senderId": "DPfii3ZiSNpIjwVdkhWBFoUC4JIW6yGqjy9",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjwVdkhWBFoUC4JIW6yGqjy9",
+            "singleChat": false,
+            "text": "重开会话也不行  而且设置很多功能打不开    莫非因为我是外包。。。[图片消息](mediaId=@lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ)[图片消息](mediaId=@lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA)"
+          },
+          {
+            "content": "@许嘉鹏(许嘉鹏) 应该没啥问题吧。codeX 咋监控。。。",
+            "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "conversationTitle": "Claude Code&&Codex经验交流分享",
+            "createTime": "2026-11-24 21:06:35",
+            "messageId": "msgXPTSEjYO+4lRJ92ZbSxTGw==",
+            "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "openMessageId": "msgXPTSEjYO+4lRJ92ZbSxTGw==",
+            "quotedMessage": {
+              "content": "@田心泰(田心泰) 我一直在想这样会不会有问题。。",
+              "createTime": "2026-11-24 21:03:23",
+              "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+              "openMessageId": "msgWXExS4Fv0kq3TLmNL/r/6g==",
+              "sendType": "user",
+              "sender": "许嘉鹏",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjxdUQiS4kXukkIGiir97criPJ2"
+            },
+            "sendType": "user",
+            "sender": "俞超程",
+            "senderId": "DPfii3ZiSNpIjwHajkiStaKCW3YYvoKIiSTcm",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjwHajkiStaKCW3YYvoKIiSTcm",
+            "singleChat": false,
+            "text": "@许嘉鹏(许嘉鹏) 应该没啥问题吧。codeX 咋监控。。。"
+          },
+          {
+            "content": "@田心泰(田心泰) 我一直在想这样会不会有问题。。",
+            "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "conversationTitle": "Claude Code&&Codex经验交流分享",
+            "createTime": "2026-11-24 21:03:23",
+            "messageId": "msgWXExS4Fv0kq3TLmNL/r/6g==",
+            "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+            "openMessageId": "msgWXExS4Fv0kq3TLmNL/r/6g==",
+            "quotedMessage": {
+              "content": "我是200档位的pro账号 我刚刚试家里电脑是可以用的[捂脸哭]",
+              "createTime": "2026-11-24 20:58:51",
+              "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+              "openMessageId": "msgq6T6TXs2M17fqSXmAkACjg==",
+              "sendType": "user",
+              "sender": "田心泰",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjwVdkhWBFoUC4JIW6yGqjy9"
+            },
+            "sendType": "user",
+            "sender": "许嘉鹏",
+            "senderId": "DPfii3ZiSNpIjxdUQiS4kXukkIGiir97criPJ2",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxdUQiS4kXukkIGiir97criPJ2",
+            "singleChat": false,
+            "text": "@田心泰(田心泰) 我一直在想这样会不会有问题。。"
+          }
+        ],
+        "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+        "singleChat": false,
+        "title": "Claude Code&&Codex经验交流分享"
+      },
+      {
+        "messages": [
+          {
+            "content": "[文件] 已维护权限点_toolName_指令_关系表_1125-01.xlsx fileId: 0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv 注意：如需下载使用dws drive download命令下载",
+            "conversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI=",
+            "conversationTitle": "奕皓",
+            "createTime": "2026-11-24 21:35:22",
+            "messageId": "msg6PL8btngwFHJ2Dwm2toCUQ==",
+            "openConversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI=",
+            "openMessageId": "msg6PL8btngwFHJ2Dwm2toCUQ==",
+            "resourceRefs": [
+              {
+                "contentType": "file",
+                "download": {
+                  "arguments": {
+                    "resource-id": "0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv",
+                    "type": "fileId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "name": "已维护权限点_toolName_指令_关系表_1125-01.xlsx",
+                "resourceId": "0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv",
+                "resourceIdType": "fileId",
+                "type": "fileId"
+              }
+            ],
+            "resources": [
+              {
+                "downloadCommand": "注意：如需下载使用dws drive download命令下载",
+                "resourceId": "0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv",
+                "resourceIdType": "fileId",
+                "resourceType": "file",
+                "url": "https://pre-alidocs.dingtalk.com/i/nodes/0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv"
+              }
+            ],
+            "sendType": "user",
+            "sender": "木翎（主用钉）",
+            "senderId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN",
+            "singleChat": true,
+            "text": "[文件] 已维护权限点_toolName_指令_关系表_1125-01.xlsx fileId: 0eMKjyp81YMAwBnZSZK03ywj8xAZB1Gv"
+          }
+        ],
+        "openConversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI=",
+        "singleChat": true,
+        "title": "奕皓"
+      },
+      {
+        "messages": [
+          {
+            "content": "后面换下，换成mcp-oauth",
+            "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "conversationTitle": "开发者体验-运产研",
+            "createTime": "2026-11-24 21:33:25",
+            "messageId": "msgkO8699IEnZMLAZV/Rwzn4A==",
+            "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "openMessageId": "msgkO8699IEnZMLAZV/Rwzn4A==",
+            "sendType": "user",
+            "sender": "李晓军",
+            "senderId": "DPfii3ZiSNpIjzKBemAxQyJMd3qq1LsHCJg",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzKBemAxQyJMd3qq1LsHCJg",
+            "singleChat": false,
+            "text": "后面换下，换成mcp-oauth"
+          },
+          {
+            "content": "@杨平羽(大柚) 😄，当时是做oauth2时加的",
+            "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "conversationTitle": "开发者体验-运产研",
+            "createTime": "2026-11-24 21:32:56",
+            "messageId": "msgRc6JevGE0huBGNlCPC2oZg==",
+            "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "openMessageId": "msgRc6JevGE0huBGNlCPC2oZg==",
+            "quotedMessage": {
+              "content": "[图片消息](mediaId=@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA)[https://mcp-gw2.dingtalk.com](https://mcp-gw2.dingtalk.com) 这个 gw2 好不专业，当时为啥搞这么一个域名",
+              "createTime": "2026-11-24 21:20:50",
+              "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+              "openMessageId": "msgX+onItHcSXEM7Qbg8KUxtw==",
+              "sendType": "user",
+              "sender": "大柚",
+              "senderOpenDingTalkId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgX+onItHcSXEM7Qbg8KUxtw==",
+                    "open-conversation-id": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+                    "resource-id": "@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "李晓军",
+            "senderId": "DPfii3ZiSNpIjzKBemAxQyJMd3qq1LsHCJg",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzKBemAxQyJMd3qq1LsHCJg",
+            "singleChat": false,
+            "text": "@杨平羽(大柚) 😄，当时是做oauth2时加的"
+          },
+          {
+            "content": "[图片消息](mediaId=@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA)[https://mcp-gw2.dingtalk.com](https://mcp-gw2.dingtalk.com) 这个 gw2 好不专业，当时为啥搞这么一个域名",
+            "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "conversationTitle": "开发者体验-运产研",
+            "createTime": "2026-11-24 21:20:50",
+            "messageId": "msgX+onItHcSXEM7Qbg8KUxtw==",
+            "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "openMessageId": "msgX+onItHcSXEM7Qbg8KUxtw==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgX+onItHcSXEM7Qbg8KUxtw==",
+                    "open-conversation-id": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+                    "resource-id": "@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "大柚",
+            "senderId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "[图片消息](mediaId=@lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA)[https://mcp-gw2.dingtalk.com](https://mcp-gw2.dingtalk.com) 这个 gw2 好不专业，当时为啥搞这么一个域名"
+          }
+        ],
+        "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+        "singleChat": false,
+        "title": "开发者体验-运产研"
+      },
+      {
+        "messages": [
+          {
+            "content": "cc@薛楠凤(苏十) ",
+            "conversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "conversationTitle": "集团dws 对接",
+            "createTime": "2026-11-24 21:31:38",
+            "messageId": "msgKmvhp260K89IutarS36qoA==",
+            "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "openMessageId": "msgKmvhp260K89IutarS36qoA==",
+            "sendType": "user",
+            "sender": "蓝鸢/yuān/",
+            "senderId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "senderOpenDingTalkId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "singleChat": false,
+            "text": "cc@薛楠凤(苏十) "
+          },
+          {
+            "content": "[图片消息](mediaId=@lQLPJv-8i6U13V3NAVbNA_iwA-F5r29rSPkK1Q5v-KaeAA)contact 有在权限内的",
+            "conversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "conversationTitle": "集团dws 对接",
+            "createTime": "2026-11-24 21:31:04",
+            "messageId": "msgVHPwSKdNxk7+3Yrw5brzzg==",
+            "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "openMessageId": "msgVHPwSKdNxk7+3Yrw5brzzg==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgVHPwSKdNxk7+3Yrw5brzzg==",
+                    "open-conversation-id": "ciddqUYFE9kzWJk21DpjE994w==",
+                    "resource-id": "@lQLPJv-8i6U13V3NAVbNA_iwA-F5r29rSPkK1Q5v-KaeAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJv-8i6U13V3NAVbNA_iwA-F5r29rSPkK1Q5v-KaeAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "蓝鸢/yuān/",
+            "senderId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "senderOpenDingTalkId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "singleChat": false,
+            "text": "[图片消息](mediaId=@lQLPJv-8i6U13V3NAVbNA_iwA-F5r29rSPkK1Q5v-KaeAA)contact 有在权限内的"
+          },
+          {
+            "content": "@田进松(南凇) {  \n  \"error\": {  \n    \"actions\": [  \n      \"持续失败时保留 Trace ID 和 Server Code 联系服务端排查\"  \n    ],  \n    \"category\": \"api\",  \n    \"code\": 1,  \n    \"hint\": \"The API returned a business-level error. Check required parameters and values.\",  \n    \"message\": \"business error: code ENTERPRISE_NOT_AUTHORIZED\",  \n    \"operation\": \"tools/call\",  \n    \"reason\": \"business_error\",  \n    \"server_error_code\": \"ENTERPRISE_NOT_AUTHORIZED\",  \n    \"server_key\": \"contact\",  \n    \"trace_id\": \"2127f60017955269535721537e05cc\"  \n  }  \n}  \n  \nidem中 dws cli 访问 申请已经通过了，执行命令好像走不通，是哪里还需要配置吗？[图片消息](mediaId=@lQLPKHu9AhAhOt3Mqs0BorBitNsWsiW53wrVDjzl7ogA)",
+            "conversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "conversationTitle": "集团dws 对接",
+            "createTime": "2026-11-24 21:30:12",
+            "messageId": "msgUJjdePudsdGlxQqSh9PvOg==",
+            "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+            "openMessageId": "msgUJjdePudsdGlxQqSh9PvOg==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgUJjdePudsdGlxQqSh9PvOg==",
+                    "open-conversation-id": "ciddqUYFE9kzWJk21DpjE994w==",
+                    "resource-id": "@lQLPKHu9AhAhOt3Mqs0BorBitNsWsiW53wrVDjzl7ogA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKHu9AhAhOt3Mqs0BorBitNsWsiW53wrVDjzl7ogA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "蓝鸢/yuān/",
+            "senderId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "senderOpenDingTalkId": "DlQkiPFBgsl7Ctsv14YttLdjL0vPTtdIpN",
+            "singleChat": false,
+            "text": "@田进松(南凇) {  \n  \"error\": {  \n    \"actions\": [  \n      \"持续失败时保留 Trace ID 和 Server Code 联系服务端排查\"  \n    ],  \n    \"category\": \"api\",  \n    \"code\": 1,  \n    \"hint\": \"The API returned a business-level error. Check required parameters and values.\",  \n    \"message\": \"business error: code ENTERPRISE_NOT_AUTHORIZED\",  \n    \"operation\": \"tools/call\",  \n    \"reason\": \"business_error\",  \n    \"server_error_code\": \"ENTERPRISE_NOT_AUTHORIZED\",  \n    \"server_key\": \"contact\",  \n    \"trace_id\": \"2127f60017955269535721537e05cc\"  \n  }  \n}  \n  \nidem中 dws cli 访问 申请已经通过了，执行命令好像走不通，是哪里还需要配置吗？[图片消息](mediaId=@lQLPKHu9AhAhOt3Mqs0BorBitNsWsiW53wrVDjzl7ogA)"
+          }
+        ],
+        "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+        "singleChat": false,
+        "title": "集团dws 对接"
+      },
+      {
+        "messages": [
+          {
+            "content": "[卡片]",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:25:51",
+            "flowStatus": "3",
+            "messageId": "msgpHkh6xnxLwC7yFu89QL48Q==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgpHkh6xnxLwC7yFu89QL48Q==",
+            "quotedMessage": {
+              "content": "@钉仔 是AI239，帮我拉他进群。",
+              "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+              "openMessageId": "msgh4FxkYKI0sO7nscVxHWtaw==",
+              "sendType": "user",
+              "sender": "恒玄",
+              "senderOpenDingTalkId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "sendType": "digital_employee",
+            "sender": "钉仔",
+            "senderId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "singleChat": false,
+            "text": "[卡片]"
+          },
+          {
+            "content": "@钉仔 是AI239，帮我拉他进群。",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:25:49",
+            "messageId": "msgh4FxkYKI0sO7nscVxHWtaw==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgh4FxkYKI0sO7nscVxHWtaw==",
+            "sendType": "user",
+            "sender": "恒玄",
+            "senderId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@钉仔 是AI239，帮我拉他进群。"
+          },
+          {
+            "content": "[卡片]",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:25:38",
+            "flowStatus": "3",
+            "messageId": "msgToyY7T9Ih7OmSDFS+q1g6A==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgToyY7T9Ih7OmSDFS+q1g6A==",
+            "quotedMessage": {
+              "content": "@钉仔 帮我拉AIAI239进群",
+              "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+              "openMessageId": "msg8wpBeXUqyBlQcsiKwifPUA==",
+              "sendType": "user",
+              "sender": "恒玄",
+              "senderOpenDingTalkId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "sendType": "digital_employee",
+            "sender": "钉仔",
+            "senderId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "singleChat": false,
+            "text": "[卡片]"
+          },
+          {
+            "content": "@钉仔 帮我拉AIAI239进群",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:25:36",
+            "messageId": "msg8wpBeXUqyBlQcsiKwifPUA==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msg8wpBeXUqyBlQcsiKwifPUA==",
+            "sendType": "user",
+            "sender": "恒玄",
+            "senderId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DwFIl8Q4r5hw64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@钉仔 帮我拉AIAI239进群"
+          },
+          {
+            "content": "[卡片]",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:20:35",
+            "flowStatus": "3",
+            "messageId": "msgca9MWw/dT2M1kQlOq2q7mQ==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgca9MWw/dT2M1kQlOq2q7mQ==",
+            "quotedMessage": {
+              "content": "@钉仔 send-a2ui-card 发送的卡片如果做到一次性全部展示出来，不要用户点击更多",
+              "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+              "openMessageId": "msgt6BBc5wn0lWSFJt3QQshDQ==",
+              "sendType": "user",
+              "sender": "泽予",
+              "senderOpenDingTalkId": "DjiSumntBdPU864gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "sendType": "digital_employee",
+            "sender": "钉仔",
+            "senderId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "singleChat": false,
+            "text": "[卡片]"
+          },
+          {
+            "content": "@钉仔 send-a2ui-card 发送的卡片如果做到一次性全部展示出来，不要用户点击更多",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:20:34",
+            "messageId": "msgt6BBc5wn0lWSFJt3QQshDQ==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgt6BBc5wn0lWSFJt3QQshDQ==",
+            "sendType": "user",
+            "sender": "泽予",
+            "senderId": "DjiSumntBdPU864gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DjiSumntBdPU864gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@钉仔 send-a2ui-card 发送的卡片如果做到一次性全部展示出来，不要用户点击更多"
+          },
+          {
+            "content": "[卡片]",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:08:04",
+            "flowStatus": "3",
+            "messageId": "msgbgyJGD70p56a9KnwFwDlBg==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgbgyJGD70p56a9KnwFwDlBg==",
+            "quotedMessage": {
+              "content": "@钉仔 如何确定是否使用的集团版dws",
+              "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+              "openMessageId": "msgF9sQNLrOQ6Pdhtb3pz8iVQ==",
+              "sendType": "user",
+              "sender": "Jon｜溪歌",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjzeUjH9jG5IEyLXriSVhY6Ej"
+            },
+            "sendType": "digital_employee",
+            "sender": "钉仔",
+            "senderId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyhaX0Uf5LWOQLCrfTWM0xB",
+            "singleChat": false,
+            "text": "[卡片]"
+          },
+          {
+            "content": "@钉仔 如何确定是否使用的集团版dws",
+            "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "conversationTitle": "集团版dws用户答疑",
+            "createTime": "2026-11-24 21:08:02",
+            "messageId": "msgF9sQNLrOQ6Pdhtb3pz8iVQ==",
+            "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+            "openMessageId": "msgF9sQNLrOQ6Pdhtb3pz8iVQ==",
+            "sendType": "user",
+            "sender": "Jon｜溪歌",
+            "senderId": "DPfii3ZiSNpIjzeUjH9jG5IEyLXriSVhY6Ej",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzeUjH9jG5IEyLXriSVhY6Ej",
+            "singleChat": false,
+            "text": "@钉仔 如何确定是否使用的集团版dws"
+          }
+        ],
+        "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+        "singleChat": false,
+        "title": "集团版dws用户答疑"
+      },
+      {
+        "messages": [
+          {
+            "content": "📝 昆明市盘龙区明通小学 学校有一套新试卷\n文件名称：20261123_230944_v2.pdf  0页 \n详情：通用-未识别试卷-答题卡\n未领取试卷数量：0套\n跳转地址：https://saomiaoshijuan.com/ftpMessage",
+            "conversationId": "cidIbiBZy+2B+UojwRoj5+P3A==",
+            "conversationTitle": "钉钉配置人员群",
+            "createTime": "2026-11-24 21:20:48",
+            "messageId": "msg3c9y6XfsGepBsJGqLr6O3A==",
+            "openConversationId": "cidIbiBZy+2B+UojwRoj5+P3A==",
+            "openMessageId": "msg3c9y6XfsGepBsJGqLr6O3A==",
+            "sendType": "robot",
+            "sender": "喵喵汪汪",
+            "senderId": "DPfii3ZiSNpIjyKBgmd8YudtptxXBpj6BCn",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyKBgmd8YudtptxXBpj6BCn",
+            "singleChat": false,
+            "text": "📝 昆明市盘龙区明通小学 学校有一套新试卷\n文件名称：20261123_230944_v2.pdf  0页 \n详情：通用-未识别试卷-答题卡\n未领取试卷数量：0套\n跳转地址：https://saomiaoshijuan.com/ftpMessage"
+          }
+        ],
+        "openConversationId": "cidIbiBZy+2B+UojwRoj5+P3A==",
+        "singleChat": false,
+        "title": "钉钉配置人员群"
+      },
+      {
+        "messages": [
+          {
+            "content": "我这边也有客户反馈，回到2.1.0版本就没事了，2.2.0还有2.2.1的协作空间的好多入口都不见了",
+            "conversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "conversationTitle": "千问办公｜钉钉同学专属内测群",
+            "createTime": "2026-11-24 21:20:42",
+            "messageId": "msgCYxli9QUWKWJlSFswXY5mA==",
+            "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "openMessageId": "msgCYxli9QUWKWJlSFswXY5mA==",
+            "quotedMessage": {
+              "content": "[图片消息](mediaId=$iwEdAqNwbmcDAQTRAdoF0QGaBrBANcLdu_sZWgrVBuWVKGwAB9IFlc1ECAAJomltCgAL0gABC-Y)我的千问办公今天升级到 2.2版本 后，所有项目信息全部丢失。重启后信息会闪现一下，随后又消失。",
+              "createTime": "2026-11-24 20:58:36",
+              "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+              "openMessageId": "msg9IE0vsIsgwM6t4bI6a1hCA==",
+              "sendType": "user",
+              "sender": "严颜",
+              "senderOpenDingTalkId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msg9IE0vsIsgwM6t4bI6a1hCA==",
+                    "open-conversation-id": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+                    "resource-id": "$iwEdAqNwbmcDAQTRAdoF0QGaBrBANcLdu_sZWgrVBuWVKGwAB9IFlc1ECAAJomltCgAL0gABC-Y",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "$iwEdAqNwbmcDAQTRAdoF0QGaBrBANcLdu_sZWgrVBuWVKGwAB9IFlc1ECAAJomltCgAL0gABC-Y",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "慧翎",
+            "senderId": "DPfii3ZiSNpIjwC15qrz3esiPjFwPt0dmTYQ",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjwC15qrz3esiPjFwPt0dmTYQ",
+            "singleChat": false,
+            "text": "我这边也有客户反馈，回到2.1.0版本就没事了，2.2.0还有2.2.1的协作空间的好多入口都不见了"
+          },
+          {
+            "content": "@马海军(严颜) 导出诊断包 \n\n@张亮(鲸凌) 看看新版问题",
+            "conversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "conversationTitle": "千问办公｜钉钉同学专属内测群",
+            "createTime": "2026-11-24 21:13:20",
+            "emotionReplyList": [
+              {
+                "emoji": "OK",
+                "replyUsers": [
+                  "鲸凌"
+                ]
+              }
+            ],
+            "messageId": "msg3RauXwoBB9FyX3KprEIgZg==",
+            "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "openMessageId": "msg3RauXwoBB9FyX3KprEIgZg==",
+            "quotedMessage": {
+              "content": "[图片消息](mediaId=@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA)千问办公提交问题反馈也报错",
+              "createTime": "2026-11-24 21:12:13",
+              "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+              "openMessageId": "msgaD3JCsbhVUm46GuWKYVIjg==",
+              "sendType": "user",
+              "sender": "严颜",
+              "senderOpenDingTalkId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "reactions": {
+              "counts": [
+                {
+                  "count": 1,
+                  "emoji": "OK"
+                }
+              ],
+              "details": [
+                {
+                  "emoji": "OK",
+                  "replyUsers": [
+                    "鲸凌"
+                  ]
+                }
+              ]
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgaD3JCsbhVUm46GuWKYVIjg==",
+                    "open-conversation-id": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+                    "resource-id": "@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "子澄",
+            "senderId": "DqRlIxiPmV36hnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DqRlIxiPmV36hnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@马海军(严颜) 导出诊断包 \n\n@张亮(鲸凌) 看看新版问题"
+          },
+          {
+            "content": "[图片消息](mediaId=@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA)千问办公提交问题反馈也报错",
+            "conversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "conversationTitle": "千问办公｜钉钉同学专属内测群",
+            "createTime": "2026-11-24 21:12:13",
+            "messageId": "msgaD3JCsbhVUm46GuWKYVIjg==",
+            "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "openMessageId": "msgaD3JCsbhVUm46GuWKYVIjg==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgaD3JCsbhVUm46GuWKYVIjg==",
+                    "open-conversation-id": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+                    "resource-id": "@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "严颜",
+            "senderId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "[图片消息](mediaId=@lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA)千问办公提交问题反馈也报错"
+          },
+          {
+            "content": "@张浩(子澄) ",
+            "conversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "conversationTitle": "千问办公｜钉钉同学专属内测群",
+            "createTime": "2026-11-24 21:11:26",
+            "messageId": "msgs7lkzzN1WzStVy3yiP2TAw==",
+            "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+            "openMessageId": "msgs7lkzzN1WzStVy3yiP2TAw==",
+            "sendType": "user",
+            "sender": "严颜",
+            "senderId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DhyiiUWCeUxco64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@张浩(子澄) "
+          }
+        ],
+        "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+        "singleChat": false,
+        "title": "千问办公｜钉钉同学专属内测群"
+      },
+      {
+        "messages": [
+          {
+            "content": "【消息摘要】赤川 21:15 在单聊发来文件《DWS 企业托管网关首期实施计划》（long_text_b97c17aa…txt，约14KB）：内容为“本机 DWS + Mac mini 企业网关”双机联调的首期方案，规定了 HTTPS/自签 CA 网络拓扑、网关 5 组接口与请求头净化注入契约、DWS 侧 5 处代码改造点、四阶段排期及 8 项端到端验收清单；未指派你具体待办，属需自行查阅的技术方案通知。",
+            "conversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+            "conversationTitle": "木翎（主用钉）",
+            "createTime": "2026-11-24 21:15:59",
+            "messageAiSendFlag": "DWS",
+            "messageId": "msgDrY40hSbjIHNWlXNgUKWAA==",
+            "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+            "openMessageId": "msgDrY40hSbjIHNWlXNgUKWAA==",
+            "sendType": "user",
+            "sender": "木翎（主用钉）",
+            "senderId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN",
+            "singleChat": true,
+            "text": "【消息摘要】赤川 21:15 在单聊发来文件《DWS 企业托管网关首期实施计划》（long_text_b97c17aa…txt，约14KB）：内容为“本机 DWS + Mac mini 企业网关”双机联调的首期方案，规定了 HTTPS/自签 CA 网络拓扑、网关 5 组接口与请求头净化注入契约、DWS 侧 5 处代码改造点、四阶段排期及 8 项端到端验收清单；未指派你具体待办，属需自行查阅的技术方案通知。"
+          }
+        ],
+        "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+        "singleChat": true,
+        "title": "木翎（主用钉）"
+      },
+      {
+        "messages": [
+          {
+            "content": "[文件] long_text_b97c17aa-f8e0-4357-aadb-9a652718c4ea.txt fileId: QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz 注意：如需下载使用dws drive download命令下载",
+            "conversationId": "cids5zdFlLF9K6xs5S91xVgujRaMg+5UAvnm+tx00sVAx0=",
+            "conversationTitle": "赤川",
+            "createTime": "2026-11-24 21:15:04",
+            "messageId": "msgRagZqo7oQR+glsjZVHO4+A==",
+            "openConversationId": "cids5zdFlLF9K6xs5S91xVgujRaMg+5UAvnm+tx00sVAx0=",
+            "openMessageId": "msgRagZqo7oQR+glsjZVHO4+A==",
+            "resourceRefs": [
+              {
+                "contentType": "file",
+                "download": {
+                  "arguments": {
+                    "resource-id": "QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz",
+                    "type": "fileId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "name": "long_text_b97c17aa-f8e0-4357-aadb-9a652718c4ea.txt",
+                "resourceId": "QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz",
+                "resourceIdType": "fileId",
+                "type": "fileId"
+              }
+            ],
+            "resources": [
+              {
+                "downloadCommand": "注意：如需下载使用dws drive download命令下载",
+                "resourceId": "QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz",
+                "resourceIdType": "fileId",
+                "resourceType": "file",
+                "url": "https://pre-alidocs.dingtalk.com/i/nodes/QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz"
+              }
+            ],
+            "sendType": "user",
+            "sender": "赤川",
+            "senderId": "DPfii3ZiSNpIjzmAhx5bGjcqex7z73OQWLa",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzmAhx5bGjcqex7z73OQWLa",
+            "singleChat": true,
+            "text": "[文件] long_text_b97c17aa-f8e0-4357-aadb-9a652718c4ea.txt fileId: QBnd5ExVEvP4ajRnfa0mjPvPJyeZqMmz"
+          }
+        ],
+        "openConversationId": "cids5zdFlLF9K6xs5S91xVgujRaMg+5UAvnm+tx00sVAx0=",
+        "singleChat": true,
+        "title": "赤川"
+      },
+      {
+        "messages": [
+          {
+            "content": "同学抱歉，这个问题在 2.2.0 版本修复了哈[感谢]",
+            "conversationId": "cidFHd3HKO6IM0GiB2PWixOMA==",
+            "conversationTitle": "千问办公 2.0 集团内体验反馈",
+            "createTime": "2026-11-24 21:10:18",
+            "messageId": "msgqwqFnKapMgTMCpZ2mi4JEQ==",
+            "openConversationId": "cidFHd3HKO6IM0GiB2PWixOMA==",
+            "openMessageId": "msgqwqFnKapMgTMCpZ2mi4JEQ==",
+            "sendType": "user",
+            "sender": "锟澎",
+            "senderId": "DPfii3ZiSNpIjxDJiPZyM0nazM7WjwSmfHEy",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxDJiPZyM0nazM7WjwSmfHEy",
+            "singleChat": false,
+            "text": "同学抱歉，这个问题在 2.2.0 版本修复了哈[感谢]"
+          }
+        ],
+        "openConversationId": "cidbyvno2eNu8B8LpyGLTMgXOSZNqblP6CiOpTleMylbSk=",
+        "singleChat": false,
+        "title": "千问办公 2.0 集团内体验反馈"
+      },
+      {
+        "messages": [
+          {
+            "content": "ding21d887433881b937acaaa37764f94726\n昆明市盘龙区明通小学\nDING_SCAN_CORRECT_1ec93299c15d470fad695b8226e06ba4\n通用_未识别试卷\n试卷绑定负责人超时\n扫描件上传完成（isv） : 2026-11-24 17:49:39\n待批改数据保存完成 : 2026-11-24 17:49:39",
+            "conversationId": "cidNMqSCl6riRFSdmm1PVl/Aw==",
+            "conversationTitle": "AI作业速改机预警群",
+            "createTime": "2026-11-24 21:10:05",
+            "flowStatus": "null",
+            "messageId": "msgAYTYQQkBPbEvD/+6KP8sUw==",
+            "openConversationId": "cidNMqSCl6riRFSdmm1PVl/Aw==",
+            "openMessageId": "msgAYTYQQkBPbEvD/+6KP8sUw==",
+            "sendType": "user",
+            "sender": "小钉",
+            "senderId": "DPfii3ZiSNpIjyiPFaQqD0knObFExVYs0iiMv",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyiPFaQqD0knObFExVYs0iiMv",
+            "singleChat": false,
+            "text": "ding21d887433881b937acaaa37764f94726\n昆明市盘龙区明通小学\nDING_SCAN_CORRECT_1ec93299c15d470fad695b8226e06ba4\n通用_未识别试卷\n试卷绑定负责人超时\n扫描件上传完成（isv） : 2026-11-24 17:49:39\n待批改数据保存完成 : 2026-11-24 17:49:39"
+          }
+        ],
+        "openConversationId": "cidNMqSCl6riRFSdmm1PVl/Aw==",
+        "singleChat": false,
+        "title": "AI作业速改机预警群"
+      },
+      {
+        "messages": [
+          {
+            "content": "@知恩 小钉 的这个 咋和我这使用的client id 不一样",
+            "conversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "conversationTitle": "萧连,奕皓,无岳,yoyo",
+            "createTime": "2026-11-24 21:09:59",
+            "messageId": "msgPhfLsjgFuFrcdVmXSUyy4g==",
+            "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "openMessageId": "msgPhfLsjgFuFrcdVmXSUyy4g==",
+            "quotedMessage": {
+              "content": "小钉的事件对接，用的 clientId 是这个，之前 知恩 给的。",
+              "createTime": "2026-11-24 21:04:33",
+              "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+              "openMessageId": "msgdOWs6RaU1I/8Vqq35yIueA==",
+              "sendType": "user",
+              "sender": "昊淼",
+              "senderOpenDingTalkId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8"
+            },
+            "sendType": "user",
+            "sender": "汝班",
+            "senderId": "DYXXiSjjCVQFmH60iSkpLaM1TL0vPTtdIpN",
+            "senderOpenDingTalkId": "DYXXiSjjCVQFmH60iSkpLaM1TL0vPTtdIpN",
+            "singleChat": false,
+            "text": "@知恩 小钉 的这个 咋和我这使用的client id 不一样"
+          },
+          {
+            "content": "小钉的事件对接，用的 clientId 是这个，之前 知恩 给的。",
+            "conversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "conversationTitle": "萧连,奕皓,无岳,yoyo",
+            "createTime": "2026-11-24 21:04:33",
+            "messageId": "msgdOWs6RaU1I/8Vqq35yIueA==",
+            "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "openMessageId": "msgdOWs6RaU1I/8Vqq35yIueA==",
+            "quotedMessage": {
+              "content": "已核对生产 Diamond，albert-agent-trigger 路由已启用，clientId 为 dingv4jpn8krwta6thhi。",
+              "createTime": "2026-11-24 21:03:57",
+              "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+              "openMessageId": "msg5gl89AjxdT3d00iS4CwVHw==",
+              "sendType": "user",
+              "sender": "昊淼",
+              "senderOpenDingTalkId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8"
+            },
+            "sendType": "user",
+            "sender": "昊淼",
+            "senderId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "小钉的事件对接，用的 clientId 是这个，之前 知恩 给的。"
+          },
+          {
+            "content": "已核对生产 Diamond，albert-agent-trigger 路由已启用，clientId 为 dingv4jpn8krwta6thhi。",
+            "conversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "conversationTitle": "萧连,奕皓,无岳,yoyo",
+            "createTime": "2026-11-24 21:03:57",
+            "messageId": "msg5gl89AjxdT3d00iS4CwVHw==",
+            "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+            "openMessageId": "msg5gl89AjxdT3d00iS4CwVHw==",
+            "sendType": "user",
+            "sender": "昊淼",
+            "senderId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DIEiPw4uPZRYZnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "已核对生产 Diamond，albert-agent-trigger 路由已启用，clientId 为 dingv4jpn8krwta6thhi。"
+          }
+        ],
+        "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ==",
+        "singleChat": false,
+        "title": "萧连,奕皓,无岳,yoyo"
+      },
+      {
+        "messages": [
+          {
+            "content": "好 附录A ，我也让AI 跑了下，更新到这个表格里了",
+            "conversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0=",
+            "conversationTitle": "龙允",
+            "createTime": "2026-11-24 21:08:10",
+            "emotionReplyList": [
+              {
+                "emoji": "OK",
+                "replyUsers": [
+                  "木翎（主用钉）"
+                ]
+              }
+            ],
+            "messageId": "msgqXDKAKu1qqqqP0hdvv3HWA==",
+            "openConversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0=",
+            "openMessageId": "msgqXDKAKu1qqqqP0hdvv3HWA==",
+            "reactions": {
+              "counts": [
+                {
+                  "count": 1,
+                  "emoji": "OK"
+                }
+              ],
+              "details": [
+                {
+                  "emoji": "OK",
+                  "replyUsers": [
+                    "木翎（主用钉）"
+                  ]
+                }
+              ]
+            },
+            "sendType": "user",
+            "sender": "龙允",
+            "senderId": "DV3zu1enCCbU64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DV3zu1enCCbU64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": true,
+            "text": "好 附录A ，我也让AI 跑了下，更新到这个表格里了"
+          }
+        ],
+        "openConversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0=",
+        "singleChat": true,
+        "title": "龙允"
+      },
+      {
+        "messages": [
+          {
+            "content": "@杨平羽(大柚) 对的，就是顺丰的那个敏感信息JWT的需求，本次加的表主要是把拉回来的公钥信息持久化存下来，运行时会加载到缓存中。",
+            "conversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+            "conversationTitle": "智能开放技术团队",
+            "createTime": "2026-11-24 21:05:59",
+            "emotionReplyList": [
+              {
+                "emoji": "OK",
+                "replyUsers": [
+                  "大柚"
+                ]
+              }
+            ],
+            "messageId": "msgW7tZK9CdS1D62x4QtYYSZg==",
+            "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+            "openMessageId": "msgW7tZK9CdS1D62x4QtYYSZg==",
+            "quotedMessage": {
+              "content": "@梁众兴(子帆(主用钉)) 顺丰的需求嘛，加表的作用是什么",
+              "createTime": "2026-11-24 21:03:29",
+              "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+              "openMessageId": "msg1CYIlvXZ5MyDzc2B0MmFwg==",
+              "sendType": "user",
+              "sender": "大柚",
+              "senderOpenDingTalkId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8"
+            },
+            "reactions": {
+              "counts": [
+                {
+                  "count": 1,
+                  "emoji": "OK"
+                }
+              ],
+              "details": [
+                {
+                  "emoji": "OK",
+                  "replyUsers": [
+                    "大柚"
+                  ]
+                }
+              ]
+            },
+            "sendType": "user",
+            "sender": "子帆(主用钉)",
+            "senderId": "DVhdiPoh8xMvU64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DVhdiPoh8xMvU64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@杨平羽(大柚) 对的，就是顺丰的那个敏感信息JWT的需求，本次加的表主要是把拉回来的公钥信息持久化存下来，运行时会加载到缓存中。"
+          },
+          {
+            "content": "@梁众兴(子帆(主用钉)) 顺丰的需求嘛，加表的作用是什么",
+            "conversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+            "conversationTitle": "智能开放技术团队",
+            "createTime": "2026-11-24 21:03:29",
+            "messageId": "msg1CYIlvXZ5MyDzc2B0MmFwg==",
+            "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+            "openMessageId": "msg1CYIlvXZ5MyDzc2B0MmFwg==",
+            "quotedMessage": {
+              "content": "@438274  JWT用户身份校验的需求，加一个数据库建表的变更，帮忙批一下：\n\nhttps://aicf.alibaba-inc.com/aicf/approval/detailV2/11961348",
+              "createTime": "2026-11-24 20:59:08",
+              "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+              "openMessageId": "msg1tzcxTxQRfxmpV9wH+kn8A==",
+              "sendType": "user",
+              "sender": "子帆(主用钉)",
+              "senderOpenDingTalkId": "DVhdiPoh8xMvU64gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "sendType": "user",
+            "sender": "大柚",
+            "senderId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@梁众兴(子帆(主用钉)) 顺丰的需求嘛，加表的作用是什么"
+          }
+        ],
+        "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+        "singleChat": false,
+        "title": "智能开放技术团队"
+      }
+    ],
+    "hasMore": true,
+    "nextCursor": "akkH/40S9fyION9xhfhW/dmSbTQw+5cyNRuK4wxFi7CxyXfACzcEWbh3AaLW/ePkc/4JXfWEjOzW74A3WjuuAhyPLYN3cG0vx7qsiJBD/BatYxHIXi47r7bQ+FjUX8ApeBc+EOZJHFKlI5VLik66JyP0jRiDUMuKJzNPMqRIyRgfMQ+fRpNVIMjHOzZYb/jBBVwbSlkvDH1dqDsUDB2GKgj09cfGPo5E3U1LfMh9JbuoNB8+sUq/e8oxCjZ0cHV2"
+  },
+  "success": true
+}
+

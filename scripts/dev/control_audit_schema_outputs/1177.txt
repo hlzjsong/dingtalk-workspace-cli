@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail user search
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--keyword 与 --employee-no 至少需要提供一个"
+  }
+}

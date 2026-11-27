@@ -1,0 +1,30 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc +template-search --query query-smoke
+
+{
+  "compensation": {
+    "available": false,
+    "reason": ""
+  },
+  "complete": true,
+  "contractVersion": "doc.operation.v1",
+  "data": {
+    "candidates": null,
+    "complete": true,
+    "count": 0,
+    "hasMore": false,
+    "nextCursor": "",
+    "query": "query-smoke",
+    "selection": {
+      "nextAction": "stop",
+      "status": "not_found",
+      "templateId": ""
+    },
+    "source": ""
+  },
+  "ok": true,
+  "operation": "doc.template_search",
+  "status": "success",
+  "steps": null,
+  "warnings": []
+}
+

@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract project digests --current-page 1 --page-size 1 --scope all
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "currentPage": 1,
+    "data": [
+      {
+        "code": "XM-00001",
+        "id": 4886001,
+        "name": "SchemaSmoke",
+        "orgId": 102246355,
+        "status": "enable"
+      }
+    ],
+    "totalCount": 1
+  },
+  "success": true
+}
+

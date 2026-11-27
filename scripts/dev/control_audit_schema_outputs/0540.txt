@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat emotion favorite
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "one of --media-id or --file-path is required"
+  }
+}

@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes audio-memo list
+
+{
+  "errorCode": null,
+  "errorMessage": null,
+  "result": {
+    "hasMore": false,
+    "items": [],
+    "nextCursor": null
+  },
+  "success": true
+}
+

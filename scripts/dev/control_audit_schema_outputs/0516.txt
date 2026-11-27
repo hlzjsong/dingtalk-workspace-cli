@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +search-msg
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请至少指定 --query、--keyword、--text、--text-query、--group、--conversation-id、--id、--groups、--chat-id、--chat-query、--senders、--sender、--sender-query、--at-me、--is-at-me、--at-ids、--message-type、--only-robot、--has-reactions、--conversation-type、--chat-type、--start、--start-time、--end、--end-time、--all-time 之一"
+  }
+}

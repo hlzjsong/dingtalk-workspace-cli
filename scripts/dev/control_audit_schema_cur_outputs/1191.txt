@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +export-pack --id 1 --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "LOCAL_PATH_UNSAFE: --output 只接受工作目录内的相对路径",
+    "code": 3,
+    "message": "LOCAL_PATH_UNSAFE: --output 只接受工作目录内的相对路径",
+    "reason": "invalid_parameters"
+  }
+}

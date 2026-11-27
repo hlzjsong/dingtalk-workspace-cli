@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aisearch +search-enterprise --queries value1,value2
+
+
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "message": "Live exact-leaf probes with a random zero-match marker still returned non-empty business objects, so the Shortcut cannot prove query relevance or a legitimate zero result.",
+    "operation": "aisearch/search_enterprise",
+    "origin": "mcp",
+    "reason": "capability_unavailable",
+    "retryable": false,
+    "stage": "response_validation"
+  }
+}

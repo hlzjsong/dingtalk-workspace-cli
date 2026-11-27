@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact label create --name SchemaSmoke --type role
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "创建角色（--type role）必须通过 --parent-id 指定所属角色组 ID；若要创建角色组请改用 --type group"
+  }
+}

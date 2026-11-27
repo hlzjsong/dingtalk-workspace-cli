@@ -1,0 +1,365 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws ding +list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": false,
+    "count": 50,
+    "messages": [
+      {
+        "content": "老哥 辛苦问一下 现在有没有什么接口 可以返回这个人的哪些组织可以用dws  以及dws的权限是哪些吗？",
+        "openDingId": "1D695A6466B80C4E78F5B907133A2169",
+        "sendTime": "2026-11-24 15:17:57",
+        "senderNick": "无岳",
+        "sourceMessageId": "msg+g60W/fTFrxHglEJPip70A=="
+      },
+      {
+        "content": "楼下吃饭",
+        "openDingId": "3B957BC8BE40CDBD3C30338C7DB6867E",
+        "sendTime": "2026-11-24 11:49:33",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msg/ClyqxyMJWwxmuGgukdNuw=="
+      },
+      {
+        "content": "@奕皓 @木翎（主用钉） 还有这几个测试有点问题，请帮忙处理下",
+        "openDingId": "751434426A72FFDD72DEFEDBB0560004",
+        "sendTime": "2026-11-20 15:56:38",
+        "senderNick": "芊樱（主用钉）",
+        "sourceMessageId": "msglUeyJUpF2uWNSzr3tyFYRg=="
+      },
+      {
+        "content": "来了不",
+        "openDingId": "F4650F1DACE4B790D751F719916C8746",
+        "sendTime": "2026-11-20 10:06:06",
+        "senderNick": "奕皓",
+        "sourceMessageId": "msgI9b4hfHCJ9Ef8lS8/EGqSA=="
+      },
+      {
+        "content": "有空没，和你对下，开放平台dws指令对应的权限点关系",
+        "openDingId": "FB4EF522225F599E7F4A2C039A2601E5",
+        "sendTime": "2026-11-19 17:42:18",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgt4U13h/A7VEVmazUckMLjQ=="
+      },
+      {
+        "content": "@林若淼(重鱼) @陈松(木翎（主用钉）) 两位~~  \n我有需求要给你们，哈哈：  \n  \n**背景**：客发在做一号位数字人场景，面向统哥和客发内部小二。Agent 会通过 A2A在钉钉上对话式提供服务。因为 Agent 要根据对话人的身份切换上下文和逻辑（统哥安排个人事务、团队同学分配任务和汇报）等，所以需要拿到对话用户的身份，想通过 DWS 免登实现。部分场景需要在自建沙箱里跑。  \n  \n需求：  \n1. 确认 DWS 免登在开放上是否可行？  \n2. 如果可行，需要 access token 的获取方式和对接文档",
+        "openDingId": "4ED248743AEF2BF55B597A507C0D36C9",
+        "sendTime": "2026-11-18 16:50:35",
+        "senderNick": "花黎",
+        "sourceMessageId": "msggJmupPDdyZslp4RTZdQqXQ=="
+      },
+      {
+        "content": "@木翎（主用钉） ，有一个数据库权限申请，帮批一下",
+        "openDingId": "E63A9166252FA067BE84E6FBB8DEDE07",
+        "sendTime": "2026-11-18 10:15:14",
+        "senderNick": "东坡(雷强)",
+        "sourceMessageId": "msgfv6vL5P4Xaw9Z6myRxjEtQ=="
+      },
+      {
+        "content": "【钉钉商业版本】售卖规则&SOW更新",
+        "openDingId": "36B506EEC957D2478B623FC304B003E9",
+        "sendTime": "2026-11-16 12:16:17",
+        "senderNick": "公告"
+      },
+      {
+        "content": "你好，我看到开放平台今天你这边值班，麻烦在审批一下这部分工具的注册改动，比较急，谢谢～  \n链接：[https://pre-open-dev.dingtalk.com/fe/developMcp?hash=%23%2FconnectorDetail%2FG-CONN-103C50D0FAF421051418000Z%2Flisting%2Fnew%3FversionId%3D798#/connectorDetail/G-CONN-103C50D0FAF421051418000Z/listing/new?versionId=798](https://pre-open-dev.dingtalk.com/fe/developMcp?hash=%23%2FconnectorDetail%2FG-CONN-103C50D0FAF421051418000Z%2Flisting%2Fnew%3FversionId%3D798#/connectorDetail/G-CONN-103C50D0FAF421051418000Z/listing/new?versionId=798)",
+        "openDingId": "B9F11FD65414AE0EBA8D22DE4AA6FFF9",
+        "sendTime": "2026-11-14 20:13:06",
+        "senderNick": "克谨",
+        "sourceMessageId": "msgDJgFPUkrXNh4A4KdXV+/Ig=="
+      },
+      {
+        "content": "木翎，回调 昊淼 那边帮处理好了，现在遇到了这个问题，他说要找你",
+        "openDingId": "E4E499F4319CA72A927B099FC2FB4841",
+        "sendTime": "2026-11-13 15:44:18",
+        "senderNick": "贾才",
+        "sourceMessageId": "msgaYbYJzEpgZ1WEM3VWWH3SQ=="
+      },
+      {
+        "content": "帮忙审批下表格的编辑权限，我这边要下载分析下",
+        "openDingId": "C8D69E173F81410CB0E320D5E0DD1FDD",
+        "sendTime": "2026-11-11 09:52:10",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgINPenToFazSj9f/lNF75pQ=="
+      },
+      {
+        "content": "@木翎（主用钉）[图片消息](mediaId=@lQLPJwkKgynraHHNAuPNA2mw70vNVeNFUnsKwnUsAt_sAA)这又是什么情况 呢",
+        "openDingId": "91D9B5A421F79B8E7369ED85971B0CDF",
+        "sendTime": "2026-11-10 10:49:17",
+        "senderNick": "齐闯",
+        "sourceMessageId": "msgobtmrLvbxX3zd/znFIokIQ=="
+      },
+      {
+        "content": "@木翎（主用钉） 这个发了吗？我这用着暂时还没发现问题",
+        "openDingId": "574D6E58CBF7F9837336FA117E3DF23F",
+        "sendTime": "2026-11-09 11:35:14",
+        "senderNick": "齐闯",
+        "sourceMessageId": "msgROgDUwztENWFenely+DQuA=="
+      },
+      {
+        "content": "老师可以审批下嘛",
+        "openDingId": "6D71D3EB28F391EF59AC55B88383F393",
+        "sendTime": "2026-11-05 19:47:45",
+        "senderNick": "王嘉铭",
+        "sourceMessageId": "msgAWcMAB5XgbNQ1YSZm74oCw=="
+      },
+      {
+        "content": "你这里的权限点，都是那些业务模块的（白板，脑图。。。。） 这些没有区分",
+        "openDingId": "190955141A0C25B7926A7BE2D55E1A7C",
+        "sendTime": "2026-11-04 16:29:36",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgt36TzyiRzoMej7ghocmkSw=="
+      },
+      {
+        "content": "PAT_AUTH_CALL_FAILED，最新 traceId 是 213d1ca017936896244833055e0720。我继续核对这次调用链，确认是否还是 PAT 服务调用错误。",
+        "openDingId": "114271AE2455F7704CBA2CF4FE367EB7",
+        "sendTime": "2026-11-03 15:22:52",
+        "senderNick": "扬修(叶炬峰)（主用钉）",
+        "sourceMessageId": "msgCtvFKvarIDvM8Vb6ujj5qQ=="
+      },
+      {
+        "content": "1511",
+        "openDingId": "CE56F2433E3A8824E1A9E12CBBB82883",
+        "sendTime": "2026-11-02 16:39:47",
+        "senderNick": "奕皓",
+        "sourceMessageId": "msg2riyUWDzZD5lyaPBR/PUtQ=="
+      },
+      {
+        "content": "在D3电梯厅这边",
+        "openDingId": "BEBFF56746B1FAA1CB19B91D5FBD170B",
+        "sendTime": "2026-10-29 11:05:09",
+        "senderNick": "奕皓",
+        "sourceMessageId": "msg18bnlZg7/KsiRPQ8TSBUIA=="
+      },
+      {
+        "content": "阿里的？，阿里没有对全员开放吗？我们再做管控升级",
+        "openDingId": "FEDC4334FADEABA85C80159BD355704F",
+        "sendTime": "2026-10-28 19:01:42",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgpmoGvCop3kFKMctTpusgcg=="
+      },
+      {
+        "content": "给我下app-policy-configs 这个接口的返回和登陆的用户信息",
+        "openDingId": "276B867F8F4FF7FCA9FFE94EB9D6B28E",
+        "sendTime": "2026-10-27 11:27:15",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgcXZyFrwAc8yIxko5NIR54w=="
+      },
+      {
+        "content": "@所有人 又断开连接连不上了",
+        "openDingId": "AFEEBC69A1F266227369ED85971B0CDF",
+        "sendTime": "2026-10-22 10:12:14",
+        "senderNick": "雅山",
+        "sourceMessageId": "msglOcSYuQVWNX+ceJbEBIU2A=="
+      },
+      {
+        "content": "你来 D3-1508会议室吧，我找了个会议室",
+        "openDingId": "94F978E9B23BC418B4B513D0A02F67FA",
+        "sendTime": "2026-10-20 10:18:11",
+        "senderNick": "撼树(主用)",
+        "sourceMessageId": "msgHt5XVtricZEltyMdD95BvQ=="
+      },
+      {
+        "content": "他要实现：登录阿里钉账号，直接拦截出阿里钉的现在管控的撞墙",
+        "openDingId": "B865E3CFDC47926F879D275D85D444EA",
+        "sendTime": "2026-10-16 16:06:14",
+        "senderNick": "奕皓",
+        "sourceMessageId": "msgfYqwQJickMC+Pn05QxcMBw=="
+      },
+      {
+        "content": "https://project.aone.alibaba-inc.com/v2/project/585561/bug/87726334# 《【大客户】[工单ID:3739178] 开发者权限申请提交审批单，必填项没有选项》\n\n老师，辛苦再看下这个问题呢？用户是有职务的，但还是看不到选项，是什么原因呢？",
+        "openDingId": "B23A040C892FF7A9E3A3F8634170E110",
+        "sendTime": "2026-10-16 14:03:05",
+        "senderNick": "钉钉技术支持-尹凯",
+        "sourceMessageId": "msgpuvSZUjeRaY3IxlO8LDOFg=="
+      },
+      {
+        "content": "在看下呢",
+        "openDingId": "C855F3C3ABA308B72370DDF281F862C2",
+        "sendTime": "2026-10-14 15:46:05",
+        "senderNick": "昊淼",
+        "sourceMessageId": "msgmeL3nEKgDKCGIyaSQ4R7hQ=="
+      },
+      {
+        "content": "老师您看下这个预计什么时候能修复，我给用户回复下[抱拳]",
+        "openDingId": "8CA67BC62532609F578D78FBBEA949CD",
+        "sendTime": "2026-10-14 10:54:55",
+        "senderNick": "钉钉技术支持-尹凯",
+        "sourceMessageId": "msgiDpXnsRJi5EU1H24hxmHxA=="
+      },
+      {
+        "content": "老师，辛苦看下，这个修复了吗",
+        "openDingId": "0CF2E5A409D708BBD37DE356276BF084",
+        "sendTime": "2026-10-13 10:30:26",
+        "senderNick": "钉钉技术支持-尹凯",
+        "sourceMessageId": "msgOdihdUr/9XrwbtVhQO609Q=="
+      },
+      {
+        "content": "[https://www.aliway.com/detail?spm=a1z2e.12184483.newaliway.dnewaliway-hotPosts-link4.72a94f9bXvBNFd&id=01b5450645204e7d9eb41234fbf10092](https://www.aliway.com/detail?spm=a1z2e.12184483.newaliway.dnewaliway-hotPosts-link4.72a94f9bXvBNFd&id=01b5450645204e7d9eb41234fbf10092)  \n  \n@所有人   \n**-安全红线提醒-**  \n1. 用AI要检查：严禁将内部文件（如含AK/SK的代码）上传或粘贴至外部AI工具、GitHub等平 台。  \n2. 防夹带外泄：备份个人文件或同步个人代码/Skil至GitHub时，切勿将公司文件夹带外发或混合提交。  \n3. 护密钥要敬畏：AK/SK是访问阿里云API的核心密钥。明文暴露AK/SK具有极高安全隐患，可能导致内部敏感数据泄露、云资源被恶意控制、系统稳定性受损和直接资金损失，给业务和集团带 来不可挽回的负面影响。",
+        "openDingId": "3BAFDF765B29853F8DF66685B620EED3",
+        "sendTime": "2026-10-13 10:21:44",
+        "senderNick": "大柚",
+        "sourceMessageId": "msgXi6VX0dkIjl70dkqsI3hTA=="
+      },
+      {
+        "content": "@木翎（主用钉） 老师，这个节前的问题麻烦高优帮看下，这个问题客户已经向他们董事长汇报了，有客诉风险",
+        "openDingId": "126E23C34B8383A2D076BC0BA191453B",
+        "sendTime": "2026-10-12 09:19:28",
+        "senderNick": "钉钉技术支持-陈荣信",
+        "sourceMessageId": "msgDhdGAFFosKOR9pUYParT2Q=="
+      },
+      {
+        "content": "木翎老师，上次爱奇迹反馈Cli权限很多同学反馈没有开成功，这个问题我准备拉他们远程看下，老师到时候能一起看下不",
+        "openDingId": "BC394B97D81B1DB82B45FF11A929F8D6",
+        "sendTime": "2026-10-09 17:09:01",
+        "senderNick": "煦煦",
+        "sourceMessageId": "msggJaMXhGo0QdkAg1nkYh91g=="
+      },
+      {
+        "content": "@陈松(木翎（主用钉）) 预发再加白一下\n\n[\n  \"add_permission\",\n  \"batch_query_comments\",\n  \"commit_upload\",\n  \"copy_document\",\n  \"create_comment\",\n  \"create_document\",\n  \"create_file\",\n  \"create_folder\",\n  \"create_inline_comment\",\n  \"delete_comment\",\n  \"delete_document\",\n  \"delete_document_block\",\n  \"download_doc_attachment\",\n  \"download_file\",\n  \"get_document_content\",\n  \"get_document_info\",\n  \"get_file_info\",\n  \"get_permission_setting\",\n  \"get_storage_quota\",\n  \"get_upload_info\",\n  \"insert_document_block\",\n  \"list_comments\",\n  \"list_document_blocks\",\n  \"list_nodes\",\n  \"list_permission\",\n  \"list_replies\",\n  \"list_spaces\",\n  \"list_storage_apps\",\n  \"move_document\",\n  \"query_export_job\",\n  \"query_task\",\n  \"remove_permission\",\n  \"rename_document\",\n  \"reply_comment\",\n  \"resolve_comment\",\n  \"restore_comment\",\n  \"search_documents\",\n  \"search_files\",\n  \"set_share_scope\",\n  \"update_comment\",\n  \"update_document\",\n  \"update_document_block\",\n  \"update_permission\"\n]",
+        "openDingId": "860E4D43975000A3962B38208A62E23D",
+        "sendTime": "2026-10-09 16:18:04",
+        "senderNick": "铸桥",
+        "sourceMessageId": "msgA3xx3h6KQ6926idz/TNxwg=="
+      },
+      {
+        "content": "帮批下停用权限点。",
+        "openDingId": "8CC1C28A2057EF9FAFD8E6221AD36C13",
+        "sendTime": "2026-09-30 13:14:56",
+        "senderNick": "昊淼",
+        "sourceMessageId": "msglpCffZu8gppIB4sy7IJVZQ=="
+      },
+      {
+        "content": "帮我再重新审批下发布单",
+        "openDingId": "3BC5FD323F7DA26D879D275D85D444EA",
+        "sendTime": "2026-09-26 21:44:55",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msg0InqZv1yXhh2EE6gQ/tkbw=="
+      },
+      {
+        "content": "[图片消息](mediaId=@lQLPJxsM1OhOl_HNAf7NAmywUHveo3l3vkAKhlU820ihAA)这个别乱发。。。",
+        "openDingId": "77F72F1AAD1E05933F179AECC68E0F4F",
+        "sendTime": "2026-09-24 18:00:40",
+        "senderNick": "大柚",
+        "sourceMessageId": "msgmG1BXZIH/OqvxbxqKm0v8A=="
+      },
+      {
+        "content": "他们服务端大头虾调用整体改一个，这个配置上。他们现在的应用只是im通道",
+        "openDingId": "BD0E8687D50A67198764305F81AE19DA",
+        "sendTime": "2026-09-24 16:24:32",
+        "senderNick": "奕皓",
+        "sourceMessageId": "msgiWyTEfWt68hjzolj01XtKg=="
+      },
+      {
+        "content": "老师 问题反馈过来了",
+        "openDingId": "81EC7D9C674DE475E7F96BAEFB3793B1",
+        "sendTime": "2026-09-24 16:04:40",
+        "senderNick": "煦煦",
+        "sourceMessageId": "msgNfTjdaHMjj9yEgh9J4GH7Q=="
+      },
+      {
+        "content": "⚠️ 客诉预警已拉铃 30 分钟仍未解决，请及时处理！\n- Aone标题：【紧急客诉】【药物生物】【大客户】客户免登接口调用失败，全公司无法使用商旅功能\n- 影响企业：未提供企业\n- 拉铃人：夏智浩　请@闹歌 评估及主动报备，是否需要申请协助处理。\n- 拉铃时间：2026-09-23 14:55:26\n- 当前处理人：@木翎 / @大柚，故障群及时同步处理进展，超30分钟未解决，自动升级提醒。\n- 详情：https://work.aone.alibaba-inc.com/issue/87194261",
+        "openDingId": "54B41C310A00CC64E0C0ED8A4D62C56A",
+        "sendTime": "2026-09-23 15:26:16",
+        "senderNick": "颜虎"
+      },
+      {
+        "content": "@陈松(木翎（主用钉）) 辛苦老师看下，客户这边大范围用户收到影响，江湖救急[抱大腿]",
+        "openDingId": "BBA5BDD5649A32370E93BAACC5168B6F",
+        "sendTime": "2026-09-23 15:11:40",
+        "senderNick": "丁尼 主用钉",
+        "sourceMessageId": "msgvY9WLBhKZkiQ4qa6cE1y2Q=="
+      },
+      {
+        "content": "⚠️ 客诉预警已拉铃 15 分钟仍未解决，请及时处理！\n- Aone标题：【紧急客诉】【药物生物】【大客户】客户免登接口调用失败，全公司无法使用商旅功能\n- 影响企业：未提供企业\n- 拉铃人：夏智浩　请@闹歌 评估及主动报备，是否需要申请协助处理。\n- 拉铃时间：2026-09-23 14:55:26\n- 当前处理人：@木翎 / @大柚，故障群及时同步处理进展，超30分钟未解决，自动升级提醒。\n- 详情：https://work.aone.alibaba-inc.com/issue/87194261",
+        "openDingId": "BA22134A235BB9DCB91FA9BB5758E9DF",
+        "sendTime": "2026-09-23 15:11:11",
+        "senderNick": "颜虎"
+      },
+      {
+        "content": "⚠️ 客诉预警已拉铃 10 分钟仍未解决，请及时处理！\n- Aone标题：【紧急客诉】【药物生物】【大客户】客户免登接口调用失败，全公司无法使用商旅功能\n- 影响企业：未提供企业\n- 拉铃人：夏智浩　请@闹歌 评估及主动报备，是否需要申请协助处理。\n- 拉铃时间：2026-09-23 14:55:26\n- 当前处理人：@木翎 / @大柚，故障群及时同步处理进展，超30分钟未解决，自动升级提醒。\n- 详情：https://work.aone.alibaba-inc.com/issue/87194261",
+        "openDingId": "DFFA04D5A6BBAD178AC03FE260D387AB",
+        "sendTime": "2026-09-23 15:06:11",
+        "senderNick": "颜虎"
+      },
+      {
+        "content": "@所有人 大家看下消息，@陈松(木翎（主用钉）) 你那个功能是不是可以灰度这个企业就可以了",
+        "openDingId": "78016BAADB5CBF53583B5A7C4CDEA6A2",
+        "sendTime": "2026-09-22 22:35:51",
+        "senderNick": "大柚",
+        "sourceMessageId": "msgW5NJt5OgJAPiXfFiJwF65A=="
+      },
+      {
+        "content": "松哥，edu-ai应用权限，帮忙审批一下：https://acl.alibaba-inc.com/apply/apply/detail.htm?spm=392e182f.2a5fd906.0.0.40992fc7y4d4xw&&id=38803872&version=2.0.0",
+        "openDingId": "234FCC76E5A3CB7903E8C496462A20E4",
+        "sendTime": "2026-09-21 20:18:00",
+        "senderNick": "黎彬",
+        "sourceMessageId": "msgKyJXd4zLp81sliBY1UwYkg=="
+      },
+      {
+        "content": "怎么说？ 对什么先把方案放出来，如果直接和我对，不需要拉会议，在座位对就行",
+        "openDingId": "CFE54C314A42C0A08DEA1D6996BB7786",
+        "sendTime": "2026-09-20 16:07:19",
+        "senderNick": "木翎（主用钉）",
+        "sourceMessageId": "msgEd99s0K+uCW9KkaInb111g=="
+      },
+      {
+        "content": "@陈松(木翎（主用钉）) 4 点方便拉个会吗？对齐一下",
+        "openDingId": "6C7D6695800194F4B055588EAF5D3F3C",
+        "sendTime": "2026-09-20 15:50:55",
+        "senderNick": "雨年",
+        "sourceMessageId": "msgoNunSDSkPiS4MFZ7gwhl0w=="
+      },
+      {
+        "content": "@陈松(木翎（主用钉）) 可以先提供一个预发可调用的 HSF 接口吗？我们想先把链路跑通",
+        "openDingId": "AA4E69CFB06A2DFE47FA414C99D1F177",
+        "sendTime": "2026-09-20 13:57:50",
+        "senderNick": "雨年",
+        "sourceMessageId": "msgTdK7ZAV4wmgkhYYNLVAYwQ=="
+      },
+      {
+        "content": "嗨喽老师 明天要和客户周会汇报问题 请问下一步跟进是哪位老师？",
+        "openDingId": "5991E2E4A8719E7673F6E216910CC464",
+        "sendTime": "2026-09-20 11:45:41",
+        "senderNick": "罗拉",
+        "sourceMessageId": "msgTnutTzLv/D0aK5kQopQTSg=="
+      },
+      {
+        "content": "🚀 钉钉新底座生态全员培训",
+        "openDingId": "B8BB3BD017FF747C8AC03FE260D387AB",
+        "sendTime": "2026-09-18 10:39:19",
+        "senderNick": "公告"
+      },
+      {
+        "content": "老师请问您方便支持这个嘛？客户比较急，时间看您方便",
+        "openDingId": "A30F4627355414140B802C5328E28881",
+        "sendTime": "2026-09-17 19:08:27",
+        "senderNick": "丁尼 主用钉",
+        "sourceMessageId": "msgv2OXQD7Jhx84j+DJzU3Qyg=="
+      },
+      {
+        "content": "老师 这个问题暂时停滞了，辛苦老师推动下https://project.aone.alibaba-inc.com/v2/project/585561/bug/86672189#\n客户验证后的问题已经更新在Aone评论",
+        "openDingId": "F129A1822B2C3A2DD70ABA45DA8CD3CF",
+        "sendTime": "2026-09-17 11:05:46",
+        "senderNick": "罗拉",
+        "sourceMessageId": "msgH3quR88PgR65WIrzkjSmWw=="
+      },
+      {
+        "content": "这个有在看嘛？",
+        "openDingId": "4B2B877586855531AADE63A0BDF94C4A",
+        "sendTime": "2026-09-15 14:05:47",
+        "senderNick": "古榕",
+        "sourceMessageId": "msg1/8tCw/oQ7vPzedYeuOqgA=="
+      }
+    ]
+  },
+  "meta": {
+    "count": 50,
+    "pagination": {
+      "endpoint_exhausted": false,
+      "next_token": "1789452347011"
+    }
+  }
+}
+

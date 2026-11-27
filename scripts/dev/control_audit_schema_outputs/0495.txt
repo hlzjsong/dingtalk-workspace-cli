@@ -1,0 +1,32 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-mget --msg-ids value1,value2
+
+
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "details": {
+      "batchRequests": 3,
+      "complete": false,
+      "failures": [
+        {
+          "error": "下层明确拒绝此消息 ID 的格式",
+          "messageId": "value1",
+          "reason": "invalid_message_id",
+          "stage": "mget"
+        },
+        {
+          "error": "下层明确拒绝此消息 ID 的格式",
+          "messageId": "value2",
+          "reason": "invalid_message_id",
+          "stage": "mget"
+        }
+      ],
+      "foundCount": 0,
+      "notFoundCount": 2,
+      "requestedCount": 2
+    },
+    "message": "未取回任何消息，且下游拒绝了无效消息 ID",
+    "reason": "message_batch_failed"
+  }
+}

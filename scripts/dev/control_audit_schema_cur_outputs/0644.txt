@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat thread promote --conversation-id conversation-id-smoke --message-id schema smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "command_retired",
+    "exit_code": 3,
+    "message": "dws chat thread promote 消息转话题入口已下线优化中",
+    "hint": "发布全新的 Thread 使用 dws chat thread send --conversation-id <openConversationId>；回复已有 Thread 使用 dws chat thread reply --conversation-id <openConvThreadId>"
+  }
+}
+
+Command "promote" is deprecated, 消息转话题入口已下线优化中；发布新话题请使用 chat thread send，回复已有 Thread 请使用 chat thread reply

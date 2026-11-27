@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc style background set --color color-smoke --node https://example.com
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--color must be a hex color like #E8F2FE, got \"color-smoke\""
+  }
+}

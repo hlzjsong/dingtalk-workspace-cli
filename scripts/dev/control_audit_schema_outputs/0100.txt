@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-upsert-by-key --base-id base-id-smoke --cells {} --key-field-id key-field-id-smoke --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --key-value、--key-value-json 之一"
+  }
+}

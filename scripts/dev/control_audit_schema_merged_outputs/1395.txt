@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet template search --query query-smoke
+
+{
+  "hasMore": false,
+  "logId": "212b872a17955279449118351e0979",
+  "message": "未找到与「query-smoke」相关的模版，请尝试其他关键词。",
+  "success": true,
+  "templates": []
+}
+

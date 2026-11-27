@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DWS 事件订阅 · WebSocket 建连时序图</title>
+<style>
+  :root {
+    --blue: #1668dc;
+    --blue-dark: #0d4fa8;
+    --ink: #1f2733;
+    --muted: #5b6b7f;
+    --line: #c3cdd9;
+    --bg: #f4f7fb;
+    --card: #ffffff;
+    --p1: #eaf2ff;
+    --p2: #e9f9ef;
+    --p3: #fff7e3;
+    --p4: #fdecec;
+    --p1-border: #9dbdf0;
+    --p2-border: #8fd6a8;
+    --p3-border: #ecc978;
+    --p4-border: #f0a3a3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    padding: 32px 16px 64px;
+  }
+  .wrap { max-width: 1320px; margin: 0 auto; }
+  header.page {
+    background: linear-gradient(135deg, #0d4fa8 0%, #1668dc 60%, #3f8cff 100%);
+    color: #fff;
+    border-radius: 16px;
+    padding: 32px 36px;
+    margin-bottom: 24px;
+  }
+  header.page h1 { font-size: 26px; font-weight: 700; letter-spacing: .5px; }
+  header.page p { margin-top: 8px; opacity: .92; font-size: 14px; }
+  header.page code {
+    background: rgba(255,255,255,.16);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid #e3e9f1;
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(31,39,51,.05);
+  }
+  .card h2 {
+    font-size: 19px;
+    margin-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card h2 .tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue);
+    background: var(--p1);
+    border: 1px solid var(--p1-border);
+    border-radius: 999px;
+    padding: 2px 12px;
+  }
+  .card .sub { color: var(--muted); font-size: 13.5px; margin-bottom: 16px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend .sw { display: inline-block; width: 26px; height: 0; border-top: 2px solid var(--ink); }
+  .legend .sw.dash { border-top-style: dashed; border-color: var(--muted); }
+  .legend .chip { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 1px solid; }
+  .svg-scroll { overflow-x: auto; }
+  svg { display: block; margin: 0 auto; }
+  svg text { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .msg-label {
+    font-size: 13px; fill: var(--ink);
+    paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round;
+  }
+  .msg-sub { font-size: 11.5px; fill: var(--muted);
+    paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+  .msg-label.hot { font-weight: 700; fill: var(--blue-dark); }
+  .note-text { font-size: 12.5px; fill: #4a5568; }
+  .band-label { font-size: 13px; font-weight: 700; }
+  .ptitle { font-size: 14px; font-weight: 700; fill: #fff; }
+  .psub { font-size: 11px; fill: rgba(255,255,255,.85); }
+  .loop-tag { font-size: 11px; font-weight: 700; fill: #8a6d1a; }
+
+  .keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; }
+  .key {
+    border: 1px solid #e3e9f1;
+    border-left: 4px solid var(--blue);
+    border-radius: 10px;
+    padding: 16px 18px;
+    background: #fbfdff;
+  }
+  .key h3 { font-size: 15px; margin-bottom: 6px; }
+  .key p { font-size: 13.5px; color: var(--muted); }
+  .key code, td code, li code {
+    font-family: "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12.5px;
+    background: #eef2f7;
+    border-radius: 4px;
+    padding: 1px 5px;
+    color: var(--blue-dark);
+    word-break: break-all;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e8edf4; vertical-align: top; }
+  th { background: #f6f9fd; color: var(--muted); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  .summary {
+    margin-top: 18px;
+    background: var(--p1);
+    border: 1px solid var(--p1-border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 8px; }
+  footer code { font-family: Menlo, Consolas, monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page">
+    <h1>DWS 事件订阅链路 · WebSocket 建连时序图</h1>
+    <p>
+      核心结论：WebSocket 访问地址<b>不是硬编码</b>，由取票接口动态下发
+      <code>endpoint + ticket</code>，最终拨号 <code>wss://&lt;endpoint&gt;?ticket=&lt;ticket&gt;</code>。
+      实现：<code>internal/event/source/personal.go</code>（个人模式）/
+      <code>internal/event/source/dingtalk.go</code>（应用模式）。
+    </p>
+  </header>
+
+  <!-- ═══════════════════ 个人用户模式 ═══════════════════ -->
+  <div class="card">
+    <h2>个人用户模式 <span class="tag">dws event consume --as user</span></h2>
+    <p class="sub">
+      控制面订阅 → HTTP 取票 → ticket 拨号 WebSocket → 帧级 ACK 保活 → 断线重新取票重连。
+      MCP base 取值：命令行覆盖 &gt; <code>~/.dws/mcp_url</code> 文件 &gt; <code>pkg/config</code> 内置默认。
+    </p>
+    <div class="legend">
+      <span><i class="sw"></i>请求 / 拨号</span>
+      <span><i class="sw dash"></i>响应 / ACK</span>
+      <span><i class="chip" style="background:var(--p1);border-color:var(--p1-border)"></i>① 创建订阅</span>
+      <span><i class="chip" style="background:var(--p2);border-color:var(--p2-border)"></i>② 取票 + 建连（重点）</span>
+      <span><i class="chip" style="background:var(--p3);border-color:var(--p3-border)"></i>③ 事件循环</span>
+      <span><i class="chip" style="background:var(--p4);border-color:var(--p4-border)"></i>④ 断线重连</span>
+    </div>
+    <div class="svg-scroll">
+    <svg viewBox="0 0 1280 1500" width="1280" height="1500" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#1f2733"/>
+        </marker>
+        <marker id="arrOpen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10" fill="none" stroke="#5b6b7f" stroke-width="1.4"/>
+        </marker>
+        <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#1668dc"/>
+        </marker>
+      </defs>
+
+      <!-- 阶段色带 -->
+      <rect x="20" y="110" width="1240" height="140" rx="10" fill="#eaf2ff"/>
+      <text x="36" y="134" class="band-label" fill="#0d4fa8">① 创建订阅（HTTP 控制面）</text>
+      <rect x="20" y="270" width="1240" height="470" rx="10" fill="#e9f9ef"/>
+      <text x="36" y="294" class="band-label" fill="#1c7c3d">② 取票 + 建立 WebSocket（每次连接 / 重连都重走）</text>
+      <rect x="20" y="760" width="1240" height="300" rx="10" fill="#fff7e3"/>
+      <text x="36" y="784" class="band-label" fill="#8a6d1a">③ 事件循环（阻塞读帧）</text>
+      <rect x="20" y="1080" width="1240" height="330" rx="10" fill="#fdecec"/>
+      <text x="36" y="1104" class="band-label" fill="#b03030">④ 断线重连</text>
+
+      <!-- 生命线 -->
+      <g stroke="#c3cdd9" stroke-width="1.5" stroke-dasharray="5 5">
+        <line x1="140"  y1="88" x2="140"  y2="1462"/>
+        <line x1="400"  y1="88" x2="400"  y2="1462"/>
+        <line x1="650"  y1="88" x2="650"  y2="1462"/>
+        <line x1="900"  y1="88" x2="900"  y2="1462"/>
+        <line x1="1150" y1="88" x2="1150" y2="1462"/>
+      </g>
+
+      <!-- 参与者 -->
+      <g>
+        <rect x="50" y="24" width="180" height="60" rx="10" fill="#1668dc"/>
+        <text x="140" y="49" text-anchor="middle" class="ptitle">dws CLI</text>
+        <text x="140" y="68" text-anchor="middle" class="psub">event consume / bus</text>
+        <rect x="310" y="24" width="180" height="60" rx="10" fill="#5b6b7f"/>
+        <text x="400" y="49" text-anchor="middle" class="ptitle">本地凭据</text>
+        <text x="400" y="68" text-anchor="middle" class="psub">AccessTokenProvider</text>
+        <rect x="560" y="24" width="180" height="60" rx="10" fill="#5b6b7f"/>
+        <text x="650" y="49" text-anchor="middle" class="ptitle">控制面</text>
+        <text x="650" y="68" text-anchor="middle" class="psub">{MCP base}/dws</text>
+        <rect x="810" y="24" width="180" height="60" rx="10" fill="#1c7c3d"/>
+        <text x="900" y="49" text-anchor="middle" class="ptitle">取票接口</text>
+        <text x="900" y="68" text-anchor="middle" class="psub">/stream/connections/ticket</text>
+        <rect x="1060" y="24" width="180" height="60" rx="10" fill="#1c7c3d"/>
+        <text x="1150" y="49" text-anchor="middle" class="ptitle">Stream 网关</text>
+        <text x="1150" y="68" text-anchor="middle" class="psub">wss endpoint（动态下发）</text>
+      </g>
+
+      <!-- ① 创建订阅 -->
+      <line x1="140" y1="172" x2="650" y2="172" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="395" y="164" text-anchor="middle" class="msg-label">POST /dws/subscription/user（eventKey, rule, routes…）</text>
+      <line x1="650" y1="216" x2="140" y2="216" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="395" y="208" text-anchor="middle" class="msg-label">subscribeId</text>
+
+      <!-- ② 取票 + 建连 -->
+      <line x1="140" y1="332" x2="400" y2="332" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="270" y="324" text-anchor="middle" class="msg-label">解析 access token</text>
+      <line x1="400" y1="374" x2="140" y2="374" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="270" y="366" text-anchor="middle" class="msg-label">accessToken（必要时先刷新）</text>
+
+      <line x1="140" y1="434" x2="900" y2="434" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="520" y="412" text-anchor="middle" class="msg-label">POST /stream/connections/ticket</text>
+      <text x="520" y="427" text-anchor="middle" class="msg-sub">Header: x-user-access-token + Authorization: Bearer · Body: {"sourceId":"open","mode":"normal"}</text>
+
+      <rect x="150" y="452" width="740" height="34" rx="6" fill="#fffbe8" stroke="#ecc978"/>
+      <text x="520" y="474" text-anchor="middle" class="note-text">HTTP 401 → ForceRefreshToken(被拒旧 token) 强制刷新后仅重试一次；第二次 401 即致命，不进入重连</text>
+
+      <line x1="900" y1="524" x2="140" y2="524" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="520" y="516" text-anchor="middle" class="msg-label">{"endpoint":"wss://…", "ticket":"…"}</text>
+
+      <path d="M140,552 h72 v28 h-72" fill="none" stroke="#1f2733" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="224" y="562" class="msg-label">endpointWithTicket()：校验 scheme 必须 ws/wss，</text>
+      <text x="224" y="578" class="msg-label">拼接 endpoint?ticket=&lt;ticket&gt;</text>
+
+      <line x1="140" y1="628" x2="1150" y2="628" stroke="#1668dc" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+      <text x="645" y="606" text-anchor="middle" class="msg-label hot">WebSocket Dial：GET wss://&lt;endpoint&gt;?ticket=&lt;ticket&gt;（HTTP Upgrade）</text>
+      <text x="645" y="621" text-anchor="middle" class="msg-sub">WebSocketDialer.DialContext · URL 上只带一次性 ticket，不带 access token</text>
+
+      <line x1="1150" y1="672" x2="140" y2="672" stroke="#1668dc" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrBlue)"/>
+      <text x="645" y="664" text-anchor="middle" class="msg-label hot">101 Switching Protocols</text>
+
+      <rect x="150" y="692" width="990" height="34" rx="6" fill="#ffffff" stroke="#8fd6a8"/>
+      <text x="645" y="714" text-anchor="middle" class="note-text">长连接建立，状态机 → Connected；挂 goroutine 监听 ctx 取消强制关连接。ticket 即连接凭证，握手 403 属致命错误不重连</text>
+
+      <!-- ③ 事件循环 -->
+      <rect x="100" y="798" width="1120" height="240" rx="8" fill="none" stroke="#ecc978" stroke-width="1.5"/>
+      <path d="M100,798 h150 v18 l-10,10 h-140 z" fill="#fff1c9" stroke="#ecc978"/>
+      <text x="112" y="818" class="loop-tag">loop　ReadMessage 循环</text>
+
+      <line x1="1150" y1="852" x2="140" y2="852" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="645" y="844" text-anchor="middle" class="msg-label">DataFrame（type=SYSTEM, topic=ping）</text>
+      <line x1="140" y1="890" x2="1150" y2="890" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="645" y="882" text-anchor="middle" class="msg-label">pong ACK（回传 messageId + data）</text>
+
+      <line x1="1150" y1="930" x2="140" y2="930" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="645" y="922" text-anchor="middle" class="msg-label">DataFrame（type=event · headers: eventType / subscribeId… · data: 事件体）</text>
+
+      <path d="M140,948 h72 v26 h-72" fill="none" stroke="#1f2733" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="224" y="958" class="msg-label">解析 RawEvent → emit 到 bus → 路由给消费者</text>
+
+      <line x1="140" y1="1008" x2="1150" y2="1008" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="645" y="1000" text-anchor="middle" class="msg-label">200 ACK（messageId）—— 服务端据此确认投递</text>
+
+      <!-- ④ 断线重连 -->
+      <line x1="1150" y1="1142" x2="140" y2="1142" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="645" y="1134" text-anchor="middle" class="msg-label">SYSTEM disconnect 帧（或读 / 写失败）</text>
+      <line x1="140" y1="1184" x2="1150" y2="1184" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="645" y="1176" text-anchor="middle" class="msg-label">先回 ACK，再关闭本连接</text>
+
+      <path d="M140,1204 h72 v28 h-72" fill="none" stroke="#1f2733" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="224" y="1214" class="msg-label">指数退避 1s → 30s</text>
+      <text x="224" y="1230" class="msg-sub">成功 ACK 过事件则重置为 1s</text>
+
+      <line x1="140" y1="1272" x2="900" y2="1272" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="520" y="1264" text-anchor="middle" class="msg-label">重新取票（ticket 不复用，回到阶段②）</text>
+      <line x1="900" y1="1314" x2="140" y2="1314" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="520" y="1306" text-anchor="middle" class="msg-label">新 endpoint + 新 ticket（服务端可重新调度网关）</text>
+
+      <line x1="140" y1="1358" x2="1150" y2="1358" stroke="#1668dc" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+      <text x="645" y="1350" text-anchor="middle" class="msg-label hot">重新 Dial wss://&lt;新endpoint&gt;?ticket=&lt;新ticket&gt;</text>
+
+      <!-- 收尾 -->
+      <line x1="140" y1="1438" x2="650" y2="1438" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="395" y="1430" text-anchor="middle" class="msg-label">退出 / stop：POST /dws/subscription/cancel</text>
+    </svg>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ 应用凭据模式 ═══════════════════ -->
+  <div class="card">
+    <h2>应用凭据模式 <span class="tag">clientId + clientSecret · 官方 Stream SDK</span></h2>
+    <p class="sub">
+      建连逻辑同构，取票接口换成 SDK 内置的注册连接接口
+      <code>POST https://api.dingtalk.com/v1.0/gateway/connections/open</code>。
+    </p>
+    <div class="svg-scroll">
+    <svg viewBox="0 0 1200 560" width="1200" height="560" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#c3cdd9" stroke-width="1.5" stroke-dasharray="5 5">
+        <line x1="150"  y1="88" x2="150"  y2="520"/>
+        <line x1="450"  y1="88" x2="450"  y2="520"/>
+        <line x1="750"  y1="88" x2="750"  y2="520"/>
+        <line x1="1050" y1="88" x2="1050" y2="520"/>
+      </g>
+      <g>
+        <rect x="60" y="24" width="180" height="60" rx="10" fill="#1668dc"/>
+        <text x="150" y="49" text-anchor="middle" class="ptitle">dws CLI</text>
+        <text x="150" y="68" text-anchor="middle" class="psub">DingtalkSource</text>
+        <rect x="360" y="24" width="180" height="60" rx="10" fill="#5b6b7f"/>
+        <text x="450" y="49" text-anchor="middle" class="ptitle">Stream SDK</text>
+        <text x="450" y="68" text-anchor="middle" class="psub">dingtalk-stream-sdk-go</text>
+        <rect x="660" y="24" width="180" height="60" rx="10" fill="#1c7c3d"/>
+        <text x="750" y="49" text-anchor="middle" class="ptitle">开放平台 API</text>
+        <text x="750" y="68" text-anchor="middle" class="psub">api.dingtalk.com</text>
+        <rect x="960" y="24" width="180" height="60" rx="10" fill="#1c7c3d"/>
+        <text x="1050" y="49" text-anchor="middle" class="ptitle">Stream 网关</text>
+        <text x="1050" y="68" text-anchor="middle" class="psub">wss endpoint（动态下发）</text>
+      </g>
+
+      <line x1="150" y1="142" x2="450" y2="142" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="300" y="120" text-anchor="middle" class="msg-label">Start(ctx)</text>
+      <text x="300" y="135" text-anchor="middle" class="msg-sub">AppCredential(clientId, clientSecret)</text>
+
+      <line x1="450" y1="196" x2="750" y2="196" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="600" y="174" text-anchor="middle" class="msg-label">POST /v1.0/gateway/connections/open</text>
+      <text x="600" y="189" text-anchor="middle" class="msg-sub">{clientId, clientSecret, subscriptions:[EVENT/*]}</text>
+
+      <line x1="750" y1="240" x2="450" y2="240" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="600" y="232" text-anchor="middle" class="msg-label">{endpoint: "wss://…", ticket: "…"}</text>
+
+      <line x1="450" y1="292" x2="1050" y2="292" stroke="#1668dc" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+      <text x="750" y="284" text-anchor="middle" class="msg-label hot">Dial wss://&lt;endpoint&gt;?ticket=&lt;ticket&gt;（HTTP Upgrade）</text>
+
+      <line x1="1050" y1="336" x2="450" y2="336" stroke="#1668dc" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrBlue)"/>
+      <text x="750" y="328" text-anchor="middle" class="msg-label hot">101 Switching Protocols</text>
+
+      <rect x="110" y="362" width="980" height="130" rx="8" fill="none" stroke="#ecc978" stroke-width="1.5"/>
+      <path d="M110,362 h150 v18 l-10,10 h-140 z" fill="#fff1c9" stroke="#ecc978"/>
+      <text x="122" y="382" class="loop-tag">loop　事件循环</text>
+
+      <line x1="1050" y1="412" x2="450" y2="412" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="750" y="404" text-anchor="middle" class="msg-label">DataFrame（event / ping）</text>
+      <line x1="450" y1="450" x2="150" y2="450" stroke="#1f2733" stroke-width="1.6" marker-end="url(#arr)"/>
+      <text x="300" y="442" text-anchor="middle" class="msg-label">makeHandler 回调 → RawEvent → emit</text>
+      <line x1="450" y1="482" x2="1050" y2="482" stroke="#5b6b7f" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#arrOpen)"/>
+      <text x="750" y="474" text-anchor="middle" class="msg-label">SUCCESS ACK</text>
+    </svg>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ 建连关键点 ═══════════════════ -->
+  <div class="card">
+    <h2>WebSocket 建连的 5 个关键点</h2>
+    <p class="sub">对应源码均位于 <code>internal/event/source/personal.go</code>（个人模式）。</p>
+    <div class="keys">
+      <div class="key">
+        <h3>1. 地址动态下发，不是固定 URL</h3>
+        <p>客户端必须先 <code>POST /stream/connections/ticket</code> 换取 <code>{endpoint, ticket}</code>（<code>fetchTicketAttempt</code>）。服务端借此做负载均衡 / 调度，每次重连拿到的 endpoint 可能不同。</p>
+      </div>
+      <div class="key">
+        <h3>2. 两级凭证分离</h3>
+        <p>HTTP 取票用 <b>access token</b>（<code>x-user-access-token</code> + <code>Bearer</code>）；WebSocket 握手只带<b>一次性 ticket</b>（拼在 query，<code>endpointWithTicket</code>），token 不上 WS 链路。ticket 校验失败 403 属致命错误。</p>
+      </div>
+      <div class="key">
+        <h3>3. 握手即标准 HTTP Upgrade</h3>
+        <p><code>runAttempt</code> 中 <code>WebSocketDialer.DialContext(ctx, "wss://…?ticket=…")</code> 一次调用完成 Upgrade；成功后状态机进入 Connected，并挂 goroutine 监听 ctx 取消强制关连接。</p>
+      </div>
+      <div class="key">
+        <h3>4. 应用层保活，不靠 WS ping/pong</h3>
+        <p>服务端下发 <code>type=SYSTEM, topic=ping</code> 业务帧，客户端回 pong ACK（<code>handleFrame</code>）；每条 event 帧也必须回 200 ACK，服务端据此确认投递。</p>
+      </div>
+      <div class="key">
+        <h3>5. 重连 = 重新取票 + 重新拨号</h3>
+        <p>收到 <code>disconnect</code> 控制帧或读写失败：先 ACK 再关连接，按 1s→30s 指数退避回到取票步骤，ticket 不复用。401 仅有一次「强制刷新 token 后重试」机会，避免无限刷新循环。</p>
+      </div>
+      <div class="key">
+        <h3>附：MCP base 取值优先级</h3>
+        <p>命令行覆盖 &gt; <code>~/.dws/mcp_url</code> 单行文本文件（登录选区也会写入）&gt; <code>pkg/config/constants.go</code> 的 <code>DefaultMCPBaseURL</code>（不同分支可能指向预发 / 生产，以实读为准）。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ 地址速查表 ═══════════════════ -->
+  <div class="card">
+    <h2>链路地址速查表</h2>
+    <table>
+      <thead>
+        <tr><th>步骤</th><th>模式</th><th>地址</th><th>说明</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>创建订阅</td><td>个人</td>
+          <td><code>POST {MCP base}/dws/subscription/user</code></td>
+          <td>控制面，返回 subscribeId</td>
+        </tr>
+        <tr>
+          <td>查询 / 取消订阅</td><td>个人</td>
+          <td><code>GET {MCP base}/dws/event/sublist</code><br><code>POST {MCP base}/dws/subscription/cancel</code></td>
+          <td>控制面</td>
+        </tr>
+        <tr>
+          <td>取票</td><td>个人</td>
+          <td><code>POST {MCP base}/stream/connections/ticket</code></td>
+          <td>可用 <code>--stream-ticket-url</code> / <code>DWS_STREAM_TICKET_URL</code> 覆盖</td>
+        </tr>
+        <tr>
+          <td>注册连接（取票）</td><td>应用</td>
+          <td><code>POST https://api.dingtalk.com/v1.0/gateway/connections/open</code></td>
+          <td>SDK 内置</td>
+        </tr>
+        <tr>
+          <td><b>最终 WebSocket 访问地址</b></td><td>两种模式</td>
+          <td><code>wss://&lt;服务端下发的 endpoint&gt;?ticket=&lt;ticket&gt;</code></td>
+          <td><b>动态下发，每次重连重新取票</b></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="summary">
+      <b>一句话总结：</b>订阅关系走 <code>{MCP base}/dws/subscription/*</code>；WebSocket 连接地址由取票 / 注册接口动态下发，
+      本质都是「<b>HTTP 取票拿一次性 ticket → 用 ticket 拨号动态下发的 wss 地址 → 帧级 ACK 保活 → 断线重新取票重连</b>」。
+    </div>
+  </div>
+
+  <footer>
+    源码索引：<code>internal/event/source/personal.go</code> · <code>internal/event/source/dingtalk.go</code> ·
+    <code>internal/event/personal/client.go</code> · <code>internal/app/event_personal_command.go</code> · <code>pkg/config/constants.go</code>
+  </footer>
+</div>
+</body>
+</html>

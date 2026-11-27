@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws markdown fetch --node node-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "文件 node-smoke 在钉盘和知识库中均未找到，请确认 node ID 或显式指定 --space-id/--workspace"
+  }
+}

@@ -1,0 +1,65 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-list-all
+
+{
+  "complete": false,
+  "count": 13,
+  "groups": [
+    {
+      "name": "新手体验群",
+      "openConversationId": "cidWULVx3Qb25srvT28UMOUKA=="
+    },
+    {
+      "name": "百世末端站点i背调服务群",
+      "openConversationId": "ciddT4RxwYLA2EwQUTG2zSEEw=="
+    },
+    {
+      "name": "陈松的阿里HR小管家",
+      "openConversationId": "cid7HQnOGWovOPRAplNesteEA=="
+    },
+    {
+      "name": "工作通知:钉钉",
+      "openConversationId": "cidqtlmRHTOUJS8NvlYmElwJg=="
+    },
+    {
+      "name": "工作通知:金山小学2年级1班",
+      "openConversationId": "cidx/ckCcptlYCt1w98jrOuiA=="
+    },
+    {
+      "name": "工作通知:家校测试",
+      "openConversationId": "cidfVqYIifdwruppA88jnMYpQ=="
+    },
+    {
+      "name": "入班申请问题沟通排查",
+      "openConversationId": "cidsKmrlblnawnIYeoqrlolcg=="
+    },
+    {
+      "name": "工作通知:赤水教育中心",
+      "openConversationId": "cid01DtRclpDr4y0mL+AmUB3Q=="
+    },
+    {
+      "name": "卡越对接交流群",
+      "openConversationId": "cidq6US1iWFYaOdPlFvutennA=="
+    },
+    {
+      "name": "校宝赛事上钉对接",
+      "openConversationId": "cideWIwTZGHjZNB/AQGeOgukQ=="
+    },
+    {
+      "name": "【尖角班68期】与钉钉更“进”一步",
+      "openConversationId": "cidQuI/t+LT5zK3jHdGjTjk9Q=="
+    },
+    {
+      "name": "工作通知:五年级1班(打卡测试)",
+      "openConversationId": "cidBq9KxQhaMcHRVebq2W7f/A=="
+    },
+    {
+      "name": "工作通知:钉钉（中国）信息技术有限公司",
+      "openConversationId": "cidFCNckA+npcBuiq9HOXrRKA=="
+    }
+  ],
+  "hasMore": true,
+  "nextCursor": 1710381461588,
+  "pagesFetched": 1,
+  "stopReason": "single_page"
+}
+

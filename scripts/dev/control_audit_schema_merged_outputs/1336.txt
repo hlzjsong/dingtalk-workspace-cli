@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet delete-dimension --dimension ROWS --length 1 --node https://example.com --position 1 --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "确认工作表、维度、起始位置和数量",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认工作表、维度、起始位置和数量；用户明确同意后以相同参数追加 --yes",
+    "message": "删除行或列可能删除工作表内容或结构；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

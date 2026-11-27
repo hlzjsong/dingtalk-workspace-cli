@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract record get --contract-id contract-id-smoke
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [],
+  "success": true
+}
+

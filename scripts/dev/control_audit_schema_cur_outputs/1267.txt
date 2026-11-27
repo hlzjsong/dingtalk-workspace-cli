@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval create-instance
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "at least one of the flags in the group [request process-code] is required",
+    "code": 3,
+    "message": "at least one of the flags in the group [request process-code] is required",
+    "reason": "invalid_flag_group"
+  }
+}

@@ -1,0 +1,118 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat category list
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "categories": [
+      {
+        "categoryId": 1760426438990,
+        "createAt": "2025-10-14 15:20:39",
+        "title": "钉钉算法批改"
+      },
+      {
+        "categoryId": 1705579255142,
+        "createAt": "2024-01-18 20:00:55",
+        "title": "产研团队"
+      },
+      {
+        "categoryId": 1742867668514,
+        "createAt": "2025-03-25 09:54:28",
+        "title": "开放平台支持"
+      },
+      {
+        "categoryId": 1742868302688,
+        "createAt": "2025-03-25 10:05:02",
+        "title": "365商业化中台"
+      },
+      {
+        "categoryId": 1730186255593,
+        "createAt": "2024-10-29 15:17:35",
+        "title": "一线声音"
+      },
+      {
+        "categoryId": 1744095824062,
+        "createAt": "2025-04-08 15:03:44",
+        "title": "AI团队"
+      },
+      {
+        "categoryId": 1715345449645,
+        "createAt": "2024-05-10 20:50:49",
+        "title": "基础通讯录研发"
+      },
+      {
+        "categoryId": 1706675040305,
+        "createAt": "2024-01-31 12:24:00",
+        "title": "家庭群（测试）"
+      },
+      {
+        "categoryId": 1705561570853,
+        "createAt": "2024-01-18 15:06:10",
+        "title": "家校测试（测试）"
+      },
+      {
+        "categoryId": 1705561639784,
+        "createAt": "2024-01-18 15:07:19",
+        "title": "未来实验学校（测试）"
+      },
+      {
+        "categoryId": 1715073663429,
+        "createAt": "2024-05-07 17:21:03",
+        "title": "客户满意"
+      },
+      {
+        "categoryId": 1728463392104,
+        "createAt": "2024-10-09 16:43:12",
+        "title": "班级存储付费"
+      },
+      {
+        "categoryId": 1715393702359,
+        "createAt": "2024-05-11 10:15:02",
+        "title": "其他测试群"
+      },
+      {
+        "categoryId": 1715586973296,
+        "createAt": "2024-05-13 15:56:13",
+        "title": "新生入学"
+      },
+      {
+        "categoryId": 1720505598416,
+        "createAt": "2024-07-09 14:13:18",
+        "title": "新生入学问题处理"
+      },
+      {
+        "categoryId": 1739954055645,
+        "createAt": "2025-02-19 16:34:15",
+        "title": "北斗计划"
+      },
+      {
+        "categoryId": 1793843667495,
+        "createAt": "2026-11-05 09:54:27",
+        "title": "SchemaSmoke"
+      },
+      {
+        "categoryId": 1793850455838,
+        "createAt": "2026-11-05 11:47:35",
+        "title": "SchemaSmoke"
+      },
+      {
+        "categoryId": 1795056645107,
+        "createAt": "2026-11-19 10:50:45",
+        "title": "项目群"
+      },
+      {
+        "categoryId": 1795527357928,
+        "createAt": "2026-11-24 21:35:57",
+        "title": "SchemaSmoke"
+      },
+      {
+        "categoryId": 1795528814355,
+        "createAt": "2026-11-24 22:00:14",
+        "title": "SchemaSmoke"
+      }
+    ]
+  },
+  "success": true
+}
+

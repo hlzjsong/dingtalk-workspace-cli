@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc block insert --node https://example.com
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "block content required: --content / --heading / --element"
+  }
+}

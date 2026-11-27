@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki space create --name SchemaSmoke
+
+{
+  "createTime": 1795527992318,
+  "logId": "213d1ca017955279921866976e07a5",
+  "name": "SchemaSmoke",
+  "spaceUrl": "https://pre-alidocs.dingtalk.com/i/spaces/YRBGv65527alAGDA/overview",
+  "success": true,
+  "workspaceId": "YRBGv65527alAGDA"
+}
+

@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable supabase api-key list --base-id base-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "SQL_SHEET_API_KEY_OPERATION_FAILED",
+    "exit_code": 1,
+    "message": "调用失败或结果未确认；先用 list 核对，不自动重试、撤销或重新创建",
+    "operation": "aitable/list_sql_sheet_api_keys"
+  }
+}
+

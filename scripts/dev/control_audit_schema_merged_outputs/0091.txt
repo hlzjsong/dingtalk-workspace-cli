@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-history-list --base-id base-id-smoke --record-id record-id-smoke --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] Failed to resolve docId from baseId (code: RESOLVE_DOC_ID_ERROR)"
+  }
+}

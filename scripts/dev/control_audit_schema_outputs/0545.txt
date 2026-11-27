@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group create --name SchemaSmoke --users users-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "内部群成员组织不匹配。可用原成员 userId 查询当前组织的通讯录资料，核对成员范围。\n建议操作：dws contact user get",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "members are not in the organization",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "4013071",
+    "server_key": "im"
+  }
+}

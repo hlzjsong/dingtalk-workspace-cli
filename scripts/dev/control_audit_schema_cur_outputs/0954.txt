@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc comment batch-query --comment-ref value1,value2 --node https://example.com
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "invalid --comment-ref[0] \"value1\": expected topicId:commentKey"
+  }
+}

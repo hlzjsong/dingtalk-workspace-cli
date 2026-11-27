@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +get-adjustment-rule --adjustment-id 1
+
+
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "message": "成功响应缺少非空 result 字段",
+    "operation": "attendance-wukong/get_adjustment_rule_detail",
+    "origin": "mcp",
+    "reason": "missing_result",
+    "retryable": false,
+    "stage": "response_validation"
+  }
+}

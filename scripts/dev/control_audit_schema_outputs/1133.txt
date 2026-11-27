@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail +template-list --email user@example.com --limit limit-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--limit 必须是 1-100 之间的整数"
+  }
+}

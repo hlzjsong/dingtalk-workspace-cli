@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag run run-status --agent-uuid agent-uuid-smoke --source-id schema smoke --source-type im_message
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "source mapping not found",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "NOT_FOUND",
+    "server_key": "deap-dev"
+  }
+}

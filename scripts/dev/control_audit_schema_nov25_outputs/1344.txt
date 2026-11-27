@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet filter delete --node https://example.com --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "确认文档和工作表",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认文档和工作表；用户明确同意后以相同参数追加 --yes",
+    "message": "删除全局筛选可能删除工作表内容或结构；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

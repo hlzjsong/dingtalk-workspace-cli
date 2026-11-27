@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract record list
+
+{
+  "arguments": [],
+  "result": {
+    "data": [
+      {
+        "archivers": null,
+        "contractContentFiles": null,
+        "oppositeParties": null,
+        "ourParties": null
+      }
+    ]
+  },
+  "success": true
+}
+

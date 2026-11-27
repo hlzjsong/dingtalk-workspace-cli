@@ -1,0 +1,720 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact user profile fields
+
+{
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys-authRealName",
+          "fieldName": "实人认证",
+          "fieldType": "NONE",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys",
+      "groupName": "系统信息",
+      "sortOrder": 0
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "邮箱",
+          "fieldName": "邮箱",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "部门",
+          "fieldName": "部门",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "姓名",
+          "fieldName": "姓名",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": true,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys00-reportManager",
+          "fieldName": "直属主管",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "职位",
+          "fieldName": "职位",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "手机号",
+          "fieldName": "手机号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "工号",
+          "fieldName": "工号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "分机号",
+          "fieldName": "分机号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "办公地点",
+          "fieldName": "办公地点",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "备注",
+          "fieldName": "备注",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "入职时间",
+          "fieldName": "入职时间",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": false
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys00-entryAge",
+          "fieldName": "司龄（系统计算）",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys00",
+      "groupName": "基本信息",
+      "sortOrder": 0
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-employeeType",
+          "fieldName": "员工类型",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"无类型\",\"value\":\"0\"},{\"label\":\"全职\",\"value\":\"1\"},{\"label\":\"兼职\",\"value\":\"2\"},{\"label\":\"实习\",\"value\":\"3\"},{\"label\":\"劳务派遣\",\"value\":\"4\"},{\"label\":\"退休返聘\",\"value\":\"5\"},{\"label\":\"劳务外包\",\"value\":\"6\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-employeeStatus",
+          "fieldName": "员工状态",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"试用\",\"value\":\"2\"},{\"label\":\"正式\",\"value\":\"3\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-probationPeriodType",
+          "fieldName": "试用期",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"无试用期\",\"value\":\"1\"},{\"label\":\"1个月\",\"value\":\"2\"},{\"label\":\"2个月\",\"value\":\"3\"},{\"label\":\"3个月\",\"value\":\"4\"},{\"label\":\"4个月\",\"value\":\"5\"},{\"label\":\"5个月\",\"value\":\"6\"},{\"label\":\"6个月\",\"value\":\"7\"},{\"label\":\"其他\",\"value\":\"8\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-regularTime",
+          "fieldName": "实际转正日期",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-positionLevel",
+          "fieldName": "岗位职级",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys01-planRegularTime",
+          "fieldName": "计划转正日期",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys01",
+      "groupName": "工作信息",
+      "sortOrder": 2
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-realName",
+          "fieldName": "身份证姓名",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": true,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-certNo",
+          "fieldName": "证件号码",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": true,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-birthTime",
+          "fieldName": "出生日期",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": true,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys02-age",
+          "fieldName": "年龄（系统计算）",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-sexType",
+          "fieldName": "性别",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"男\",\"value\":\"0\"},{\"label\":\"女\",\"value\":\"1\"}]",
+          "required": true,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-nationType",
+          "fieldName": "民族",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"汉族\",\"value\":\"1\"},{\"label\":\"阿昌族\",\"value\":\"40\"},{\"label\":\"白族\",\"value\":\"15\"},{\"label\":\"保安族\",\"value\":\"49\"},{\"label\":\"布朗族\",\"value\":\"36\"},{\"label\":\"布依族\",\"value\":\"11\"},{\"label\":\"朝鲜族\",\"value\":\"14\"},{\"label\":\"穿青人\",\"value\":\"57\"},{\"label\":\"傣族\",\"value\":\"19\"},{\"label\":\"达斡尔族\",\"value\":\"33\"},{\"label\":\"德昂族\",\"value\":\"45\"},{\"label\":\"侗族\",\"value\":\"12\"},{\"label\":\"东乡族\",\"value\":\"24\"},{\"label\":\"独龙族\",\"value\":\"52\"},{\"label\":\"鄂伦春族\",\"value\":\"51\"},{\"label\":\"俄罗斯族\",\"value\":\"47\"},{\"label\":\"鄂温克族\",\"value\":\"42\"},{\"label\":\"高山族\",\"value\":\"56\"},{\"label\":\"亻革家人\",\"value\":\"58\"},{\"label\":\"仡佬族\",\"value\":\"22\"},{\"label\":\"哈尼族\",\"value\":\"16\"},{\"label\":\"哈萨克族\",\"value\":\"18\"},{\"label\":\"赫哲族\",\"value\":\"54\"},{\"label\":\"回族\",\"value\":\"4\"},{\"label\":\"景颇族\",\"value\":\"34\"},{\"label\":\"京族\",\"value\":\"43\"},{\"label\":\"基诺族\",\"value\":\"44\"},{\"label\":\"柯尔克孜族\",\"value\":\"32\"},{\"label\":\"拉祜族\",\"value\":\"23\"},{\"label\":\"黎族\",\"value\":\"17\"},{\"label\":\"傈僳族\",\"value\":\"21\"},{\"label\":\"珞巴族\",\"value\":\"55\"},{\"label\":\"满族\",\"value\":\"3\"},{\"label\":\"毛南族\",\"value\":\"37\"},{\"label\":\"蒙古族\",\"value\":\"9\"},{\"label\":\"门巴族\",\"value\":\"50\"},{\"label\":\"苗族\",\"value\":\"5\"},{\"label\":\"仫佬族\",\"value\":\"31\"},{\"label\":\"纳西族\",\"value\":\"27\"},{\"label\":\"怒族\",\"value\":\"41\"},{\"label\":\"普米族\",\"value\":\"39\"},{\"label\":\"羌族\",\"value\":\"28\"},{\"label\":\"撒拉族\",\"value\":\"35\"},{\"label\":\"畲族\",\"value\":\"20\"},{\"label\":\"水族\",\"value\":\"26\"},{\"label\":\"塔吉克族\",\"value\":\"38\"},{\"label\":\"塔塔尔族\",\"value\":\"53\"},{\"label\":\"土家族\",\"value\":\"8\"},{\"label\":\"土族\",\"value\":\"29\"},{\"label\":\"佤族\",\"value\":\"25\"},{\"label\":\"维吾尔族\",\"value\":\"6\"},{\"label\":\"乌孜别克族\",\"value\":\"46\"},{\"label\":\"锡伯族\",\"value\":\"30\"},{\"label\":\"瑶族\",\"value\":\"13\"},{\"label\":\"彝族\",\"value\":\"7\"},{\"label\":\"裕固族\",\"value\":\"48\"},{\"label\":\"藏族\",\"value\":\"10\"},{\"label\":\"壮族\",\"value\":\"2\"}]",
+          "required": true,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-certAddress",
+          "fieldName": "身份证地址",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-certEndTime",
+          "fieldName": "证件有效期",
+          "fieldType": "DDDateWithLongField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-marriage",
+          "fieldName": "婚姻状况",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"未婚\",\"value\":\"1\"},{\"label\":\"已婚\",\"value\":\"2\"},{\"label\":\"离异\",\"value\":\"3\"},{\"label\":\"丧偶\",\"value\":\"4\"},{\"label\":\"分居\",\"value\":\"5\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-joinWorkingTime",
+          "fieldName": "首次参加工作时间",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys02-workAge",
+          "fieldName": "工龄（系统计算）",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys02-residenceType",
+          "fieldName": "户籍类型",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"本地城镇\",\"value\":\"1\"},{\"label\":\"本地农村\",\"value\":\"2\"},{\"label\":\"外地城镇（省内）\",\"value\":\"3\"},{\"label\":\"外地农村（省内）\",\"value\":\"4\"},{\"label\":\"外地城镇（省外）\",\"value\":\"5\"},{\"label\":\"外地农村（省外）\",\"value\":\"6\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys02-address",
+          "fieldName": "住址",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys02-politicalStatus",
+          "fieldName": "政治面貌",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"团员\",\"value\":\"1\"},{\"label\":\"党员\",\"value\":\"2\"},{\"label\":\"群众\",\"value\":\"3\"},{\"label\":\"其他\",\"value\":\"4\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys09-personalSi",
+          "fieldName": "个人社保账号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys09-personalHf",
+          "fieldName": "个人公积金账号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys02",
+      "groupName": "个人信息",
+      "sortOrder": 3
+    },
+    {
+      "detailFlag": true,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys03-highestEdu",
+          "fieldName": "学历",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"小学\",\"value\":\"9\"},{\"label\":\"初中\",\"value\":\"8\"},{\"label\":\"高中\",\"value\":\"1\"},{\"label\":\"中专\",\"value\":\"2\"},{\"label\":\"大专\",\"value\":\"3\"},{\"label\":\"本科\",\"value\":\"4\"},{\"label\":\"硕士\",\"value\":\"5\"},{\"label\":\"博士\",\"value\":\"6\"},{\"label\":\"其他\",\"value\":\"7\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys03-graduateSchool",
+          "fieldName": "毕业院校",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys03-graduationTime",
+          "fieldName": "毕业时间",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys03-major",
+          "fieldName": "所学专业",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys03",
+      "groupName": "学历信息",
+      "sortOrder": 4
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys04-bankAccountNo",
+          "fieldName": "银行卡号",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys04-accountBank",
+          "fieldName": "开户行",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys04",
+      "groupName": "银行卡信息",
+      "sortOrder": 5
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-contractCompanyName",
+          "fieldName": "合同公司",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-contractType",
+          "fieldName": "合同类型",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"固定期限劳动合同\",\"value\":\"1\"},{\"label\":\"无固定期限劳动合同\",\"value\":\"2\"},{\"label\":\"实习协议\",\"value\":\"3\"},{\"label\":\"劳务协议\",\"value\":\"4\"},{\"label\":\"劳务派遣合同\",\"value\":\"5\"},{\"label\":\"返聘协议\",\"value\":\"6\"},{\"label\":\"短期劳动合同\",\"value\":\"7\"},{\"label\":\"其他\",\"value\":\"8\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-firstContractStartTime",
+          "fieldName": "首次合同起始日",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-firstContractEndTime",
+          "fieldName": "首次合同到期日",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-nowContractStartTime",
+          "fieldName": "现合同起始日",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys05-nowContractEndTime",
+          "fieldName": "现合同到期日",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys05-contractPeriodType",
+          "fieldName": "合同期限",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"无\",\"value\":\"1\"},{\"label\":\"6个月\",\"value\":\"2\"},{\"label\":\"12个月\",\"value\":\"3\"},{\"label\":\"24个月\",\"value\":\"4\"},{\"label\":\"36个月或以上\",\"value\":\"5\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys05-contractRenewCount",
+          "fieldName": "续签次数",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys05",
+      "groupName": "合同信息",
+      "sortOrder": 6
+    },
+    {
+      "detailFlag": true,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys06-urgentContactsName",
+          "fieldName": "紧急联系人姓名",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys06-urgentContactsRelation",
+          "fieldName": "联系人关系",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"父母\",\"value\":\"1\"},{\"label\":\"配偶\",\"value\":\"2\"},{\"label\":\"子女\",\"value\":\"3\"},{\"label\":\"其他\",\"value\":\"4\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys06-urgentContactsPhone",
+          "fieldName": "联系人电话",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys06",
+      "groupName": "紧急联系人",
+      "sortOrder": 7
+    },
+    {
+      "detailFlag": true,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys07-familyMemberName",
+          "fieldName": "姓名(家人)",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys07-familyMemberRelation",
+          "fieldName": "关系(家人)",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"父母\",\"value\":\"1\"},{\"label\":\"配偶\",\"value\":\"2\"},{\"label\":\"子女\",\"value\":\"3\"},{\"label\":\"兄弟姐妹\",\"value\":\"4\"},{\"label\":\"祖/外祖父母\",\"value\":\"5\"},{\"label\":\"其他亲属\",\"value\":\"6\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys07-familyMemberGender",
+          "fieldName": "性别(家人)",
+          "fieldType": "DDSelectField",
+          "optionText": "[{\"label\":\"男\",\"value\":\"0\"},{\"label\":\"女\",\"value\":\"1\"}]",
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys07-familyMemberBirthday",
+          "fieldName": "生日(家人)",
+          "fieldType": "DDDateField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys07-familyMemberPhone",
+          "fieldName": "电话(家人)",
+          "fieldType": "TextField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys07",
+      "groupName": "家庭信息",
+      "sortOrder": 8
+    },
+    {
+      "detailFlag": false,
+      "fields": [
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys08-forntIDcard",
+          "fieldName": "身份证(人像面)",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": -1,
+          "fieldCode": "sys08-rearIDcard",
+          "fieldName": "身份证(国徽面)",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys08-academicCertificate",
+          "fieldName": "学历证书",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys08-diplomaCertificate",
+          "fieldName": "学位证书",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys08-releaseLetter",
+          "fieldName": "前公司离职证明",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        },
+        {
+          "authActionType": "editable",
+          "disabled": 0,
+          "fieldCode": "sys08-personalPhoto",
+          "fieldName": "员工照片",
+          "fieldType": "DDPhotoField",
+          "optionText": null,
+          "required": false,
+          "systemFlag": true
+        }
+      ],
+      "groupId": "sys08",
+      "groupName": "个人材料",
+      "sortOrder": 9
+    }
+  ],
+  "success": true
+}
+

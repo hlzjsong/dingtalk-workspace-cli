@@ -1,0 +1,26 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +search-class
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "classes": [
+      {
+        "classId": 1062900019,
+        "name": "A"
+      },
+      {
+        "classId": 1283540186,
+        "name": "早班"
+      }
+    ],
+    "count": 2
+  },
+  "meta": {
+    "count": 2,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

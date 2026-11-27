@@ -1,0 +1,52 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable base list
+
+{
+  "data": {
+    "bases": [
+      {
+        "baseId": "m9bN7RYPWd3l9EAwcRbObR9o8Zd1wyK0",
+        "baseName": "SchemaSmoke(6)"
+      },
+      {
+        "baseId": "7NkDwLng8ZzMGeyNTpbevpKj8KMEvZBY",
+        "baseName": "SchemaSmoke(5)"
+      },
+      {
+        "baseId": "jb9Y4gmKWrQ7ndjzFrN9olvG8GXn6lpz",
+        "baseName": "SchemaSmoke(4)"
+      },
+      {
+        "baseId": "gwva2dxOW4gK1DP7cnQ7Pn3w8bkz3BRL",
+        "baseName": "SchemaSmoke(3)"
+      },
+      {
+        "baseId": "dpYLaezmVN4L362PuN6azlRn8rMqPxX6",
+        "baseName": "SchemaSmoke(2)"
+      },
+      {
+        "baseId": "14lgGw3P8vQvrPpbFn2jokXlJ5daZ90D",
+        "baseName": "SchemaSmoke(1)"
+      },
+      {
+        "baseId": "NZQYprEoWoQeZwDjFXg02Xa7J1waOeDk",
+        "baseName": "SchemaSmoke"
+      },
+      {
+        "baseId": "P7QG4Yx2JpQ7aYgkFpaYN4DY89dEq3XD",
+        "baseName": "mock-test(1)"
+      },
+      {
+        "baseId": "ZgpG2NdyVXprEgYDi5K3zQ9nVMwvDqPk",
+        "baseName": "mock-test"
+      }
+    ],
+    "hasMore": false,
+    "returnedCount": 9
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "success": true,
+  "summary": "Listed 9 recent bases. URL rules: 仅 list_bases/search_bases 未返回目标 url/links 时，可用本次返回的真实 baseId 按下列 Base URL 规则拼接，baseId 按路径段编码一次；已有目标链接则原样使用，不重建；AI 表格访问地址: https://alidocs.dingtalk.com/i/nodes/{baseId}. User-facing guidance: 收尾：生成最终回复前，按用户请求、已确认的交付范围及当前状态清点最终目标，对有当前有效、身份与用途匹配入口的目标，按宿主规则逐目标完成登记与呈现，并核对正文链接。最终 Markdown 正文须以 `[对象名称](完整URL)` 保留各目标完整有效链接，不因卡片已呈现而省略；用户明确指定其他输出格式时按其要求。成功回执、relation=target 或过程对象不自动成为最终产物；正文链接不替代规定的登记。业务核验与宿主交付分别判断。过程与链接：对用户本次要求处理且有当前有效、适用入口的对象，必须逐对象展示具名完整链接。不同对象不合并为单条 Base 入口，不以父级替代已有目标深链；仅过程展示可对本次已展示的同对象同有效入口去重，不免除最终正文链接。内部自动对象不自动纳入，用户要求的对象不因自动创建而排除。入口取实际返回的 url/links 或已确认可用的 shareFormUrl；target/parent 仅表调用关系。links[].name 对应同项 URL 对象；缺名用类型或任务标签，仅在仍无法区分时附 ID，不编造名称。凭据按既有规则脱敏；其余业务对象 URL（含参数顺序及百分号编码）须逐字符完整原样保留，不重建。缺链仅按本工具明确规则及真实标识回退，否则说明缺口、不臆造；表单管理页不得冒充填写页。边界：登记或展示失败、能力不可用或结果未确认时，保留业务结果并说明缺口，不为补链接或交付重放业务写入。业务回执或展示请求提交不证明卡片已登记、已渲染或面板已打开；链接有无不证明写入完成、定位成功、访问权限或分享状态。"
+}
+

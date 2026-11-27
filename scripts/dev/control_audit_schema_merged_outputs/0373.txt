@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +book-search --query query-smoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "calendars": [],
+    "count": 0
+  }
+}
+

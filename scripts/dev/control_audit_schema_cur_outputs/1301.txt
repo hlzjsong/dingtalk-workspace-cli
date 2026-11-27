@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws report entry submit --template-id template-id-smoke --to-user-ids to-user-ids-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_MISSING_PARAM] contents is required (operation: report.create)\n  hint: 通过 --contents '<json>' / --contents - (stdin) / --contents-file <path> 之一提供 contents JSON 数组"
+  }
+}

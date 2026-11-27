@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance group create --name SchemaSmoke --type app
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--type 值 \"app\" 不合法，必须为 FIXED（固定班制）、TURN（排班制）或 NONE（自由工时）"
+  }
+}

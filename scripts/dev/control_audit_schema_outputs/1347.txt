@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet filter update --criteria [] --node https://example.com --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "nodeId URL 格式不合法，期望格式：https://alidocs.dingtalk.com/i/nodes/{dentryUuid}，其中 dentryUuid 为 32 位字母数字字符串。收到：https://example.com",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "invalidRequest.inputArgs.invalid",
+    "server_key": "sheet"
+  }
+}

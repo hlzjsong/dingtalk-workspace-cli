@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev app version list --unified-app-id unified-app-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "BUSINESS_ERROR",
+    "message": "business error: success=false",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "trace_id": "212b872a17955275596561611e097b",
+    "operation": "tools/call",
+    "server_key": "devapp",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。ServiceResult.success当前值：false， 预期值：true，所有值：{\"success\":false,\"errorCode\":\"62001\"} ",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

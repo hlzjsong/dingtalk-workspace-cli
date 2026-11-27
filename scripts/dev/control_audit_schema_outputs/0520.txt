@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat bot find --query query-smoke
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "bots": [],
+    "hasMore": false,
+    "nextCursor": "77aa75529e2d0c1a99ade26d3bdb60f014645ed25ad69be85c2a908ddb54355a"
+  },
+  "success": true
+}
+

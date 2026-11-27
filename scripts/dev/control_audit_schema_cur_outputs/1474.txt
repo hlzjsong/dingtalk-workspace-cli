@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki +node-copy --node https://example.com --workspace workspace-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "stable_node_id_required",
+    "exit_code": 3,
+    "message": "--node 不接受 http(s) URL；请先通过 wiki +node-get 取得真实 nodeId"
+  }
+}
+

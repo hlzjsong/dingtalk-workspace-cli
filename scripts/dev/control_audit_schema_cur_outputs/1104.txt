@@ -1,0 +1,7 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain profile labels --staff-ids staff-ids-smoke
+
+{
+  "items": [],
+  "success": true
+}
+

@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc +script --command init-draft
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "command": "init-draft",
+    "draft_path": "doc-draft-3619683727/draft.md",
+    "executed": true,
+    "workspace": "doc-draft-3619683727"
+  }
+}
+

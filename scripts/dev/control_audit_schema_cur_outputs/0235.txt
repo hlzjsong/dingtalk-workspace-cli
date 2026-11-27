@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable record ids --base-id base-id-smoke --table-id table-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"INVALID_BASE_ID\",\"details\":{},\"message\":\"baseId must contain only letters and digits\",\"retryable\":false,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to query record ids because baseId format is invalid\"}"
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive permission transfer-owner --new-owner new-owner-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--node or --workspace is required"
+  }
+}

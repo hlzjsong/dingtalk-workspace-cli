@@ -1,0 +1,26 @@
+$ ./dws aicard preview --file artifacts/fixparam-fixtures/aicard.json
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "exit_code": 3,
+    "message": "A2UI syntax or protocol structure is invalid",
+    "details": {
+      "diagnostics": [
+        {
+          "code": "input.not_array",
+          "hint": "",
+          "message": "Input must be a nonempty A2UI message array",
+          "pointer": "",
+          "severity": "error"
+        }
+      ],
+      "metrics": {},
+      "renderingVerified": false,
+      "valid": false
+    }
+  }
+}
+

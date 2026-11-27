@@ -1,0 +1,8 @@
+time=2026-11-23T19:57:16.711+08:00 level=DEBUG msg="personal event control request" method=POST path=/subscription/user http_status=200 request="{\"clientId\":\"dingmbw5n9ktkkbbjv3g\",\"deliveryPref\":\"realtime\",\"eventKey\":\"user_im_message_receive_at\",\"ext\":{\"idempotencyKey\":\"dws-cli-f6d5c42711476611\",\"ruleType\":\"at\"},\"filterRule\":\"{}\",\"sourceId\":\"open\"}" response="{\"result\":[\"subId-37f2929626734d359aeed2e1509fa6a5\"],\"success\":true}"
+[event] ready event_key=user_im_message_receive_at bus_pid=99685 subscribe_id=subId-37f2929626734d359aeed2e1509fa6a5
+[event] bus source=inferred state=connecting idle_timeout=300s
+[event] transport {"observed":true,"state":"connecting","source":"inferred","reconnect_count":0}
+source state: connected (source=inferred, attempt=0)
+[event] transport {"observed":true,"state":"connected","source":"inferred","reconnect_count":0}
+[event] exited — received 0 event(s) in 24.815s (reason: timeout)
+time=2026-11-23T19:57:41.800+08:00 level=DEBUG msg="personal event control request" method=POST path=/subscription/cancel http_status=200 request="{\"subId\":\"subId-37f2929626734d359aeed2e1509fa6a5\"}" response="{\"success\":true}"

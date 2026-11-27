@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat category add-conv --category-ids category-ids-smoke --group group-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--category-ids: invalid integer \"category-ids-smoke\""
+  }
+}

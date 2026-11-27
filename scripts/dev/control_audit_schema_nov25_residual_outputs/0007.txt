@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +base-copy --base-id https://example.com --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "details": {
+      "url": "https://example.com"
+    },
+    "execution_started": false,
+    "hint": "仅接受 https://alidocs.dingtalk.com 或 https://docs.dingtalk.com 的无凭据 URL",
+    "message": "无法解析 AI 表格 URL",
+    "origin": "client",
+    "reason": "invalid_aitable_url",
+    "stage": "target_resolution"
+  }
+}

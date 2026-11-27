@@ -1,0 +1,69 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact +list-followings
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 19,
+    "followings": [
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjwgYCiSC97tCkSdqwNUfeXGy"
+      },
+      {
+        "openDingTalkId": "DRJuxKNJiPyhdnkBO6TP4Eq78cZhk3htv8"
+      },
+      {
+        "openDingTalkId": "Dy57DE3av6CStsv14YttLdjL0vPTtdIpN"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjyQ8giSaiitDAokEhGIhuh5Pt"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjyyWiiT00rqUVpzfz7niiELVX"
+      },
+      {
+        "openDingTalkId": "DXVjssoVA3PStsv14YttLdjL0vPTtdIpN"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjws3bXecaRsqaLezASUAjW3"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjxSdeaYQtK0eehvZ4ciikOYL"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjxgxn6Td2R01SlldrgdkqYY"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjxAbWnjEiiHkAFWDUgte0g0g"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjxwsFGB6UtbZgZW3lfhS158"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjxFyiiCHLJgX75hYU0INRb4m"
+      },
+      {
+        "openDingTalkId": "DIuWPzfc1VLNnkBO6TP4Eq78cZhk3htv8"
+      },
+      {
+        "openDingTalkId": "DALd5CkHyXqU64gqGWiS0iPE56Bdm3FRlKd"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjwvYiiGoXlviSPFZUKPUu0M1y"
+      },
+      {
+        "openDingTalkId": "DkVIoNkIruiPytsv14YttLdjL0vPTtdIpN"
+      },
+      {
+        "openDingTalkId": "D5TKsCwscmVE9iPLdn82kiiPCVIn4GE4znP"
+      },
+      {
+        "openDingTalkId": "DPfii3ZiSNpIjzjK8iS8V3dqkkZqbmC9taJO"
+      },
+      {
+        "openDingTalkId": "D3ArniSAGpzD5nkBO6TP4Eq78cZhk3htv8"
+      }
+    ]
+  }
+}
+

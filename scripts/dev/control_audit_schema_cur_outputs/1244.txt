@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes tag list
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "tagList": []
+  },
+  "success": true
+}
+

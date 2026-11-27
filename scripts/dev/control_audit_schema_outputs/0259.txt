@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable table update --base-id base-id-smoke --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--name / --description / --record-name-key 至少指定一项"
+  }
+}

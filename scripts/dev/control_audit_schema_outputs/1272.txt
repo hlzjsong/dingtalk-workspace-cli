@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval list-by-admin
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--request、--process-code 至少指定一个",
+    "reason": "invalid_flag_group"
+  }
+}

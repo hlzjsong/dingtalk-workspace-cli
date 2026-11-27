@@ -1,0 +1,9 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event status
+
+Personal identity: corp=ding74c8d8ebf9511726ee0f45d8e4f7c288 user=unknown client=dingmbw5n9ktkkbbjv3g source=open hash=995f35d46a324c1b
+Bus: running pid=66004
+Workdir: /Users/muling.cs/.dws/events/open/personal_stream/995f35d46a324c1b
+SUBSCRIBE_ID                            EVENT_KEY                   RULE  STATUS  SOURCE
+subId-37f2929626734d359aeed2e1509fa6a5  user_im_message_receive_at        active  open
+Consumers: none
+

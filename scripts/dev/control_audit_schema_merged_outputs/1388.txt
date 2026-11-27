@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet revision-get --node https://alidocs.dingtalk.com/i/nodes/xxx
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "invalidRequest.resource.notFound",
+    "message": "can not find file by url=https://alidocs.dingtalk.com/i/nodes/xxx,may be the url is not illegal please check or the file is deleted",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "operation": "tools/call",
+    "server_key": "sheet",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

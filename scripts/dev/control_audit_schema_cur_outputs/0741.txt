@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract project export --project-ids project-ids-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--project-ids 须为逗号分隔的整数: 无法解析 \"project-ids-smoke\" 为整数: strconv.ParseInt: parsing \"project-ids-smoke\": invalid syntax"
+  }
+}

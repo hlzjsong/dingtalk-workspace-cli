@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard export-get --job-id mock-test --output /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_INVALID_PATH] --output 必须是目录，已有路径不是目录: /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt\n任务 jobId=mock-test；修正问题后可恢复查询（POSIX shell）：dws whiteboard export-get --job-id mock-test --export-format png --output /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt --format json"
+  }
+}

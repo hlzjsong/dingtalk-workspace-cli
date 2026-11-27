@@ -1,0 +1,160 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa +list-submitted
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": false,
+    "count": 20,
+    "instances": [
+      {
+        "createTime": "1795098394000",
+        "originatorName": "陈松",
+        "processInstanceId": "HTk-6tS_QlaRGLzH6FDtrQ03321795098394",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1795098311000",
+        "originatorName": "陈松",
+        "processInstanceId": "KR0TQ0V-T02TEBOchjA3Ig03321795098311",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1795064460000",
+        "originatorName": "陈松",
+        "processInstanceId": "bagXsDnVRKuy8iQIbuffNw03321795064459",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1795064068000",
+        "originatorName": "陈松",
+        "processInstanceId": "7-zARRmFR4SY7pjAh2UCog03321795064068",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1795063215000",
+        "originatorName": "陈松",
+        "processInstanceId": "pzQDYP4HT_2LdCFdLxu82g03321795063214",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1795058642000",
+        "originatorName": "陈松",
+        "processInstanceId": "eSD_-RhxTKCapgyQSB-SVA03321795058642",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1792073760000",
+        "originatorName": "陈松",
+        "processInstanceId": "rI6Y4ZN-R2uPWu4xwSjxjA03321792073759",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1791957445000",
+        "originatorName": "陈松",
+        "processInstanceId": "XklFmCOeQ52jCWBTmZ-QZw03321791957444",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1791887412000",
+        "originatorName": "陈松",
+        "processInstanceId": "0WDT18NaSLuec-o5Q8rxrg03321791887412",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1791873388000",
+        "originatorName": "陈松",
+        "processInstanceId": "EEDgI0qaRYSq8mB_TdgNCQ03321791873387",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1791873094000",
+        "originatorName": "陈松",
+        "processInstanceId": "5D_IYam7S9OnjYAzDqQYLw03321791873094",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1791869956000",
+        "originatorName": "陈松",
+        "processInstanceId": "e16UN0z_TdWrHicJaPgdUg03321791869955",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1790046290000",
+        "originatorName": "陈松",
+        "processInstanceId": "6xF38JqOSsSYS6B9Qlv6Bg03321790046290",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789903214000",
+        "originatorName": "陈松",
+        "processInstanceId": "xIU8y338SCe3fgrwJ6f5sg03321789903214",
+        "status": "RUNNING",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789903091000",
+        "originatorName": "陈松",
+        "processInstanceId": "51TXYx0iQsOnOj_Po3kbUw03321789903090",
+        "status": "TERMINATED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789902811000",
+        "originatorName": "陈松",
+        "processInstanceId": "cmSaVI16Q8aPTHOJbXha2w03321789902810",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789868856000",
+        "originatorName": "陈松",
+        "processInstanceId": "aPLqptNuQjmnQrdSDGxLzA03321789868855",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789704476000",
+        "originatorName": "陈松",
+        "processInstanceId": "tes2puJ8RJ6YllyLXcXFdw03321789704475",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789570843000",
+        "originatorName": "陈松",
+        "processInstanceId": "10mpCfjaSU-V_LBM7CptRw03321789570843",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      },
+      {
+        "createTime": "1789570301000",
+        "originatorName": "陈松",
+        "processInstanceId": "N9-3nkXYQU6E7XjZ4-k5MA03321789570300",
+        "status": "COMPLETED",
+        "title": "陈松提交的DWS使用申请"
+      }
+    ]
+  },
+  "meta": {
+    "count": 20,
+    "pagination": {
+      "endpoint_exhausted": false,
+      "next_token": "2"
+    }
+  }
+}
+

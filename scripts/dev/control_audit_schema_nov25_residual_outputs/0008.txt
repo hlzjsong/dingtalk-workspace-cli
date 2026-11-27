@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +chart-create --base-id base-id-smoke --config {} --dashboard-id dashboard-id-smoke --layout {} --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "config.chartType 必填"
+  }
+}

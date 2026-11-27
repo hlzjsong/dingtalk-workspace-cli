@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki member update --role role-smoke --workspace https://example.com
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "必须指定 --members（新格式）或 --users（旧格式）之一"
+  }
+}

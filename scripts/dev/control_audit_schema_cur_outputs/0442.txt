@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-messages
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --group、--conversation-id、--id、--open-conversation-id、--chat-query、--user、--user-query、--open-dingtalk-id 之一"
+  }
+}

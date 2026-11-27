@@ -1,0 +1,220 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard template public list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "scope": "public",
+    "templates": [
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01ptUne11bqpp5nGtEf_!!6000000003517-2-tps-584-400.png",
+        "createdAt": 1688955771000,
+        "description": "演示文稿 - 包豪斯",
+        "name": "演示文稿 - 包豪斯",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1893d9bda4f33b9db5b68b34686a251e",
+        "updatedAt": 1698721613000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01siekbo1eprlh3lkOi_!!6000000003921-2-tps-1129-617.png",
+        "createdAt": 1675393972000,
+        "description": "里程碑时间线",
+        "name": "里程碑时间线",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "18615433a32781ad9cd66884354b0668",
+        "updatedAt": 1689672796000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i2/O1CN01daczj21nukX1LRnHF_!!6000000005150-2-tps-975-894.png",
+        "createdAt": 1675394075000,
+        "description": "PDCA 循环工作法",
+        "name": "PDCA 循环工作法",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1861544c9a927d871a719eb4303b1318",
+        "updatedAt": 1689672807000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i2/O1CN01NFsCam1qV3E9LEu3Z_!!6000000005500-2-tps-584-400.png",
+        "createdAt": 1691979361000,
+        "description": "演示文稿 - 活泼",
+        "name": "演示文稿 - 活泼",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "189f1d42cc8f976153c61c94a98a2da8",
+        "updatedAt": 1698734589000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN015PImSY278TAAy3qx2_!!6000000007752-2-tps-584-400.png",
+        "createdAt": 1688955864000,
+        "description": "演示文稿 - 清新",
+        "name": "演示文稿 - 清新",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1893d9d43fae9a3af1bdd694c4eb547b",
+        "updatedAt": 1698721628000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i1/O1CN01r3Bba71uccEfnGbDR_!!6000000006058-2-tps-584-400.png",
+        "createdAt": 1688981926000,
+        "description": "演示文稿 - 马蒂斯",
+        "name": "演示文稿 - 马蒂斯",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1893f2af1083e57609e9ccf473d864d2",
+        "updatedAt": 1698721530000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN012ovvZL1P9Wv8iB67l_!!6000000001798-2-tps-962-689.png",
+        "createdAt": 1675394415000,
+        "description": "小组投票池",
+        "name": "小组投票池",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1861549fcdfbcf2f5ae360546919c660",
+        "updatedAt": 1689672822000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01MxvmKa27fu1mRCUNa_!!6000000007825-2-tps-3066-2050.png",
+        "createdAt": 1676901129000,
+        "description": "周年祝福",
+        "name": "周年祝福",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1866f189dfa8705d789b3de4d8bbd968",
+        "updatedAt": 1689672834000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01Jd85dD1M2Fr2YSJAB_!!6000000001376-0-tps-584-400.jpg",
+        "createdAt": 1691983404000,
+        "description": "演示文稿 - 表情",
+        "name": "演示文稿 - 表情",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "189f211df7b9185044b8dc840d3acc21",
+        "updatedAt": 1698721568000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN019HYXzF2A7VAnMXi5P_!!6000000008156-2-tps-584-400.png",
+        "createdAt": 1688981569000,
+        "description": "演示文稿 - 明亮",
+        "name": "演示文稿 - 明亮",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1893f257de855883a0f3812432ba417a",
+        "updatedAt": 1698721600000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i1/O1CN01k3iXkU1QIym2CjPxX_!!6000000001954-0-tps-584-400.jpg",
+        "createdAt": 1688698472000,
+        "description": "演示文稿 - 国风",
+        "name": "演示文稿 - 国风",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1892e45c788e0fa6878489645269c1a5",
+        "updatedAt": 1698734615000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i1/O1CN01QkPk1l1Cwuh2q1ens_!!6000000000146-2-tps-600-400.png",
+        "createdAt": 1688981788000,
+        "description": "演示文稿 - 轻松",
+        "name": "演示文稿 - 轻松",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1893f28d7d0a108223094b64b1c91688",
+        "updatedAt": 1698721549000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i3/O1CN01C5XEOW1ZiTMMvAY2q_!!6000000003228-2-tps-584-400.png",
+        "createdAt": 1687244645000,
+        "description": "演示文稿 - 创意",
+        "name": "演示文稿 - 创意",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "188d79e252ff753680729914c9cbf59f",
+        "updatedAt": 1698734607000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i2/O1CN01Btf2SW1nOEPVKrWiF_!!6000000005079-2-tps-833-745.png",
+        "createdAt": 1675394149000,
+        "description": "跨部门流程图",
+        "name": "跨部门流程图",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1861545ebb81a7ff95c62a447b399df5",
+        "updatedAt": 1689672812000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i2/O1CN01Ur0JNh1jwLW4r6TpA_!!6000000004612-2-tps-584-400.png",
+        "createdAt": 1688698521000,
+        "description": "演示文稿 - 现代",
+        "name": "演示文稿 - 现代",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "1892e4688ba339905b845bd4b988f944",
+        "updatedAt": 1705049571000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i3/O1CN01rSNyfz1RFbT6FwCfh_!!6000000002082-2-tps-584-400.png",
+        "createdAt": 1686733436000,
+        "description": "演示文稿 - 简约",
+        "name": "演示文稿 - 简约",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "188b925b76df55c62ed3cc445b8b82c9",
+        "updatedAt": 1705546237000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN018d4GKR1SXIJlLwRCy_!!6000000002256-2-tps-1040-713.png",
+        "createdAt": 1675394635000,
+        "description": "用户体验地图",
+        "name": "用户体验地图",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "186154d5651176db14f57fa4a2da32b3",
+        "updatedAt": 1689672828000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i4/O1CN01MYXdfC1Ljvw75qnHK_!!6000000001336-2-tps-822-854.png",
+        "createdAt": 1675394363000,
+        "description": "业务架构图",
+        "name": "业务架构图",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "18615492e6dd2265674f88149b3b0ac6",
+        "updatedAt": 1689672817000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i1/O1CN01IWOiQB2A9KgmTLrwI_!!6000000008160-2-tps-1181-829.png",
+        "createdAt": 1675393924000,
+        "description": "精益商业画布",
+        "name": "精益商业画布",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "18615427cc2605994e13f0e4451b116b",
+        "updatedAt": 1689672790000
+      },
+      {
+        "coverUrl": "https://img.alicdn.com/imgextra/i3/O1CN01GpjxTc1ENJ3h2vs9r_!!6000000000339-2-tps-2444-1027.png",
+        "createdAt": 1675394029000,
+        "description": "SWOT分析",
+        "name": "SWOT分析",
+        "resourceType": 9,
+        "scope": "public",
+        "templateId": "18615441950b0517a8b128a4c82b3f82",
+        "updatedAt": 1689672801000
+      }
+    ]
+  },
+  "meta": {
+    "count": 20,
+    "pagination": {
+      "endpoint_exhausted": true,
+      "pages": 1,
+      "items": 20
+    }
+  }
+}
+

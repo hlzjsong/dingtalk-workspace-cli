@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail +template-update --email user@example.com --id 1
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请至少指定 --name、--subject、--body 之一"
+  }
+}

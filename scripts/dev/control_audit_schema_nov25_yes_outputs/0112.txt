@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +broadcast --content schema smoke --to value1,value2 --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "没有任何人收到消息，请检查姓名是否正确"
+  }
+}

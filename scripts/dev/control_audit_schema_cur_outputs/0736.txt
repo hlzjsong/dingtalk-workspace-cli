@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract process-templates
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [],
+  "success": true
+}
+

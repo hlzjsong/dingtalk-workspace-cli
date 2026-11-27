@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa +done-approvals
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "unavailable_continuation",
+    "exit_code": 1,
+    "message": "兼容 Shortcut 没有页码参数且结果仍有后续页；请改用对应可分页命令",
+    "operation": "oa/get_done_tasks",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

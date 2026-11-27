@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group members remove-bot --bot-id bot-id-smoke --id 1
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "无效的会话",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "500009",
+    "server_key": "bot"
+  }
+}

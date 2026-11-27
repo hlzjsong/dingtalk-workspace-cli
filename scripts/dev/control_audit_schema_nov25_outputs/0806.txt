@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev connect stop --robot-client-id mock-test
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "status": "not_running",
+    "detail": "no daemon record found"
+  }
+}
+
+connect daemon: not running (nothing to stop)

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws markdown diff --node https://example.com
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "remote_vs_remote 模式至少需要指定 --version 或 --version2 之一"
+  }
+}

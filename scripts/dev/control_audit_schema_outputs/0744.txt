@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract project import-template
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "templateDownLoadUrl": "https://files.alicdn.com/tpsservice/0b6d48dc6a372e2652b38266ae711cc5.xlsx"
+  },
+  "success": true
+}
+

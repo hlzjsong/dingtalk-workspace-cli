@@ -1,0 +1,70 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +flag-list
+
+{
+  "complete": true,
+  "count": 1,
+  "enrichmentComplete": true,
+  "failedCount": 0,
+  "failures": [],
+  "hasMore": false,
+  "items": [
+    {
+      "message": {
+        "conversationId": "cidUxQAcQXEjsEa6IazeDAoUw==",
+        "createTime": "2025-06-11 08:51:41",
+        "messageId": "msgAZ+OI8YgQR2hd+foyMsm5A==",
+        "reactions": {
+          "counts": [
+            {
+              "count": 1,
+              "emoji": "OK"
+            }
+          ],
+          "details": [
+            {
+              "emoji": "OK",
+              "replyUsers": [
+                "木翎（主用钉）"
+              ]
+            }
+          ]
+        },
+        "resourceRefs": [
+          {
+            "contentType": "audio",
+            "download": {
+              "arguments": {
+                "message-id": "msgAZ+OI8YgQR2hd+foyMsm5A==",
+                "open-conversation-id": "cidUxQAcQXEjsEa6IazeDAoUw==",
+                "resource-id": "@lR_PKG2hZ4c-kUMAALDyeYsUTlw2SAgovGqQi20A",
+                "type": "mediaId"
+              },
+              "missing": [],
+              "ready": true,
+              "shortcut": "+messages-resource-download"
+            },
+            "resourceId": "@lR_PKG2hZ4c-kUMAALDyeYsUTlw2SAgovGqQi20A",
+            "resourceIdType": "mediaId",
+            "type": "mediaId"
+          }
+        ],
+        "sender": "九韶",
+        "senderId": "DNjt9Xx9biPKUfXDjd0O3R9QiEiE",
+        "text": "数据我想一下数据对我们来讲是有一目一场景或者说的一个联系能力，也会增强。在这个拍照图片的一些解散了，就是我们大的理解上面。这里的话处理肯定是有用的，这是第一个问题。但另外一个问题，就是这个成本过高的这个问题的话，他要想办法，因为对第一个问题，我们其实核心的话就是要看这个数据的质量怎么样。然后第二个的问题的话，就是成本比较高的这部分的话，看看能不能去做开始。\n[语音消息](mediaId=@lR_PKG2hZ4c-kUMAALDyeYsUTlw2SAgovGqQi20A)"
+      },
+      "openConversationId": "cidUxQAcQXEjsEa6IazeDAoUw==",
+      "openMessageId": "msgAZ+OI8YgQR2hd+foyMsm5A==",
+      "summary": "[语音]",
+      "tagCode": "assetCateTagUntagged"
+    }
+  ],
+  "nextCursor": 0,
+  "pagesFetched": 1,
+  "paginationKnown": true,
+  "partial": false,
+  "stopReason": "source_complete",
+  "truncated": false,
+  "truncatedByPageLimit": false,
+  "truncatedByResultLimit": false
+}
+

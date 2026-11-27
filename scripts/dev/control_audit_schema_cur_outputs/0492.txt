@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-list-direct --time 2026-07-09T10:00:00+08:00
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--user 或 --open-dingtalk-id 必填其一"
+  }
+}

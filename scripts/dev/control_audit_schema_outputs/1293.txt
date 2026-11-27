@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws pat chmod
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "requires at least 1 arg(s), only received 0",
+    "code": 3,
+    "message": "requires at least 1 arg(s), only received 0",
+    "reason": "invalid_positionals"
+  }
+}

@@ -1,0 +1,5 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event stop --all --yes
+
+cancelled 1 personal subscription(s); personal bus is not running
+
+WARN: failed to stop matching local consume process: busctl: dial bus for consumer stop: dial unix /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-event-502/dws-evt-56fc3929f92306cc.sock: connect: no such file or directory

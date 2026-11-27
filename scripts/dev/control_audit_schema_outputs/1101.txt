@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain +search-employees-structured --fields [{"fieldName":"Name","type":"text"}] --origin-json {}
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "exit_code": 3,
+    "message": "--origin-json 必须是非空 JSON 对象"
+  }
+}
+

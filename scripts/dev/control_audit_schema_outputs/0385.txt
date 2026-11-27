@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +room-find
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "missing_collection",
+    "exit_code": 1,
+    "message": "响应缺少声明的业务数组；不能把缺字段、内部错误或协议漂移投影成空结果",
+    "operation": "calendar/query_available_meeting_room",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

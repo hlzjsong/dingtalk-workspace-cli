@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat data-auth cross-org
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "--target-org-id or --all is required",
+    "code": 3,
+    "message": "--target-org-id or --all is required",
+    "reason": "invalid_parameters"
+  }
+}

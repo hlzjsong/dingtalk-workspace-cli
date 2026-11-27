@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev mcp tool create-hsf --description 192.0.2.10 --hsf-info {} --input-mappings [] --name SchemaSmoke --output-mappings [] --title SchemaSmoke --tool-inputs [] --tool-outputs []
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "exit_code": 3,
+    "message": "--mcp-id 为必填"
+  }
+}
+

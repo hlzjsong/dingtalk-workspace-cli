@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +base-bootstrap --name [{"fieldName":"名称","type":"text"}] --tables [{"fieldName":"名称","type":"text"}] --yes
+
+
+{
+  "error": {
+    "actions": [
+      "dws aitable +base-bootstrap --name \"项目管理\" --tables '[{\"name\":\"任务\",\"fields\":[{\"fieldName\":\"标题\",\"type\":\"text\"}]}]'"
+    ],
+    "available_flags": [
+      "name",
+      "folder-id",
+      "template-id",
+      "tables"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "tables 使用 [{\"name\":\"任务\",\"fields\":[{\"fieldName\":\"标题\",\"type\":\"text\"}]}]；已知参数时不要先调用 --help",
+    "message": "--tables[0].name 必须非空且不能重复"
+  }
+}

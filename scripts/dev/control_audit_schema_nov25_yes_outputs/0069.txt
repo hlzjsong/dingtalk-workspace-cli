@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +workflow-deploy --base-id base-id-smoke --dsl {} --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--dsl.version 必须是 workflow-dsl/v1"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message edit --conversation-id conversation-id-smoke --message-id schema smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "flag --text or --content is required"
+  }
+}

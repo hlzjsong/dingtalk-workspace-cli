@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat toolbar sort --conversation-id conversation-id-smoke --sorted-ids sorted-ids-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--sorted-ids: invalid integer \"sorted-ids-smoke\""
+  }
+}

@@ -1,0 +1,10 @@
+$ ./dws whiteboard export-get --job-id job1 --output artifacts/fixparam-fixtures/outdir --yes
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "查询白板导出任务失败 (jobId=job1): [MCP_TOOL_ERROR] {\"errorCode\":\"B_EXPORT_DOCUMENT_JOB_NOT_FOUND\",\"logId\":\"212b872a17956688795718845e097a\",\"success\":true}\n任务 jobId=job1；修正问题后可恢复查询（POSIX shell）：dws whiteboard export-get --job-id job1 --export-format png --output artifacts/fixparam-fixtures/outdir --format json"
+  }
+}

@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message send-by-bot --robot-code robot-code-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "missing required flag(s): --title, --text\n  usage: dws chat message send-by-bot [flags]\n  example:\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --title \"日报\" --text \"## 今日完成...\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --reply <openMessageId> --ref-sender <openDingTalkId> --text \"收到\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --msg-type image --image-url \"https://example.com/image.png\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --msg-type file --file-path ./report.pdf\n  dws chat message send-by-bot --robot-code <robot-code> --users userId1,userId2 --title \"提醒\" --text \"请提交周报\"\n  dws chat message send-by-bot --robot-code <robot-code> --open-dingtalk-ids openDingtalkId1,openDingtalkId2 --title \"提醒\" --text \"请提交周报\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --at-user-ids userId1,userId2 --title \"提醒\" --text \"@userId1 @userId2 请查收本周报告\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --at-open-dingtalk-ids openDingtalkId1,openDingtalkId2 --title \"提醒\" --text \"@openDingtalkId1 @openDingtalkId2 请查收本周报告\"\n  dws chat message send-by-bot --robot-code <robot-code> --conversation-id <openconversation_id> --at-all --title \"通知\" --text \"请所有人注意\"\n  # 查询群 ID: dws chat search --query \"群名\"\n  # 查询 userId: dws contact user search --query \"姓名\"\n  # robot-code: $DINGTALK_CHAT_ROBOT_CODE",
+    "reason": "missing_required_flags"
+  }
+}

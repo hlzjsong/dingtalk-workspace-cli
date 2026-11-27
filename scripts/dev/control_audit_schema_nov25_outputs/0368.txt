@@ -1,0 +1,8 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws audit verify
+
+{
+  "brokenAt": 0,
+  "file": "/Users/muling.cs/.dws/audit/audit-20261125.jsonl",
+  "valid": true
+}
+

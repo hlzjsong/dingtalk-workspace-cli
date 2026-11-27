@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat thread reply --conversation-id conversation-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "require_one_of",
+    "exit_code": 3,
+    "message": "message content required (use --content or positional arg, or --media-id for image)"
+  }
+}
+

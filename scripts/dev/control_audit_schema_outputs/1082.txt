@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive sync --local-folder local-folder-smoke --remote-folder remote-folder-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--local-folder 必须是绝对路径: local-folder-smoke"
+  }
+}

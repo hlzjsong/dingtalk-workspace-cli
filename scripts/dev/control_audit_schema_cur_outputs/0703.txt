@@ -1,0 +1,38 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact org apply-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "result": {
+      "values": [
+        {
+          "content": "追云",
+          "dept": {
+            "deptId": -1.0,
+            "deptName": "胜利测试幼儿园",
+            "deptPathName": "胜利测试幼儿园"
+          },
+          "gmtCreate": 1748520778000,
+          "id": 760144166,
+          "inviterEmployeeModel": {
+            "name": null,
+            "nick": null
+          },
+          "optEmployeeModel": {
+            "name": null,
+            "nick": null
+          },
+          "status": 1
+        }
+      ]
+    },
+    "success": true
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

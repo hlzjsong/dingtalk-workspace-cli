@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message create-text-emotion --emotion-name SchemaSmoke --text text-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "据平台规定，不支持保存该表情",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "400300",
+    "server_key": "im"
+  }
+}

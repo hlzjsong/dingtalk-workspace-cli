@@ -1,0 +1,26 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message list-unread-conversations
+
+{
+  "result": {
+    "conversations": [
+      {
+        "lastMsgCreateAt": 1795527399807,
+        "notificationOff": 0,
+        "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+        "singleChat": false,
+        "title": "开放平台稳定性告警群",
+        "unreadPoint": 1
+      },
+      {
+        "lastMsgCreateAt": 1795527444253,
+        "notificationOff": 1,
+        "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+        "singleChat": false,
+        "title": "Claude Code\u0026\u0026Codex经验交流分享",
+        "unreadPoint": 2
+      }
+    ]
+  },
+  "success": true
+}
+

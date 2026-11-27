@@ -1,0 +1,24 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive quota
+
+{
+  "available": 1189711466840,
+  "logId": "213d1ca017955276650314667e0784",
+  "message": "存储容量查询成功。查询目标 ID：102246355",
+  "partitions": [
+    {
+      "partitionType": "STANDARD",
+      "quota": {
+        "max": 1206885810176,
+        "reserved": null,
+        "type": "RESERVE",
+        "used": 17174343336
+      }
+    }
+  ],
+  "scope": "ORG",
+  "scopeId": "102246355",
+  "success": true,
+  "total": 1206885810176,
+  "used": 17174343336
+}
+

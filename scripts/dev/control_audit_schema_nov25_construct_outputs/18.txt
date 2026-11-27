@@ -1,0 +1,42 @@
+$ ./dws whiteboard render --source artifacts/fixparam-fixtures/wb-source.json --output artifacts/fixparam-fixtures/outdir/preview.svg --yes
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "approximateCount": 0,
+    "artifactPath": "/Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/outdir/preview.svg",
+    "bounds": {
+      "x": -24,
+      "y": -24,
+      "width": 208,
+      "height": 128
+    },
+    "confirmationInstruction": "向用户展示此 SVG、fidelity 和全部 warnings，然后停止执行并等待用户明确确认当前版本；用户要求修改时重新渲染并再次确认。最初的创建请求、Agent 自检通过和 sourceDigest 匹配均不代表用户确认。确认后才能使用同一 source 和 sourceDigest 创建，不能自行添加 --yes。",
+    "disclaimer": "预览用于确认内容、结构和大致布局；实际白板的字体、换行、图形细节及连接线路径可能略有差异。",
+    "exactCount": 0,
+    "fidelity": "placeholder",
+    "mimeType": "image/svg+xml",
+    "nextAction": "await_user_confirmation",
+    "nodeCount": 1,
+    "placeholderCount": 1,
+    "remoteReads": false,
+    "renderedCount": 1,
+    "rendererVersion": "opennodes-svg-v1",
+    "sourceDigest": "sha256:6ee62a16e15874dbb7f26f68f79283bb22ecc2d44b3e76998e0c817aaa3c1c6e",
+    "svgBytes": 1071,
+    "warningCodes": [
+      "placeholder_rendered"
+    ],
+    "warnings": [
+      {
+        "code": "placeholder_rendered",
+        "nodeId": "n1",
+        "nodeType": "rect",
+        "message": "不支持的节点类型 rect",
+        "fidelity": "placeholder"
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat category batch-info --category-ids category-ids-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--category-ids: invalid integer \"category-ids-smoke\""
+  }
+}

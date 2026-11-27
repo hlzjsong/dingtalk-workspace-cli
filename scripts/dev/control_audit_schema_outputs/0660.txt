@@ -1,0 +1,120 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact +friend-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 20,
+    "cursor": 1793669456035,
+    "friends": [
+      {
+        "nick": "张超",
+        "openDingTalkId": "DCutHqrQSphYBOFNYBWx2iPTL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "张旭阳",
+        "openDingTalkId": "DPfii3ZiSNpIjykMHkyCxMeMRQsNNTEgd1v",
+        "status": 0
+      },
+      {
+        "nick": "王立明",
+        "openDingTalkId": "D8zNPxGgLyWS2Z5KTRDtdJDL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "李",
+        "openDingTalkId": "DCxcn4g2YXzYqpmPSTmUEjDL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "猫脚探戈",
+        "openDingTalkId": "DPfii3ZiSNpIjxsw7tarL9bDZYGf2N3fiikT",
+        "status": 1
+      },
+      {
+        "nick": "梅同佼",
+        "openDingTalkId": "DP669IiSiPCFSCER7B4GiPRypjL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "倪智豪",
+        "openDingTalkId": "DesniiqAOOu0iPtsv14YttLdjL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "周乐权",
+        "openDingTalkId": "DPfii3ZiSNpIjxK3kKiiLjUBjiiuFsBheS9lh",
+        "status": 1
+      },
+      {
+        "nick": "李爽",
+        "openDingTalkId": "DrPzqPiPGrb4Q9iPLdn82kiiPCVIn4GE4znP",
+        "status": 1
+      },
+      {
+        "nick": "潘飞",
+        "openDingTalkId": "D0aN8RWBq0QGH60iSkpLaM1TL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "刘铁柱",
+        "openDingTalkId": "DPfii3ZiSNpIjzt2OymVKn69D36AjMmwmMe",
+        "status": 1
+      },
+      {
+        "nick": "宗文",
+        "openDingTalkId": "DfndCBtlSEXmH60iSkpLaM1TL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "子非（王晓宇）",
+        "openDingTalkId": "DhZTIkbDXm3g9iPLdn82kiiPCVIn4GE4znP",
+        "status": 1
+      },
+      {
+        "nick": "霖泽(主用钉)",
+        "openDingTalkId": "DkVIoNkIruiPytsv14YttLdjL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "李斌",
+        "openDingTalkId": "DRJuxKNJiPyhdnkBO6TP4Eq78cZhk3htv8",
+        "status": 1
+      },
+      {
+        "nick": "刘博",
+        "openDingTalkId": "DoU1EzMeQiS2F6IBgV7GgrHTL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "Leo",
+        "openDingTalkId": "DZXYgvPiS2Zq864gqGWiS0iPE56Bdm3FRlKd",
+        "status": 1
+      },
+      {
+        "nick": "雪梨",
+        "openDingTalkId": "DWHWj5LkdpdUoWfJeWO8rFzL0vPTtdIpN",
+        "status": 1
+      },
+      {
+        "nick": "历缤",
+        "openDingTalkId": "DPfii3ZiSNpIjwjjVeqLZWWWxQjmLT19808",
+        "status": 0
+      },
+      {
+        "nick": "昌翔飞",
+        "openDingTalkId": "DPfii3ZiSNpIjwHj2E2NiitqUtRiPdHDeiPf38",
+        "status": 1
+      }
+    ],
+    "hasMore": true
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": false,
+      "next_token": "1793669456035"
+    }
+  }
+}
+

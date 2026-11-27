@@ -1,0 +1,19 @@
+序号,产品,CLI指令,canonical_path,读写,管控判定,实测网关RPC(toolName),声明toolName,服务,备注
+1,aitable,aitable +record-upsert,aitable.shortcut_record_upsert,write,通过策略层(业务报错),record_upsert,(composite/未声明),,复合流程，多 RPC 组合
+2,aitable,aitable record upsert,aitable.record_upsert,write,通过策略层(业务报错),record_upsert,record_upsert,aitable-helper,
+3,chat,chat group user-settings set,chat.batch_update_group_chat_settings,write,通过策略层(业务报错),batch_update_group_chat_settings,(composite/未声明),,复合流程，多 RPC 组合
+4,chat,chat group-mute-member,chat.set_group_member_mute_list,write,通过策略层(业务报错),get_user_info_by_user_ids;search_contact_by_key_word,set_group_member_mute_list,im,主 RPC set_group_member_mute_list 未发出，实测为前置辅助调用
+5,chat,chat message reply,chat.reply_personal_message,write,通过策略层(业务报错),list_messages_by_ids,send_personal_message,chat,主 RPC send_personal_message 未发出，实测为前置辅助调用
+6,chat,chat message send-by-bot,chat.send_robot_message,write,通过策略层(业务报错),list_messages_by_ids,(composite/未声明),,复合流程，多 RPC 组合
+7,contact,contact org invite-info,contact.get_org_invite_info,read,通过策略层(业务报错),get_org_invite_info,get_org_invite_info,contact,
+8,dev,dev doc search,dev.search_open_platform_docs_rag,read,通过策略层(业务报错),search_open_platform_docs,search_open_platform_docs,devdoc,
+9,dev,dev mcp hsf method-list,dev.mcp_hsf_method_list,read,通过策略层(业务报错),mcp_hsf_method_list,(composite/未声明),,复合流程，多 RPC 组合
+10,dev,dev mcp tool create-hsf,dev.mcp_tool_create_hsf,write,通过策略层(业务报错),mcp_tool_create_hsf,(composite/未声明),,复合流程，多 RPC 组合
+11,dev,dev mcp tool update-hsf,dev.mcp_tool_update_hsf,write,通过策略层(业务报错),mcp_tool_update_hsf,(composite/未声明),,复合流程，多 RPC 组合
+12,html,html fetch,html.fetch,read,通过策略层(业务报错),get_document_info;get_file_info,(composite/未声明),,复合流程，多 RPC 组合
+13,markdown,markdown fetch,markdown.fetch,read,通过策略层(业务报错),get_document_info;get_file_info,(composite/未声明),,复合流程，多 RPC 组合
+14,mcp,mcp published invoke,mcp.published_invoke,write,通过策略层(业务报错),get_mcp_server_url,(composite/未声明),,复合流程，多 RPC 组合
+15,mcp,mcp published tools,mcp.published_tools,read,通过策略层(业务报错),get_mcp_server_url,(composite/未声明),,复合流程，多 RPC 组合
+16,mcp,mcp url get,mcp.url_get,read,通过策略层(业务报错),get_mcp_server_url,(composite/未声明),,复合流程，多 RPC 组合
+17,pat,pat chmod,pat.batch_grant,write,通过策略层(业务报错),pat.batch_grant,pat.batch_grant,pat,
+18,pat,pat grant,pat.grant,write,放行且成功,pat.grant;个人授权,pat.grant,pat,

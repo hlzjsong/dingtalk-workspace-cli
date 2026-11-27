@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +upload-and-analyze
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --file、--resume-id 之一"
+  }
+}

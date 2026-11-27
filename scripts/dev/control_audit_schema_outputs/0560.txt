@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group notice get --conversation-id conversation-id-smoke --notice-id notice-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "会话标识解析结果为空",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "OPEN_CID_INVALID",
+    "server_key": "im"
+  }
+}

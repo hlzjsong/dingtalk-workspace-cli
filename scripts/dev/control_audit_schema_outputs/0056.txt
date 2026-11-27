@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +data-query --base-id base-id-smoke --dsl 1.0.0 --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--dsl JSON 解析失败: invalid character '.' after top-level value"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet update-float-image --float-image-id float-image-id-smoke --node https://example.com --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--file、--src、--range、--width、--height、--offset-x、--offset-y 至少必须提供一个"
+  }
+}

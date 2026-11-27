@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain +list-pools
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 0,
+    "currentPage": 1,
+    "items": [],
+    "pageSize": 20,
+    "totalCount": 0
+  },
+  "meta": {
+    "count": 0,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

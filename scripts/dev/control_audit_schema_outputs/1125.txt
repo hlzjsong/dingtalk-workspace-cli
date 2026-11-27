@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail +find-mail-user --query query-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"errorCode\":\"1001\",\"errorMsg\":\"User has no org email account\",\"success\":\"false\",\"users\":null}"
+  }
+}
+

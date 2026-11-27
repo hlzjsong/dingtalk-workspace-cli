@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag capability skill create --agent-uuid agent-uuid-smoke --file /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "skill create validate 阶段失败: 参数 --file 必须使用 .zip 扩展名"
+  }
+}

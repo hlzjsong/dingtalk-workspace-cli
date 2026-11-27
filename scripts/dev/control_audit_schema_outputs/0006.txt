@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aicard explain
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_positionals",
+    "exit_code": 3,
+    "message": "requires at least 1 arg(s), only received 0"
+  }
+}
+

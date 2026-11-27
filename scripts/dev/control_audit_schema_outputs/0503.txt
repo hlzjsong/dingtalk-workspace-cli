@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-resource-download --resource-id /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "媒体/内容类型下载需要 --message-id；会话可自动解析；独立文件使用--type fileId"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact label update-member-scope --depts depts-smoke --id 1 --user user-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--depts \"depts-smoke\" 不是有效整数: strconv.ParseInt: parsing \"depts-smoke\": invalid syntax"
+  }
+}

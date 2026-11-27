@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws todo +get --task-id task-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "500",
+    "message": "NewTodoService#getTodoDetailByUser taskId is null",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "operation": "tools/call",
+    "server_key": "todo",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

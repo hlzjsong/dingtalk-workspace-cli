@@ -1,0 +1,4 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +base-get --base-id base-id-smoke
+
+
+{"code":"PAT_ORG_POLICY_DENIED","data":{"action":"contact_org_admin","agentCode":"qoder","authRequestId":null,"channelClientId":"dingmb********bbjv3g","channelClientName":"其他渠道","clientId":"dingmb********bbjv3g","clientSecret":null,"controlLevel":"COMMAND","desc":null,"flowId":null,"grantOptions":null,"hint":"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。","message":"指令未启用","openBrowser":false,"policy":"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN","policyDesc":"指令未启用","policyScope":"APPLICATION","reasonCode":"COMMAND_INACTIVE","requiredScopes":null,"retryable":false,"sceneId":"","scope":"aitable.base:get","scopeName":"获取表格信息","toolName":"get_base","unifiedAppId":null,"uri":null},"success":false}

@@ -1,0 +1,10 @@
+$ ./dws aitable +chart-create --base-id ProbeBase00000000000000000000000 --dashboard-id d1 --config {"chartType":"line"} --layout {} --yes
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "layout.x 是必填字段"
+  }
+}

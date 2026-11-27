@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar busy search --end 2027-01-15T11:00:00+08:00 --start 2027-01-15T10:00:00+08:00
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_MISSING_PARAM] --users 与 --rooms 至少指定其一\n  hint: 查询用户闲忙用 --users userId1,userId2；查询会议室闲忙用 --rooms roomId1,roomId2；两者可同时指定"
+  }
+}

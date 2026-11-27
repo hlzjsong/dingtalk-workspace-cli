@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet create-float-image --height 1 --node https://example.com --range A1:B2 --sheet-id sheet-id-smoke --width 1
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--file 与 --src 必须且只能提供一个"
+  }
+}

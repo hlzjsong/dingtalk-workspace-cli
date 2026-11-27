@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat thread add-text-emotion --background-id background-id-smoke --conversation-id conversation-id-smoke --emotion-id emotion-id-smoke --emotion-name SchemaSmoke --message-id schema smoke --text text-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "完整回答只把原错误明确指出的问题作为已知事实；其余字段和对象一律标为尚未验证。标识名称及测试字样只用于定位，无法证明有效性或测试结果。批量消息查询参数校验失败。消息标识无效时，先确认原会话和大致时间或内容，从原会话重新定位消息，再使用查询得到的标识读取详情。标识列表为空或数量超限时按原错误修正查询范围。本次查询失败无法证明消息不存在。",
+    "hint": "请求未通过后端参数校验；请核对当前 leaf Help/Schema 和稳定 ID 类型后重试。",
+    "message": "invalid openMsgId: schema smoke",
+    "operation": "tools/call",
+    "origin": "dingtalk_api",
+    "reason": "invalid_request",
+    "retryable": false,
+    "server_error_code": "PARAM_ERROR",
+    "server_key": "im",
+    "stage": "tool_validation"
+  }
+}

@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat category rename --category-id 1 --title SchemaSmoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "原目标属于系统分类，请按原错误核对允许的操作范围。",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "system category cannot be renamed",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "system_category_operation_forbidden",
+    "server_key": "im"
+  }
+}

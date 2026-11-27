@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +flag-create
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请至少指定 --message-id、--message-ids 之一"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +import-file --base-id ProbeBase00000000000000000000000 --file /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--file 仅支持 CSV、XLS 或 XLSX"
+  }
+}

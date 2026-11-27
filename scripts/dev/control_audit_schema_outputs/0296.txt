@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable workflow history --base-id base-id-smoke --workflow-id workflow-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] Cannot resolve base 'base-id-smoke', please check if the baseId is valid (code: BASE_NOT_FOUND)"
+  }
+}

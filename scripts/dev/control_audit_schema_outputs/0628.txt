@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message update-card --biz-id biz-id-smoke --content schema smoke --flow-status flow-status-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--flow-status 必须在 1-5 之间"
+  }
+}

@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract record quantity-by-type
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "accountPayingQuantity": 0,
+    "accountReceivingQuantity": 0,
+    "allQuantity": 0,
+    "approvingQuantity": 0,
+    "archiveConfirmingQuantity": 0,
+    "archivedQuantity": 0,
+    "archivingQuantity": 0,
+    "expireQuantity": 0,
+    "invoiceDrawingQuantity": 0,
+    "invoiceReceivingQuantity": 0,
+    "signingQuantity": 0
+  },
+  "success": true
+}
+

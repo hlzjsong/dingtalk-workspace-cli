@@ -1,0 +1,39 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +unread-chats
+
+{
+  "conversations": [
+    {
+      "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+      "name": "开放平台稳定性告警群"
+    },
+    {
+      "conversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g=",
+      "name": "邮箱助手"
+    },
+    {
+      "conversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+      "name": "智能开放技术团队"
+    },
+    {
+      "conversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+      "name": "集团dws 对接"
+    },
+    {
+      "conversationId": "cidIbiBZy+2B+UojwRoj5+P3A==",
+      "name": "钉钉配置人员群"
+    },
+    {
+      "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+      "name": "Claude Code&&Codex经验交流分享"
+    },
+    {
+      "conversationId": "cidkM6LA5a6oCH90NeRt4C9eA==",
+      "name": "行业化-基础消防群"
+    },
+    {
+      "conversationId": "ciduhzQrhh5415xIOT3pvbyLA==",
+      "name": "胜利测试幼儿园"
+    }
+  ]
+}
+

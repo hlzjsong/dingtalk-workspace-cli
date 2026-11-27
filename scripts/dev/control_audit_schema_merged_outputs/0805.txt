@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev connect status --robot-client-id mock-test
+
+╭──────────────────────────────────────────────────╮
+│ connect status                                   │
+├──────────────────────────────────────────────────┤
+│ state:  not_running                              │
+│ detail: no connector heartbeat found             │
+│ super:  none (foreground or external)            │
+╰──────────────────────────────────────────────────╯
+

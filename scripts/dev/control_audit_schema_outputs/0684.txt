@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact dept invite-audit --dept dept-smoke --no-audit
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "flag --dept must be an integer: strconv.ParseInt: parsing \"dept-smoke\": invalid syntax"
+  }
+}

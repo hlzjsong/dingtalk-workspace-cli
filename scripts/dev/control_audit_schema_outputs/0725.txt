@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact user update-self
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "至少需要一个修改项：--nick 或 --avatar-file-id"
+  }
+}

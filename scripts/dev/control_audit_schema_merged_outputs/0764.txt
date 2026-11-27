@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract subject import --file-id /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "importStatus": "2"
+  },
+  "success": true
+}
+

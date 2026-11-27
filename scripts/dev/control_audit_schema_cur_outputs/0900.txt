@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag run trace --agent-uuid agent-uuid-smoke --source-id schema smoke --source-type im_message
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": true,
+    "server_error_code": "ERROR",
+    "server_key": "deap-dev",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。DeapResult.success当前值：false， 预期值：true，所有值：{\"success\":false,\"errorCode\":\"NOT_FOUND\",\"errorMsg\":\"source mapping not found\"} ",
+    "trace_id": "213d1ca017955275858051434e06ff"
+  }
+}

@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat search-common --nicks nicks-smoke
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "groups": [],
+    "hasMore": false
+  },
+  "success": true
+}
+

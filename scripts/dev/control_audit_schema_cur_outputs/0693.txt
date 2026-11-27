@@ -1,0 +1,130 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact ext-field list
+
+{
+  "arguments": [],
+  "result": [
+    {
+      "attrType": null,
+      "clientDisplay": true,
+      "code": "name",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "姓名",
+      "orgSelfTag": false,
+      "required": true
+    },
+    {
+      "attrType": null,
+      "clientDisplay": true,
+      "code": "email",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "邮箱",
+      "orgSelfTag": false,
+      "required": true
+    },
+    {
+      "attrType": null,
+      "clientDisplay": true,
+      "code": "title",
+      "desensitizeShow": null,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "职位",
+      "orgSelfTag": false,
+      "required": null
+    },
+    {
+      "attrType": null,
+      "clientDisplay": true,
+      "code": "dept",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "部门",
+      "orgSelfTag": false,
+      "required": true
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "managerStaffId",
+      "desensitizeShow": false,
+      "isSearch": false,
+      "modifiable": false,
+      "name": "直属主管",
+      "orgSelfTag": false,
+      "required": false
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "mobile",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "手机号",
+      "orgSelfTag": false,
+      "required": true
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "extNumber",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "分机号",
+      "orgSelfTag": false,
+      "required": false
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "workStation",
+      "desensitizeShow": false,
+      "isSearch": false,
+      "modifiable": false,
+      "name": "办公地点",
+      "orgSelfTag": false,
+      "required": false
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "remark",
+      "desensitizeShow": false,
+      "isSearch": false,
+      "modifiable": false,
+      "name": "备注",
+      "orgSelfTag": false,
+      "required": false
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "hiredDate",
+      "desensitizeShow": false,
+      "isSearch": false,
+      "modifiable": false,
+      "name": "入职时间",
+      "orgSelfTag": false,
+      "required": false
+    },
+    {
+      "attrType": null,
+      "clientDisplay": false,
+      "code": "jobNumber",
+      "desensitizeShow": false,
+      "isSearch": true,
+      "modifiable": false,
+      "name": "工号",
+      "orgSelfTag": false,
+      "required": false
+    }
+  ],
+  "success": true
+}
+

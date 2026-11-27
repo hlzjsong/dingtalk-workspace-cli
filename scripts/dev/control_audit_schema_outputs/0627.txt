@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message update-a2ui-card --biz-id biz-id-smoke --content [] --flow-status PROCESSING
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--content must contain at least one message"
+  }
+}

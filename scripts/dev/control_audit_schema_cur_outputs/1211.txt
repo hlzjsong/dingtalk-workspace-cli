@@ -1,0 +1,25 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +transcript
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "minutes_transcript_incomplete",
+    "exit_code": 1,
+    "message": "逐字稿读取不完整：已读取 0 页、0 个段落",
+    "hint": "使用 meta.pagination.next_token 继续读取；若该字段缺失，请从当前听记首页重试。",
+    "operation": "minutes/get_minutes_transcription",
+    "origin": "mcp",
+    "stage": "pagination",
+    "execution_started": true,
+    "details": {
+      "cause": "fetch minutes transcript page 1: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"minutes.get:transcription\",\"scopeName\":\"获取转写原文\",\"toolName\":\"get_minutes_transcription\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}",
+      "pages": 0,
+      "paragraphCount": 0,
+      "taskUuid": "7632756964353436383634333333343034345f3734373232353033365f35"
+    },
+    "technical_detail": "fetch minutes transcript page 1: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"minutes.get:transcription\",\"scopeName\":\"获取转写原文\",\"toolName\":\"get_minutes_transcription\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}"
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable record stats --base-id base-id-smoke --stats [] --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--stats 至少需要一个统计项"
+  }
+}

@@ -1,0 +1,10 @@
+$ ./dws aitable +app-block-create --base-id ProbeBase00000000000000000000000 --page-id page1 --config {"chartType":"line"} --layout {} --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "layout.x 是必填字段"
+  }
+}

@@ -1,0 +1,10 @@
+$ ./dws dingtalk-tag capability mcp create --agent-uuid agent1 --config-file artifacts/fixparam-fixtures/mcp-config.json --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "config-file 根节点 configString 必须是非空字符串；不要包装在 config 中"
+  }
+}

@@ -1,0 +1,145 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group list-all
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "groups": [
+      {
+        "channel": false,
+        "createAt": "2019-11-10 23:56:14",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 1,
+        "myRole": "群主",
+        "openConversationId": "cidWULVx3Qb25srvT28UMOUKA==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN",
+        "title": "新手体验群"
+      },
+      {
+        "channel": false,
+        "createAt": "2020-02-12 19:23:41",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 2,
+        "myRole": "普通成员",
+        "openConversationId": "ciddT4RxwYLA2EwQUTG2zSEEw==",
+        "ownerOpenDingtalkId": "DgW97H15RbE62Z5KTRDtdJDL0vPTtdIpN",
+        "title": "百世末端站点i背调服务群"
+      },
+      {
+        "channel": false,
+        "createAt": "2023-12-25 18:44:33",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 2,
+        "myRole": "普通成员",
+        "openConversationId": "cid7HQnOGWovOPRAplNesteEA==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjzJhiSGhsOHogG7JsqENkt0C",
+        "title": "陈松的阿里HR小管家"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-01-15 10:33:10",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 9,
+        "myRole": "普通成员",
+        "openConversationId": "cidqtlmRHTOUJS8NvlYmElwJg==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjykF2jQhHZwbzoRtgzDmAFL",
+        "title": "工作通知:钉钉"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-01-18 09:26:11",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 5,
+        "myRole": "普通成员",
+        "openConversationId": "cidx/ckCcptlYCt1w98jrOuiA==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjwziimRBP83PiiRllYNxUpYXp",
+        "title": "工作通知:金山小学2年级1班"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-01-18 14:19:26",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 7,
+        "myRole": "普通成员",
+        "openConversationId": "cidfVqYIifdwruppA88jnMYpQ==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjxSCI9iPpKT8EJGnVR5ASS5e",
+        "title": "工作通知:家校测试"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-01-23 16:28:36",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 3,
+        "myRole": "普通成员",
+        "openConversationId": "cidsKmrlblnawnIYeoqrlolcg==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjyrKPvEcu0C2FEptTmogcJF",
+        "title": "入班申请问题沟通排查"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-01-31 16:16:01",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 12,
+        "myRole": "普通成员",
+        "openConversationId": "cid01DtRclpDr4y0mL+AmUB3Q==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjzn7XmwkCDZLiiiSv5OeJe70h",
+        "title": "工作通知:赤水教育中心"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-02-21 10:22:58",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 6,
+        "myRole": "普通成员",
+        "openConversationId": "cidq6US1iWFYaOdPlFvutennA==",
+        "ownerOpenDingtalkId": "Da9UYIASejnxnkBO6TP4Eq78cZhk3htv8",
+        "title": "卡越对接交流群"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-02-22 14:49:42",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 21,
+        "myRole": "普通成员",
+        "openConversationId": "cideWIwTZGHjZNB/AQGeOgukQ==",
+        "ownerOpenDingtalkId": "D8CKHb4Hw8wo64gqGWiS0iPE56Bdm3FRlKd",
+        "title": "校宝赛事上钉对接"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-02-23 16:29:53",
+        "groupType": "NORMAL_GROUP",
+        "memberCount": 23,
+        "myRole": "普通成员",
+        "openConversationId": "cidQuI/t+LT5zK3jHdGjTjk9Q==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjxnYfIenSTbAiicMryQZo11y",
+        "title": "【尖角班68期】与钉钉更“进”一步"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-02-28 18:01:14",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 9,
+        "myRole": "普通成员",
+        "openConversationId": "cidBq9KxQhaMcHRVebq2W7f/A==",
+        "ownerOpenDingtalkId": "DPfii3ZiSNpIjzxR40jvllZZ2xNiSqxlrFQG",
+        "title": "工作通知:五年级1班(打卡测试)"
+      },
+      {
+        "channel": false,
+        "createAt": "2024-03-05 16:39:51",
+        "groupType": "UNKNOWN_TYPE",
+        "memberCount": 4,
+        "myRole": "普通成员",
+        "openConversationId": "cidFCNckA+npcBuiq9HOXrRKA==",
+        "ownerOpenDingtalkId": "D3U46r3zqXdQ64gqGWiS0iPE56Bdm3FRlKd",
+        "title": "工作通知:钉钉（中国）信息技术有限公司"
+      }
+    ],
+    "hasMore": true,
+    "nextCursor": 1710381461588
+  },
+  "success": true
+}
+

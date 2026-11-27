@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa +pending
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 0,
+    "pending": []
+  },
+  "meta": {
+    "count": 0
+  }
+}
+

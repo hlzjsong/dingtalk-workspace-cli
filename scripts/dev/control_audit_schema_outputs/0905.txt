@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc +background-update --color color-smoke --node https://example.com
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--color 必须是 #RRGGBB"
+  }
+}

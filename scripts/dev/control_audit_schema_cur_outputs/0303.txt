@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +check-result --end 2027-01-15T11:00:00+08:00 --start 2027-01-15T10:00:00+08:00 --users value1,value2
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_parameters",
+    "exit_code": 3,
+    "message": "--start 日期格式错误，应为 YYYY-MM-DD: parsing time \"2027-01-15T10:00:00+08:00\": extra text: \"T10:00:00+08:00\""
+  }
+}
+

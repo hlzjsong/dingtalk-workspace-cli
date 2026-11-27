@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance summary --date 2026-07-09 10:00:00 --stats-type app --user user-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": true,
+    "server_error_code": "ERROR",
+    "server_key": "attendance-wukong",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。root.success当前值：false， 预期值：true，所有值：{\"code\":\"C0002\",\"success\":false,\"message\":\"统计类型错误\"} ",
+    "trace_id": "212b872a17955286601993130e097a"
+  }
+}

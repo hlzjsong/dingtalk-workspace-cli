@@ -1,0 +1,7 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag manage list
+
+{
+  "data": [],
+  "success": true
+}
+

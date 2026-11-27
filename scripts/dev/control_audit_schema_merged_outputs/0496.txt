@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-query-send-status --open-task-id open-task-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "发送结果未知。可按原会话、发送时段和内容核验；查询为空或失败仍不能确认发送失败。\n建议操作：dws chat +chat-messages",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "任务编号解析未取得结果，请稍后查询",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": true,
+    "server_error_code": "TASK_ID_DECODE_UNAVAILABLE",
+    "server_key": "im"
+  }
+}

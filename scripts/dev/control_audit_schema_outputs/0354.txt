@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance rules --date 2026-07-09
+
+{
+  "errorCode": "0",
+  "errorMessage": "success",
+  "result": {
+    "data": [
+      {
+        "id": null,
+        "text": "管理员尚未为你设置考勤组",
+        "type": "label"
+      },
+      {
+        "id": null,
+        "text": "如有疑问，请联系管理员",
+        "type": "label"
+      }
+    ]
+  },
+  "success": true
+}
+

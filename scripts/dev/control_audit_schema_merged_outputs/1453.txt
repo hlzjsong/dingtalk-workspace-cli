@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard export --node https://example.com --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] {\"errorCode\":\"invalidRequest.inputArgs.invalid\",\"errorMsg\":\"nodeId URL 格式不合法，期望格式：https://alidocs.dingtalk.com/i/nodes/{dentryUuid}，其中 dentryUuid 为 32 位字母数字字符串。收到：https://example.com\",\"logId\":\"213d1ca017955279696275115e06de\",\"success\":true}"
+  }
+}

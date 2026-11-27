@@ -1,0 +1,7 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar acl list
+
+{
+  "acls": [],
+  "success": true
+}
+

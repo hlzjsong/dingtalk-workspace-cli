@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain profile query --data-queries [] --work-no work-no-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--data-queries must be a non-empty JSON array"
+  }
+}

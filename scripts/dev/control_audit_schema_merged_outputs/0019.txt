@@ -1,0 +1,45 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +app-block-get --base-id base-id-smoke --page-id page-id-smoke --widget-id widget-id-smoke
+
+
+{
+  "error": {
+    "category": "api",
+    "cause": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"BASE_NOT_FOUND\",\"details\":{\"baseId\":\"base-id-smoke\"},\"message\":\"baseId does not identify an accessible Base\",\"retryable\":false,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to get App Widget\"}",
+    "code": 1,
+    "details": {
+      "result": {
+        "contractVersion": "aitable.composite.v1",
+        "operation": "app_block_get",
+        "status": "unknown",
+        "executed": true,
+        "retryable": false,
+        "resolved": {
+          "baseId": "base-id-smoke",
+          "pageId": "page-id-smoke",
+          "widgetId": "widget-id-smoke"
+        },
+        "plan": [
+          {
+            "index": 1,
+            "name": "读取准确应用 Widget 配置与布局",
+            "tool": "get_app_widget",
+            "status": "planned",
+            "arguments": {
+              "baseId": "base-id-smoke",
+              "pageId": "page-id-smoke",
+              "widgetId": "widget-id-smoke"
+            }
+          }
+        ]
+      }
+    },
+    "execution_started": true,
+    "hint": "inspect error.details.result before retrying; unknown means the remote effect could not be proven",
+    "message": "AI Table composite app_block_get ended with status unknown",
+    "operation": "aitable.app_block_get",
+    "origin": "mcp",
+    "reason": "aitable_composite_unknown",
+    "retryable": false,
+    "stage": "composite_execution"
+  }
+}

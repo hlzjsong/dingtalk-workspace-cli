@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +unshare --member-uids value1,value2
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --id、--ids 之一"
+  }
+}

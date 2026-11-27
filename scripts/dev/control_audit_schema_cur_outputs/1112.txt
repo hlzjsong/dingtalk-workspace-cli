@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain talent-pool employees --pool-code pool-code-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "无人才池查看权限!",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "2002",
+    "server_key": "hrbrain",
+    "trace_id": "213d1ca017955277806904786e0720"
+  }
+}

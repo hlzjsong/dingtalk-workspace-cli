@@ -1,0 +1,8 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +base-search --query query-smoke
+
+{
+  "bases": [],
+  "count": 0,
+  "hasMore": false
+}
+

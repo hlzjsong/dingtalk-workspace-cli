@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +conflicts
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "conflictCount": 0,
+    "conflicts": [],
+    "date": "2026-11-24",
+    "eventCount": 3,
+    "hasConflict": false
+  }
+}
+

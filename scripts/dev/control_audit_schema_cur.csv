@@ -1,0 +1,1503 @@
+dws_cmd,canonical_path,effect,confirmation,control_bucket,code,reason_code,reached_gateway,gateway_rpc_names,exit_code
+agoal +contract-fields,agoal.shortcut_contract_fields,read,not_required,api_or_business_error,,,True,list_op_contract_fields,1
+agoal +obj-template-list,agoal.shortcut_obj_template_list,read,not_required,api_or_business_error,,,True,list_obj_template,1
+agoal +report-statistics-list,agoal.shortcut_report_statistics_list,read,not_required,api_or_business_error,,,True,list_report_statistics,1
+agoal +report-submit-detail,agoal.shortcut_report_submit_detail,read,not_required,api_or_business_error,,,True,get_submit_detail,1
+agoal +user-rules,agoal.shortcut_user_rules,read,not_required,api_or_business_error,,,True,get_user_rules,1
+aicard explain,aicard.explain,read,not_required,local_validation,,,False,,3
+aicard lint,aicard.lint,read,not_required,local_validation,,,False,,3
+aicard preview,aicard.preview,write,not_required,local_validation,,,False,,3
+aisearch +search-behavior,aisearch.shortcut_search_behavior,read,not_required,api_or_business_error,1,,False,,1
+aisearch +search-enterprise,aisearch.shortcut_search_enterprise,read,not_required,api_or_business_error,1,,False,,1
+aisearch +search-person,aisearch.shortcut_search_person,read,not_required,denied_permission,,COMMAND_INACTIVE,True,enterprise_person_search,4
+aisearch behavior,aisearch.search_enterprise_behavior,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_enterprise_behavior,4
+aisearch enterprise,aisearch.search_enterprise,read,not_required,ok,,,True,search_enterprise,0
+aisearch person,aisearch.enterprise_person_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,enterprise_person_search,4
+aitable +advperm-disable,aitable.shortcut_advperm_disable,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +advperm-enable,aitable.shortcut_advperm_enable,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-block-create,aitable.shortcut_app_block_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-block-delete,aitable.shortcut_app_block_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +app-block-get,aitable.shortcut_app_block_get,read,not_required,api_or_business_error,1,,True,get_app_widget,1
+aitable +app-block-list,aitable.shortcut_app_block_list,read,not_required,api_or_business_error,1,,True,list_page_widgets,1
+aitable +app-block-update,aitable.shortcut_app_block_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-get,aitable.shortcut_app_get,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-page-create,aitable.shortcut_app_page_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-page-delete,aitable.shortcut_app_page_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +app-page-get,aitable.shortcut_app_page_get,read,not_required,api_or_business_error,1,,True,get_app_page,1
+aitable +app-page-list,aitable.shortcut_app_page_list,write,user_required,gated_confirmation,3,,False,,3
+aitable +app-page-update,aitable.shortcut_app_page_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +attachment-put,aitable.shortcut_attachment_put,write,user_required,gated_confirmation,3,,False,,3
+aitable +attachment-remove,aitable.shortcut_attachment_remove,write,user_required,gated_confirmation,3,,False,,3
+aitable +attachment-upload,aitable.shortcut_attachment_upload,write,user_required,gated_confirmation,3,,False,,3
+aitable +base-bootstrap,aitable.shortcut_base_bootstrap,write,user_required,gated_confirmation,3,,False,,3
+aitable +base-copy,aitable.shortcut_base_copy,write,user_required,gated_confirmation,3,,False,,3
+aitable +base-delete,aitable.shortcut_base_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +base-get,aitable.shortcut_base_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_base,4
+aitable +base-get-primary-doc-id,aitable.shortcut_base_get_primary_doc_id,read,not_required,api_or_business_error,1,,True,get_cell_doc,1
+aitable +base-list,aitable.shortcut_base_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_bases,4
+aitable +base-schema-snapshot,aitable.shortcut_base_schema_snapshot,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_base,4
+aitable +base-search,aitable.shortcut_base_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_bases,4
+aitable +base-update,aitable.shortcut_base_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +chart-create,aitable.shortcut_chart_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +chart-delete,aitable.shortcut_chart_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +chart-get,aitable.shortcut_chart_get,read,not_required,api_or_business_error,1,,True,get_chart,1
+aitable +chart-share-get,aitable.shortcut_chart_share_get,read,not_required,api_or_business_error,1,,True,get_chart_share,1
+aitable +chart-share-update,aitable.shortcut_chart_share_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +chart-update,aitable.shortcut_chart_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +chart-widgets-example,aitable.shortcut_chart_widgets_example,read,not_required,ok,,,True,get_dashboard_widgets_example,0
+aitable +dashboard-arrange,aitable.shortcut_dashboard_arrange,write,user_required,gated_confirmation,3,,False,,3
+aitable +dashboard-config-example,aitable.shortcut_dashboard_config_example,read,not_required,ok,,,True,get_dashboard_config_example,0
+aitable +dashboard-create,aitable.shortcut_dashboard_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +dashboard-delete,aitable.shortcut_dashboard_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +dashboard-get,aitable.shortcut_dashboard_get,read,not_required,api_or_business_error,1,,True,get_dashboard,1
+aitable +dashboard-list,aitable.shortcut_dashboard_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_base,4
+aitable +dashboard-share-get,aitable.shortcut_dashboard_share_get,read,not_required,api_or_business_error,1,,True,get_dashboard_share,1
+aitable +dashboard-share-update,aitable.shortcut_dashboard_share_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +dashboard-update,aitable.shortcut_dashboard_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +data-query,aitable.shortcut_data_query,read,not_required,local_validation,5,,False,,5
+aitable +datasource-create,aitable.shortcut_datasource_create,write,not_required,api_or_business_error,1,,True,create_datasource,1
+aitable +datasource-get-config,aitable.shortcut_datasource_get_config,read,not_required,api_or_business_error,1,,True,get_datasource_config,1
+aitable +datasource-get-fields,aitable.shortcut_datasource_get_fields,read,not_required,api_or_business_error,1,,True,get_datasource_fields,1
+aitable +datasource-list-sources,aitable.shortcut_datasource_list_sources,read,not_required,api_or_business_error,1,,True,list_datasource_sources,1
+aitable +datasource-sync,aitable.shortcut_datasource_sync,write,not_required,api_or_business_error,1,,True,run_datasource_sync,1
+aitable +datasource-sync-status,aitable.shortcut_datasource_sync_status,read,not_required,api_or_business_error,1,,True,get_datasource_sync_status,1
+aitable +datasource-update,aitable.shortcut_datasource_update,write,not_required,local_validation,3,,False,,3
+aitable +export-data,aitable.shortcut_export_data,read,not_required,local_validation,5,,False,,5
+aitable +field-create,aitable.shortcut_field_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +field-delete,aitable.shortcut_field_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +field-get,aitable.shortcut_field_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable +field-run-ai,aitable.shortcut_field_run_ai,write,user_required,gated_confirmation,3,,False,,3
+aitable +field-update,aitable.shortcut_field_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +find-record,aitable.shortcut_find_record,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_records,4
+aitable +form-create,aitable.shortcut_form_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +form-delete,aitable.shortcut_form_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +form-field-hide,aitable.shortcut_form_field_hide,write,user_required,gated_confirmation,3,,False,,3
+aitable +form-field-list,aitable.shortcut_form_field_list,read,not_required,api_or_business_error,1,,True,list_form_fields,1
+aitable +form-field-update,aitable.shortcut_form_field_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +form-get,aitable.shortcut_form_get,read,not_required,api_or_business_error,1,,True,list_form_views,1
+aitable +form-list,aitable.shortcut_form_list,read,not_required,api_or_business_error,1,,True,list_form_views,1
+aitable +form-questions-remove,aitable.shortcut_form_questions_remove,write,user_required,gated_confirmation,3,,False,,3
+aitable +form-share-get,aitable.shortcut_form_share_get,read,not_required,api_or_business_error,,,True,get_share_form_config,1
+aitable +form-share-update,aitable.shortcut_form_share_update,write,user_required,local_validation,,,False,,3
+aitable +form-submit,aitable.shortcut_form_submit,write,user_required,gated_confirmation,3,,False,,3
+aitable +form-update,aitable.shortcut_form_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +import-data,aitable.shortcut_import_data,write,user_required,gated_confirmation,3,,False,,3
+aitable +import-file,aitable.shortcut_import_file,write,user_required,local_validation,3,,False,,3
+aitable +import-upload,aitable.shortcut_import_upload,write,user_required,gated_confirmation,3,,False,,3
+aitable +list-tables,aitable.shortcut_list_tables,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_tables,4
+aitable +record-batch-create,aitable.shortcut_record_batch_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +record-bulk-patch,aitable.shortcut_record_bulk_patch,write,user_required,gated_confirmation,3,,False,,3
+aitable +record-delete,aitable.shortcut_record_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +record-download-attachment,aitable.shortcut_record_download_attachment,read,not_required,local_validation,5,,False,,5
+aitable +record-history-list,aitable.shortcut_record_history_list,read,not_required,api_or_business_error,1,,True,query_record_history,1
+aitable +record-primary-doc-create,aitable.shortcut_record_primary_doc_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +record-primary-doc-get,aitable.shortcut_record_primary_doc_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable +record-query,aitable.shortcut_record_query,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_records,4
+aitable +record-query-empty,aitable.shortcut_record_query_empty,read,not_required,api_or_business_error,1,,True,query_empty_records,1
+aitable +record-share-links,aitable.shortcut_record_share_links,read,not_required,ok,,,True,get_record_share_url,0
+aitable +record-share-url,aitable.shortcut_record_share_url,read,not_required,ok,,,True,get_record_share_url,0
+aitable +record-update,aitable.shortcut_record_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +record-upsert,aitable.shortcut_record_upsert,write,user_required,gated_confirmation,3,,False,,3
+aitable +record-upsert-by-key,aitable.shortcut_record_upsert_by_key,write,user_required,local_validation,3,,False,,3
+aitable +record-write-result,aitable.shortcut_record_write_result,read,not_required,local_validation,,,False,,3
+aitable +resolve-base,aitable.shortcut_resolve_base,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_bases,4
+aitable +resolve-field,aitable.shortcut_resolve_field,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable +resolve-table,aitable.shortcut_resolve_table,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_tables,4
+aitable +resolve-view,aitable.shortcut_resolve_view,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable +role-create,aitable.shortcut_role_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +role-delete,aitable.shortcut_role_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +role-get,aitable.shortcut_role_get,read,not_required,api_or_business_error,1,,True,get_role,1
+aitable +role-list,aitable.shortcut_role_list,read,not_required,api_or_business_error,1,,True,list_roles,1
+aitable +role-update,aitable.shortcut_role_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +section-create,aitable.shortcut_section_create,write,user_required,gated_confirmation,3,,False,,3
+aitable +section-delete,aitable.shortcut_section_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +section-list-empty,aitable.shortcut_section_list_empty,read,not_required,api_or_business_error,1,,True,list_empty_sections,1
+aitable +section-list-nodes,aitable.shortcut_section_list_nodes,read,not_required,api_or_business_error,1,,True,list_nsheet_nodes,1
+aitable +section-move-node,aitable.shortcut_section_move_node,write,user_required,gated_confirmation,3,,False,,3
+aitable +section-rename,aitable.shortcut_section_rename,write,user_required,gated_confirmation,3,,False,,3
+aitable +section-reorder,aitable.shortcut_section_reorder,write,user_required,gated_confirmation,3,,False,,3
+aitable +table-bootstrap,aitable.shortcut_table_bootstrap,write,user_required,gated_confirmation,,,False,,3
+aitable +table-copy,aitable.shortcut_table_copy,write,user_required,gated_confirmation,3,,False,,3
+aitable +table-delete,aitable.shortcut_table_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +table-get,aitable.shortcut_table_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_tables,4
+aitable +table-update,aitable.shortcut_table_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +template-search,aitable.shortcut_template_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_templates,4
+aitable +url-resolve,aitable.shortcut_url_resolve,read,not_required,local_validation,3,,False,,3
+aitable +view-delete,aitable.shortcut_view_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +view-duplicate,aitable.shortcut_view_duplicate,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-get,aitable.shortcut_view_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable +view-get-frozen-cols,aitable.shortcut_view_get_frozen_cols,read,not_required,api_or_business_error,1,,True,get_frozen_columns_of_view,1
+aitable +view-get-lock,aitable.shortcut_view_get_lock,read,not_required,api_or_business_error,1,,True,get_view_lock_status,1
+aitable +view-get-row-height,aitable.shortcut_view_get_row_height,read,not_required,api_or_business_error,1,,True,get_cell_height_of_view,1
+aitable +view-lock,aitable.shortcut_view_lock,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-preset-apply,aitable.shortcut_view_preset_apply,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-set-fill-color-rule,aitable.shortcut_view_set_fill_color_rule,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-set-frozen-cols,aitable.shortcut_view_set_frozen_cols,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-set-row-height,aitable.shortcut_view_set_row_height,write,user_required,gated_confirmation,3,,False,,3
+aitable +view-update,aitable.shortcut_view_update,write,user_required,gated_confirmation,3,,False,,3
+aitable +workflow-deploy,aitable.shortcut_workflow_deploy,write,user_required,gated_confirmation,3,,False,,3
+aitable +workflow-disable,aitable.shortcut_workflow_disable,destructive,user_required,gated_confirmation,3,,False,,3
+aitable +workflow-enable,aitable.shortcut_workflow_enable,write,user_required,gated_confirmation,3,,False,,3
+aitable +workflow-get,aitable.shortcut_workflow_get,read,not_required,api_or_business_error,1,,True,get_workflow,1
+aitable +workflow-list,aitable.shortcut_workflow_list,read,not_required,api_or_business_error,1,,True,list_workflows,1
+aitable advperm disable,aitable.advperm_disable,write,user_required,gated_confirmation,3,,False,,3
+aitable advperm enable,aitable.advperm_enable,write,not_required,api_or_business_error,1,,True,set_advanced_permission,1
+aitable advperm role-create,aitable.advperm_role_create,write,not_required,api_or_business_error,1,,True,create_role,1
+aitable advperm role-delete,aitable.advperm_role_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable advperm role-get,aitable.advperm_role_get,read,not_required,api_or_business_error,1,,True,get_role,1
+aitable advperm role-list,aitable.advperm_role_list,read,not_required,api_or_business_error,1,,True,list_roles,1
+aitable advperm role-update,aitable.advperm_role_update,write,not_required,api_or_business_error,1,,True,patch_role,1
+aitable app get,aitable.app_get,write,not_required,api_or_business_error,,,True,get_app,1
+aitable app page create,aitable.app_page_create,write,not_required,api_or_business_error,,,True,create_app_page,1
+aitable app page delete,aitable.app_page_delete,destructive,user_required,gated_confirmation,,,False,,3
+aitable app page get,aitable.app_page_get,read,not_required,api_or_business_error,,,True,get_app_page,1
+aitable app page list,aitable.app_page_list,write,not_required,api_or_business_error,,,True,list_app_pages,1
+aitable app page move,aitable.app_page_move,write,not_required,api_or_business_error,,,True,move_app_page,1
+aitable app page update,aitable.app_page_update,write,not_required,local_validation,,,False,,3
+aitable app update,aitable.app_update,write,not_required,local_validation,,,False,,3
+aitable app widget create,aitable.app_widget_create,write,not_required,local_validation,,,False,,3
+aitable app widget delete,aitable.app_widget_delete,destructive,user_required,gated_confirmation,,,False,,3
+aitable app widget get,aitable.app_widget_get,read,not_required,api_or_business_error,,,True,get_app_widget,1
+aitable app widget list,aitable.app_widget_list,read,not_required,api_or_business_error,,,True,list_page_widgets,1
+aitable app widget update,aitable.app_widget_update,write,not_required,local_validation,,,False,,3
+aitable attachment remove,aitable.attachment_remove,destructive,user_required,local_validation,5,,False,,5
+aitable attachment upload,aitable.attachment_upload,write,not_required,denied_permission,,COMMAND_INACTIVE,True,prepare_attachment_upload,4
+aitable base copy,aitable.base_copy,write,not_required,api_or_business_error,1,,True,copy_base,1
+aitable base create,aitable.base_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_base,4
+aitable base delete,aitable.base_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable base get,aitable.base_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_base,4
+aitable base get-primary-doc-id,aitable.base_get_primary_doc_id,read,not_required,api_or_business_error,1,,True,get_cell_doc,1
+aitable base list,aitable.base_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_bases,4
+aitable base search,aitable.base_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_bases,4
+aitable base update,aitable.base_update,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_base,4
+aitable chart create,aitable.chart_create,write,not_required,local_validation,3,,False,,3
+aitable chart delete,aitable.chart_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable chart get,aitable.chart_get,read,not_required,api_or_business_error,1,,True,get_chart,1
+aitable chart share get,aitable.chart_share_get,read,not_required,api_or_business_error,1,,True,get_chart_share,1
+aitable chart share update,aitable.chart_share_update,write,not_required,api_or_business_error,1,,True,update_chart_share,1
+aitable chart update,aitable.chart_update,write,not_required,local_validation,3,,False,,3
+aitable chart widgets-example,aitable.chart_widgets_example,read,not_required,ok,,,True,get_dashboard_widgets_example,0
+aitable comment create,aitable.create_comment,write,not_required,local_validation,,,False,,3
+aitable comment delete,aitable.delete_comment,destructive,user_required,gated_confirmation,,,False,,3
+aitable comment list,aitable.list_comments,read,not_required,api_or_business_error,,,True,list_comments,1
+aitable comment reply,aitable.reply_comment,write,not_required,local_validation,,,False,,3
+aitable comment update,aitable.update_comment,write,not_required,local_validation,,,False,,3
+aitable create,aitable.create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_base,4
+aitable dashboard arrange,aitable.dashboard_arrange,write,not_required,api_or_business_error,1,,True,align_dashboard,1
+aitable dashboard config-example,aitable.dashboard_config_example,read,not_required,ok,,,True,get_dashboard_config_example,0
+aitable dashboard create,aitable.dashboard_create,write,not_required,api_or_business_error,1,,True,create_dashboard,1
+aitable dashboard delete,aitable.dashboard_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable dashboard get,aitable.dashboard_get,read,not_required,api_or_business_error,1,,True,get_dashboard,1
+aitable dashboard share get,aitable.dashboard_share_get,read,not_required,api_or_business_error,1,,True,get_dashboard_share,1
+aitable dashboard share update,aitable.dashboard_share_update,write,not_required,api_or_business_error,1,,True,update_dashboard_share,1
+aitable dashboard update,aitable.dashboard_update,write,not_required,api_or_business_error,1,,True,update_dashboard,1
+aitable datasource create,aitable.datasource_create,write,not_required,api_or_business_error,1,,True,create_datasource,1
+aitable datasource get-config,aitable.datasource_get_config,read,not_required,api_or_business_error,1,,True,get_datasource_config,1
+aitable datasource get-fields,aitable.datasource_get_fields,read,not_required,api_or_business_error,1,,True,get_datasource_fields,1
+aitable datasource list-sources,aitable.datasource_list_sources,read,not_required,api_or_business_error,1,,True,list_datasource_sources,1
+aitable datasource sync,aitable.datasource_sync,write,not_required,api_or_business_error,1,,True,run_datasource_sync,1
+aitable datasource sync-status,aitable.datasource_sync_status,read,not_required,api_or_business_error,1,,True,get_datasource_sync_status,1
+aitable datasource update,aitable.datasource_update,write,not_required,local_validation,3,,False,,3
+aitable entity search,aitable.entity_search,read,not_required,local_validation,,,False,,3
+aitable export data,aitable.export_data,read,not_required,local_validation,3,,False,,3
+aitable field create,aitable.field_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_fields,4
+aitable field delete,aitable.field_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable field get,aitable.field_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable field list,aitable.field_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable field run-ai,aitable.field_run_ai,write,not_required,api_or_business_error,1,,True,run_ai_field,1
+aitable field search-options,aitable.field_search_options,read,not_required,api_or_business_error,1,,True,search_field_options,1
+aitable field update,aitable.field_update,write,not_required,local_validation,5,,False,,5
+aitable form create,aitable.form_create,write,not_required,api_or_business_error,1,,True,create_form_view,1
+aitable form delete,aitable.form_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable form field hide,aitable.form_field_hide,write,not_required,local_validation,5,,False,,5
+aitable form field list,aitable.form_field_list,read,not_required,api_or_business_error,1,,True,list_form_fields,1
+aitable form field update,aitable.form_field_update,write,not_required,local_validation,5,,False,,5
+aitable form get,aitable.form_get,read,not_required,api_or_business_error,1,,True,list_form_views,1
+aitable form list,aitable.form_list,read,not_required,api_or_business_error,1,,True,list_form_views,1
+aitable form questions create,aitable.form_questions_create,write,not_required,local_validation,5,,False,,5
+aitable form questions delete,aitable.form_questions_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable form share get,aitable.form_share_get,read,not_required,api_or_business_error,,,True,get_share_form_config,1
+aitable form share notify,aitable.form_share_notify,write,user_required,gated_confirmation,3,,False,,3
+aitable form share update,aitable.form_share_update,write,not_required,local_validation,,,False,,3
+aitable form submit,aitable.form_submit,write,not_required,local_validation,3,,False,,3
+aitable form update,aitable.form_update,write,not_required,local_validation,5,,False,,5
+aitable import data,aitable.import_data,write,not_required,denied_permission,,COMMAND_INACTIVE,True,import_data,4
+aitable import upload,aitable.import_upload,write,not_required,denied_permission,,COMMAND_INACTIVE,True,prepare_import_upload,4
+aitable info,aitable.info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_base,4
+aitable list,aitable.list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_bases,4
+aitable psql,aitable.psql,read,not_required,local_validation,,,False,,3
+aitable record batch-update,aitable.record_batch_update,write,not_required,local_validation,5,,False,,5
+aitable record create,aitable.record_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_records,4
+aitable record create-sub,aitable.record_create_sub,write,not_required,api_or_business_error,1,,True,create_sub_records,1
+aitable record delete,aitable.record_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable record get,aitable.record_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_records,4
+aitable record group-stats,aitable.query_stats,read,not_required,local_validation,3,,False,,3
+aitable record history-list,aitable.record_history_list,read,not_required,api_or_business_error,1,,True,query_record_history,1
+aitable record ids,aitable.record_ids,read,not_required,api_or_business_error,,,True,query_record_ids,1
+aitable record primary-doc-create,aitable.record_primary_doc_create,write,not_required,api_or_business_error,1,,True,create_cell_doc,1
+aitable record primary-doc-get,aitable.record_primary_doc_get,read,not_required,api_or_business_error,1,,True,get_cell_doc,1
+aitable record query,aitable.query_records,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_records,4
+aitable record query-empty,aitable.record_query_empty,read,not_required,api_or_business_error,1,,True,query_empty_records,1
+aitable record share-url,aitable.record_share_url,read,not_required,ok,,,True,get_record_share_url,0
+aitable record stats,aitable.query_records_stats,read,not_required,local_validation,3,,False,,3
+aitable record update,aitable.record_update,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_records,4
+aitable record upsert,aitable.record_upsert,write,not_required,api_or_business_error,1,,True,record_upsert,1
+aitable search,aitable.search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_bases,4
+aitable section create,aitable.section_create,write,not_required,api_or_business_error,1,,True,create_section,1
+aitable section delete,aitable.section_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable section list-empty,aitable.section_list_empty,read,not_required,api_or_business_error,1,,True,list_empty_sections,1
+aitable section list-nodes,aitable.section_list_nodes,read,not_required,api_or_business_error,1,,True,list_nsheet_nodes,1
+aitable section move-node,aitable.section_move_node,write,not_required,api_or_business_error,1,,True,move_nsheet_node,1
+aitable section rename,aitable.section_rename,write,not_required,api_or_business_error,1,,True,rename_section,1
+aitable section reorder,aitable.section_reorder,write,not_required,api_or_business_error,1,,True,reorder_section,1
+aitable supabase api-key create,aitable.create_sql_sheet_api_key,write,user_required,gated_confirmation,,,False,,3
+aitable supabase api-key list,aitable.list_sql_sheet_api_keys,read,not_required,api_or_business_error,,,False,,1
+aitable supabase api-key revoke,aitable.revoke_sql_sheet_api_key,destructive,user_required,local_validation,,,False,,3
+aitable table create,aitable.table_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_table,4
+aitable table delete,aitable.table_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable table get,aitable.table_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_tables,4
+aitable table list,aitable.table_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_tables,4
+aitable table update,aitable.table_update,write,not_required,local_validation,5,,False,,5
+aitable template search,aitable.template_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_templates,4
+aitable view create,aitable.view_create,write,not_required,local_validation,3,,False,,3
+aitable view delete,aitable.view_delete,destructive,user_required,gated_confirmation,3,,False,,3
+aitable view duplicate,aitable.view_duplicate,write,not_required,api_or_business_error,1,,True,duplicate_view,1
+aitable view get aggregate,aitable.view_get_aggregate,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get card,aitable.view_get_card,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get field-widths,aitable.view_get_field_widths,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get fill-color-rule,aitable.view_get_fill_color_rule,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get filter,aitable.view_get_filter,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get frozen-cols,aitable.view_get_frozen_cols,read,not_required,api_or_business_error,1,,True,get_frozen_columns_of_view,1
+aitable view get group,aitable.view_get_group,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get hidden-fields,aitable.view_get_hidden_fields,read,not_required,api_or_business_error,1,,True,get_hidden_fields_of_view,1
+aitable view get lock,aitable.view_get_lock,read,not_required,api_or_business_error,1,,True,get_view_lock_status,1
+aitable view get row-height,aitable.view_get_row_height,read,not_required,api_or_business_error,1,,True,get_cell_height_of_view,1
+aitable view get sort,aitable.view_get_sort,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get timebar,aitable.view_get_timebar,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view get visible-fields,aitable.view_get_visible_fields,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view list,aitable.view_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view lock,aitable.view_lock,write,not_required,api_or_business_error,1,,True,lock_or_unlock_view,1
+aitable view update aggregate,aitable.view_update_aggregate,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view update card,aitable.view_update_card,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view update field-widths,aitable.view_update_field_widths,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view update fill-color-rule,aitable.view_update_fill_color_rule,write,not_required,api_or_business_error,1,,True,set_view_fill_color_rule,1
+aitable view update filter,aitable.view_update_filter,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_fields,4
+aitable view update frozen-cols,aitable.view_update_frozen_cols,write,not_required,api_or_business_error,1,,True,set_frozen_columns_of_view,1
+aitable view update group,aitable.view_update_group,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_view,4
+aitable view update name,aitable.view_update_name,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_view,4
+aitable view update row-height,aitable.view_update_row_height,write,not_required,api_or_business_error,1,,True,set_cell_height_of_view,1
+aitable view update sort,aitable.view_update_sort,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_view,4
+aitable view update timebar,aitable.view_update_timebar,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_views,4
+aitable view update visible-fields,aitable.view_update_visible_fields,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_view,4
+aitable workflow create,aitable.workflow_create,write,not_required,api_or_business_error,1,,True,create_workflow,1
+aitable workflow disable,aitable.workflow_disable,write,user_required,gated_confirmation,3,,False,,3
+aitable workflow edit-example,aitable.workflow_edit_example,read,not_required,gated_confirmation,,,True,get_workflow_dsl_docs,0
+aitable workflow enable,aitable.workflow_enable,write,not_required,api_or_business_error,1,,True,enable_workflow,1
+aitable workflow get,aitable.workflow_get,read,not_required,api_or_business_error,1,,True,get_workflow,1
+aitable workflow history,aitable.workflow_history,read,not_required,api_or_business_error,1,,True,get_flow_record_list,1
+aitable workflow list,aitable.workflow_list,read,not_required,api_or_business_error,1,,True,list_workflows,1
+aitable workflow run,aitable.workflow_run,write,user_required,gated_confirmation,3,,False,,3
+aitable workflow update,aitable.workflow_update,write,not_required,api_or_business_error,1,,True,update_workflow,1
+attendance +calculate-approve-duration,attendance.shortcut_calculate_approve_duration,read,not_required,local_validation,,,False,,3
+attendance +check-companion-schedules,attendance.shortcut_check_companion_schedules,read,not_required,local_validation,,,False,,3
+attendance +check-record,attendance.shortcut_check_record,read,not_required,local_validation,,,False,,3
+attendance +check-result,attendance.shortcut_check_result,read,not_required,local_validation,,,False,,3
+attendance +get-adjustment-rule,attendance.shortcut_get_adjustment_rule,read,not_required,api_or_business_error,1,,True,get_adjustment_rule_detail,1
+attendance +get-approve-template,attendance.shortcut_get_approve_template,read,not_required,api_or_business_error,,,False,,5
+attendance +get-checkin-record,attendance.shortcut_get_checkin_record,read,not_required,local_validation,3,,False,,3
+attendance +get-class,attendance.shortcut_get_class,read,not_required,api_or_business_error,1,,True,get_class_detail,1
+attendance +get-complex-overtime-setting,attendance.shortcut_get_complex_overtime_setting,read,not_required,ok,,,True,get_complex_overtime_setting,0
+attendance +get-leave-records,attendance.shortcut_get_leave_records,read,not_required,local_validation,3,,False,,3
+attendance +get-overtime-rule,attendance.shortcut_get_overtime_rule,read,not_required,api_or_business_error,,,True,get_overtime_rule_detail,1
+attendance +get-schedule,attendance.shortcut_get_schedule,read,not_required,local_validation,3,,False,,3
+attendance +get-self-setting,attendance.shortcut_get_self_setting,read,not_required,api_or_business_error,1,,True,query_self_setting,1
+attendance +get-summary,attendance.shortcut_get_summary,read,not_required,api_or_business_error,1,,True,get_user_attendance_summary,1
+attendance +list-approve,attendance.shortcut_list_approve,read,not_required,local_validation,,,False,,3
+attendance +list-leave-types,attendance.shortcut_list_leave_types,read,not_required,ok,,,True,get_leave_types,0
+attendance +my-attendance,attendance.shortcut_my_attendance,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+attendance +query-report-data,attendance.shortcut_query_report_data,read,not_required,local_validation,5,,False,,5
+attendance +search-adjustment-rule,attendance.shortcut_search_adjustment_rule,read,not_required,api_or_business_error,,,True,get_adjustment_rule,1
+attendance +search-class,attendance.shortcut_search_class,read,not_required,ok,,,True,get_class_list,0
+attendance +search-group,attendance.shortcut_search_group,read,not_required,ok,,,True,get_simple_groups,0
+attendance +search-overtime-rule,attendance.shortcut_search_overtime_rule,read,not_required,ok,,,True,get_overtime_rule,0
+attendance +this-month,attendance.shortcut_this_month,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+attendance adjustment get,attendance.adjustment_get,read,not_required,ok,,,True,get_adjustment_rule_detail,0
+attendance adjustment search,attendance.adjustment_search,read,not_required,ok,,,True,get_adjustment_rule,0
+attendance approve leave-check,attendance.leave_check,read,not_required,api_or_business_error,1,,True,can_leave_check,1
+attendance approve leave-duration,attendance.leave_duration,read,not_required,api_or_business_error,1,,True,get_leave_time,1
+attendance approve leave-types,attendance.leave_types_with_balance,read,not_required,ok,,,True,query_leave_types_with_balance,0
+attendance approve list,attendance.approve_list,read,not_required,api_or_business_error,1,,True,query_user_approve,1
+attendance approve supply-check,attendance.supply_check,read,not_required,api_or_business_error,1,,True,check_supply_qualification,1
+attendance approve supply-plans,attendance.supply_plans,read,not_required,api_or_business_error,5,,False,,5
+attendance approve templates,attendance.approve_templates,read,not_required,api_or_business_error,5,,False,,5
+attendance boss-check,attendance.boss_check,write,user_required,gated_confirmation,3,,False,,3
+attendance check record,attendance.check_record,read,not_required,api_or_business_error,5,,False,,5
+attendance check result,attendance.check_result,read,not_required,api_or_business_error,5,,False,,5
+attendance checkin records,attendance.checkin_records,read,not_required,api_or_business_error,5,,False,,5
+attendance class create,attendance.class_create,write,user_required,api_or_business_error,5,,False,,5
+attendance class get,attendance.class_get,read,not_required,api_or_business_error,1,,True,get_class_detail,1
+attendance class search,attendance.class_search,read,not_required,ok,,,True,get_class_list,0
+attendance class update,attendance.class_update,write,user_required,gated_confirmation,3,,False,,3
+attendance globalsetting get,attendance.globalsetting_get,read,not_required,api_or_business_error,5,,False,,5
+attendance globalsetting save,attendance.globalsetting_save,write,user_required,api_or_business_error,5,,False,,5
+attendance group create,attendance.group_create,write,user_required,api_or_business_error,5,,False,,5
+attendance group filtered-get,attendance.group_filtered_get,read,not_required,api_or_business_error,1,,True,get_group_filtered_detail,1
+attendance group get,attendance.group_get,read,not_required,api_or_business_error,1,,True,get_group_detail,1
+attendance group search,attendance.group_search,read,not_required,ok,,,True,get_simple_groups,0
+attendance group update,attendance.group_update,write,user_required,local_validation,5,,False,,5
+attendance group update-members,attendance.group_update_members,write,user_required,local_validation,5,,False,,5
+attendance overtime get,attendance.overtime_get,read,not_required,ok,,,True,get_overtime_rule_detail,0
+attendance overtime search,attendance.overtime_search,read,not_required,ok,,,True,get_overtime_rule,0
+attendance record get,attendance.get_user_attendance_record,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_attendance_record,4
+attendance report columns,attendance.report_columns,read,not_required,ok,,,True,get_report_columns,0
+attendance report query-data,attendance.report_query_data,read,not_required,api_or_business_error,5,,False,,5
+attendance report query-leave,attendance.report_query_leave,read,not_required,api_or_business_error,5,,False,,5
+attendance rules,attendance.query_attendance_group_or_rules,read,not_required,denied_permission,,COMMAND_NOT_INCLUDED,True,query_attendance_group_or_rules,4
+attendance schedule get,attendance.schedule_get,read,not_required,api_or_business_error,5,,False,,5
+attendance schedule import,attendance.schedule_import,write,user_required,api_or_business_error,5,,False,,5
+attendance selfsetting get,attendance.selfsetting_get,read,not_required,api_or_business_error,1,,True,query_self_setting,1
+attendance selfsetting save,attendance.selfsetting_save,write,user_required,api_or_business_error,5,,False,,5
+attendance shift list,attendance.batch_get_employee_shifts,read,not_required,denied_permission,,COMMAND_INACTIVE,True,batch_get_employee_shifts,4
+attendance summary,attendance.get_attendance_summary,read,not_required,api_or_business_error,1,,True,get_user_attendance_summary,1
+attendance vacation balance,attendance.vacation_balance,read,not_required,api_or_business_error,1,,True,get_leave_balance_quota,1
+attendance vacation records,attendance.vacation_records,read,not_required,api_or_business_error,5,,False,,5
+attendance vacation save-balance,attendance.vacation_save_balance,write,user_required,api_or_business_error,5,,False,,5
+attendance vacation types,attendance.vacation_types,read,not_required,ok,,,True,get_leave_types,0
+attendance vacation update-type,attendance.vacation_update_type,write,user_required,local_validation,5,,False,,5
+audit export,audit.export,read,not_required,gated_confirmation,,,False,,0
+audit tail,audit.tail,read,not_required,denied_permission,,,False,,0
+audit verify,audit.verify,read,not_required,ok,,,False,,0
+calendar +agenda,calendar.shortcut_agenda,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +attendee-list,calendar.shortcut_attendee_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_calendar_participants,4
+calendar +book,calendar.shortcut_book,write,user_required,gated_confirmation,,,False,,3
+calendar +book-list,calendar.shortcut_book_list,read,not_required,ok,,,True,list_calendars,0
+calendar +book-search,calendar.shortcut_book_search,read,not_required,ok,,,True,search_calendar,0
+calendar +cancel-event,calendar.shortcut_cancel_event,destructive,user_required,gated_confirmation,,,False,,3
+calendar +conflicts,calendar.shortcut_conflicts,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +create,calendar.shortcut_create,write,user_required,gated_confirmation,,,False,,3
+calendar +free,calendar.shortcut_free,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+calendar +free-slots,calendar.shortcut_free_slots,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +freebusy,calendar.shortcut_freebusy,read,not_required,local_validation,,,False,,3
+calendar +get,calendar.shortcut_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_calendar_detail,4
+calendar +invite,calendar.shortcut_invite,write,user_required,gated_confirmation,,,False,,3
+calendar +my-free,calendar.shortcut_my_free,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+calendar +next-event,calendar.shortcut_next_event,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +reschedule,calendar.shortcut_reschedule,write,user_required,gated_confirmation,,,False,,3
+calendar +room-find,calendar.shortcut_room_find,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_available_meeting_room,4
+calendar +room-groups,calendar.shortcut_room_groups,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_meeting_room_groups,4
+calendar +room-search,calendar.shortcut_room_search,read,not_required,ok,,,True,search_rooms,0
+calendar +rsvp,calendar.shortcut_rsvp,write,user_required,gated_confirmation,,,False,,3
+calendar +search-event,calendar.shortcut_search_event,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +suggest-time,calendar.shortcut_suggest_time,read,not_required,denied_permission,,,True,search_contact_by_key_word,3
+calendar +suggestion,calendar.shortcut_suggestion,read,not_required,ok,,,True,list_suggested_event_times,0
+calendar +today,calendar.shortcut_today,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +tomorrow,calendar.shortcut_tomorrow,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar +update,calendar.shortcut_update,write,user_required,gated_confirmation,,,False,,3
+calendar +week,calendar.shortcut_week,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar acl list,calendar.list_acls,read,not_required,ok,,,True,list_acls,0
+calendar attachment add,calendar.add_attachments,write,not_required,api_or_business_error,1,,True,add_attachments,1
+calendar attendee add,calendar.add_calendar_participant,write,not_required,denied_permission,,COMMAND_INACTIVE,True,add_calendar_participant,4
+calendar attendee delete,calendar.remove_calendar_participant,write,not_required,denied_permission,,COMMAND_INACTIVE,True,remove_calendar_participant,4
+calendar attendee list,calendar.get_calendar_participants,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_calendar_participants,4
+calendar book get,calendar.get_calendar,read,not_required,api_or_business_error,1,,True,get_calendar,1
+calendar book list,calendar.list_calendars,read,not_required,ok,,,True,list_calendars,0
+calendar book search,calendar.search_calendar,read,not_required,ok,,,True,search_calendar,0
+calendar busy search,calendar.query_busy_status,read,not_required,local_validation,3,,False,,3
+calendar event create,calendar.create_calendar_event,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_calendar_event,4
+calendar event delete,calendar.delete_calendar_event,write,not_required,denied_permission,,COMMAND_INACTIVE,True,delete_calendar_event,4
+calendar event get,calendar.get_calendar_detail,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_calendar_detail,4
+calendar event instances,calendar.list_event_instances,read,not_required,api_or_business_error,1,,True,list_event_instances,1
+calendar event list,calendar.list_calendar_events,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_calendar_events,4
+calendar event respond,calendar.respond,write,not_required,api_or_business_error,1,,True,respond,1
+calendar event share-info,calendar.get_event_share_info,read,not_required,api_or_business_error,1,,True,get_event_share_info,1
+calendar event suggest,calendar.list_suggested_event_times,read,not_required,ok,,,True,list_suggested_event_times,0
+calendar event update,calendar.update_calendar_event,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_calendar_event,4
+calendar room add,calendar.add_meeting_room,write,not_required,denied_permission,,COMMAND_INACTIVE,True,add_meeting_room,4
+calendar room delete,calendar.delete_meeting_room,write,not_required,denied_permission,,COMMAND_INACTIVE,True,delete_meeting_room,4
+calendar room list-groups,calendar.list_meeting_room_groups,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_meeting_room_groups,4
+calendar room search,calendar.query_available_meeting_room,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_available_meeting_room,4
+chat +at-me,chat.shortcut_at_me,read,not_required,denied_permission,,,True,search_at_me_message,0
+chat +bot-find,chat.shortcut_bot_find,read,not_required,local_validation,3,,False,,3
+chat +bot-search,chat.shortcut_bot_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_my_robots,4
+chat +broadcast,chat.shortcut_broadcast,write,user_required,gated_confirmation,3,,False,,3
+chat +category-add-conversation,chat.shortcut_category_add_conversation,write,user_required,gated_confirmation,3,,False,,3
+chat +category-create,chat.shortcut_category_create,write,user_required,gated_confirmation,3,,False,,3
+chat +category-delete,chat.shortcut_category_delete,destructive,user_required,gated_confirmation,3,,False,,3
+chat +category-list,chat.shortcut_category_list,read,not_required,ok,,,True,list_user_define_conv_categories,0
+chat +category-list-conversations,chat.shortcut_category_list_conversations,read,not_required,api_or_business_error,1,,True,list_conversations_by_category,1
+chat +category-remove-conversation,chat.shortcut_category_remove_conversation,write,user_required,gated_confirmation,3,,False,,3
+chat +category-rename,chat.shortcut_category_rename,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-add-bot,chat.shortcut_chat_add_bot,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-audit-join,chat.shortcut_chat_audit_join,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-bots,chat.shortcut_chat_bots,read,not_required,local_validation,3,,False,,3
+chat +chat-create,chat.shortcut_chat_create,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-dismiss,chat.shortcut_chat_dismiss,destructive,user_required,gated_confirmation,3,,False,,3
+chat +chat-get-by-id,chat.shortcut_chat_get_by_id,read,not_required,api_or_business_error,1,,True,get_conv_info_by_group_id,1
+chat +chat-invite-url,chat.shortcut_chat_invite_url,read,not_required,local_validation,3,,False,,3
+chat +chat-list,chat.shortcut_chat_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_all_conversations,4
+chat +chat-list-all,chat.shortcut_chat_list_all,read,not_required,ok,,,True,list_my_groups_pagination,0
+chat +chat-list-join-requests,chat.shortcut_chat_list_join_requests,read,not_required,ok,,,True,list_apply_join_group_records,0
+chat +chat-list-mine,chat.shortcut_chat_list_mine,read,not_required,ok,,,True,list_owned_or_admin_groups,0
+chat +chat-members-get,chat.shortcut_chat_members_get,read,not_required,local_validation,3,,False,,3
+chat +chat-members-list,chat.shortcut_chat_members_list,read,not_required,local_validation,3,,False,,3
+chat +chat-messages,chat.shortcut_chat_messages,read,not_required,local_validation,3,,False,,3
+chat +chat-mute,chat.shortcut_chat_mute,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-mute-member,chat.shortcut_chat_mute_member,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-quit,chat.shortcut_chat_quit,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-remove-bot,chat.shortcut_chat_remove_bot,destructive,user_required,gated_confirmation,3,,False,,3
+chat +chat-role-add,chat.shortcut_chat_role_add,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-role-list,chat.shortcut_chat_role_list,read,not_required,local_validation,3,,True,search_groups,3
+chat +chat-role-query-user,chat.shortcut_chat_role_query_user,read,not_required,local_validation,3,,True,search_groups,3
+chat +chat-role-remove,chat.shortcut_chat_role_remove,destructive,user_required,gated_confirmation,3,,False,,3
+chat +chat-role-remove-user,chat.shortcut_chat_role_remove_user,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-role-set-user,chat.shortcut_chat_role_set_user,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-role-update,chat.shortcut_chat_role_update,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-search,chat.shortcut_chat_search,read,not_required,local_validation,3,,False,,3
+chat +chat-set-admin,chat.shortcut_chat_set_admin,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-set-history,chat.shortcut_chat_set_history,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-transfer-owner,chat.shortcut_chat_transfer_owner,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-update,chat.shortcut_chat_update,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-update-alias,chat.shortcut_chat_update_alias,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-update-icon,chat.shortcut_chat_update_icon,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-update-nick,chat.shortcut_chat_update_nick,write,user_required,gated_confirmation,3,,False,,3
+chat +chat-update-settings,chat.shortcut_chat_update_settings,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-clear-all-red-point,chat.shortcut_conversation_clear_all_red_point,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-clear-messages,chat.shortcut_conversation_clear_messages,destructive,user_required,gated_confirmation,3,,False,,3
+chat +conversation-clear-red-point,chat.shortcut_conversation_clear_red_point,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-hide,chat.shortcut_conversation_hide,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-info,chat.shortcut_conversation_info,read,not_required,api_or_business_error,5,,False,,5
+chat +conversation-list,chat.shortcut_conversation_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_all_conversations,4
+chat +conversation-list-top,chat.shortcut_conversation_list_top,read,not_required,ok,,,True,get_conversation_info;list_top_conversations,0
+chat +conversation-mark-read,chat.shortcut_conversation_mark_read,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-mark-unread,chat.shortcut_conversation_mark_unread,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-mute,chat.shortcut_conversation_mute,write,user_required,gated_confirmation,3,,False,,3
+chat +conversation-set-top,chat.shortcut_conversation_set_top,write,user_required,local_validation,3,,False,,3
+chat +dm,chat.shortcut_dm,write,user_required,gated_confirmation,3,,False,,3
+chat +feed-group-query-item,chat.shortcut_feed_group_query_item,read,not_required,api_or_business_error,1,,True,list_conversations_by_category,1
+chat +feed-shortcut-create,chat.shortcut_feed_shortcut_create,write,user_required,local_validation,,,False,,3
+chat +feed-shortcut-remove,chat.shortcut_feed_shortcut_remove,write,user_required,local_validation,,,False,,3
+chat +flag-cancel,chat.shortcut_flag_cancel,write,user_required,local_validation,3,,False,,3
+chat +flag-create,chat.shortcut_flag_create,write,user_required,local_validation,3,,False,,3
+chat +flag-list,chat.shortcut_flag_list,read,not_required,ok,,,True,list_message_emotion_replies;list_message_favorites;list_messages_by_ids,0
+chat +group-members,chat.shortcut_group_members,read,not_required,local_validation,3,,True,search_groups,3
+chat +messages-add-emoji,chat.shortcut_messages_add_emoji,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-add-text-emotion,chat.shortcut_messages_add_text_emotion,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-batch-recall-by-bot,chat.shortcut_messages_batch_recall_by_bot,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-batch-send-by-bot,chat.shortcut_messages_batch_send_by_bot,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-combine-forward,chat.shortcut_messages_combine_forward,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-create-text-emotion,chat.shortcut_messages_create_text_emotion,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-edit,chat.shortcut_messages_edit,write,user_required,local_validation,,,False,,3
+chat +messages-forward,chat.shortcut_messages_forward,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-forward-topic,chat.shortcut_messages_forward_topic,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-list,chat.shortcut_messages_list,read,not_required,local_validation,3,,False,,3
+chat +messages-list-direct,chat.shortcut_messages_list_direct,read,not_required,api_or_business_error,5,,False,,5
+chat +messages-list-pin,chat.shortcut_messages_list_pin,read,not_required,api_or_business_error,1,,True,list_pin_messages,1
+chat +messages-list-unread-conversations,chat.shortcut_messages_list_unread_conversations,read,not_required,ok,,,True,unread_message_conversation_list,0
+chat +messages-mget,chat.shortcut_messages_mget,read,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat +messages-query-send-status,chat.shortcut_messages_query_send_status,read,not_required,api_or_business_error,1,,True,query_message_send_status,1
+chat +messages-read-status,chat.shortcut_messages_read_status,read,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat +messages-recall,chat.shortcut_messages_recall,write,user_required,local_validation,3,,False,,3
+chat +messages-recall-by-bot,chat.shortcut_messages_recall_by_bot,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-remove-emoji,chat.shortcut_messages_remove_emoji,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-remove-text-emotion,chat.shortcut_messages_remove_text_emotion,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-reply,chat.shortcut_messages_reply,write,user_required,local_validation,3,,False,,3
+chat +messages-resource-download,chat.shortcut_messages_resource_download,read,not_required,local_validation,3,,False,,3
+chat +messages-resource-url,chat.shortcut_messages_resource_url,read,not_required,local_validation,3,,False,,3
+chat +messages-send,chat.shortcut_messages_send,write,user_required,local_validation,3,,False,,3
+chat +messages-send-by-bot,chat.shortcut_messages_send_by_bot,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-send-by-webhook,chat.shortcut_messages_send_by_webhook,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-send-card,chat.shortcut_messages_send_card,write,user_required,local_validation,3,,False,,3
+chat +messages-set-pin,chat.shortcut_messages_set_pin,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-set-top,chat.shortcut_messages_set_top,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-unset-pin,chat.shortcut_messages_unset_pin,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-unset-top,chat.shortcut_messages_unset_top,write,user_required,gated_confirmation,3,,False,,3
+chat +messages-update-card,chat.shortcut_messages_update_card,write,user_required,gated_confirmation,3,,False,,3
+chat +my-groups,chat.shortcut_my_groups,read,not_required,ok,,,True,list_my_groups_pagination,0
+chat +recent-conversations,chat.shortcut_active_conversations,read,not_required,timeout,,,True,search_messages_by_time_range,
+chat +search-msg,chat.shortcut_search_msg,read,not_required,local_validation,3,,False,,3
+chat +send-to-group,chat.shortcut_send_to_group,write,user_required,gated_confirmation,3,,False,,3
+chat +thread-replies,chat.shortcut_thread_replies,read,not_required,local_validation,3,,False,,3
+chat +unread-chats,chat.shortcut_unread_chats,read,not_required,ok,,,True,unread_message_conversation_list,0
+chat bot find,chat.search_bots,read,not_required,ok,,,True,search_bots,0
+chat bot search,chat.search_my_robots,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_my_robots,4
+chat category add-conv,chat.add_conv_to_categories,write,not_required,api_or_business_error,5,,False,,5
+chat category batch-info,chat.get_conv_categories_info,read,not_required,api_or_business_error,5,,False,,5
+chat category create,chat.create_conv_category,write,not_required,ok,,,True,create_conv_category,0
+chat category create-smart,chat.create_smart_conv_category,write,not_required,api_or_business_error,1,,True,create_smart_conv_category,1
+chat category delete,chat.delete_conv_category,destructive,user_required,gated_confirmation,3,,False,,3
+chat category list,chat.list_user_define_conv_categories,read,not_required,ok,,,True,list_user_define_conv_categories,0
+chat category list-by-conv,chat.list_conv_categories_by_conv,read,not_required,api_or_business_error,1,,True,list_conv_categories_by_conv,1
+chat category list-conversations,chat.list_conversations_by_category,read,not_required,api_or_business_error,1,,True,list_conversations_by_category,1
+chat category remove-conv,chat.remove_conv_from_categories,write,not_required,api_or_business_error,5,,False,,5
+chat category rename,chat.rename_conv_category,write,not_required,denied_permission,1,,True,rename_conv_category,1
+chat chmod,chat.chat_permission_grant,write,user_required,local_validation,3,,False,,3
+chat clear-all-red-point,chat.clear_all_red_point,write,not_required,ok,,,True,clear_all_red_point,0
+chat clear-messages,chat.clear_conversation_messages,destructive,user_required,local_validation,5,,False,,5
+chat clear-red-point,chat.clear_conversation_red_point,write,not_required,local_validation,5,,False,,5
+chat conversation-file upload,chat.upload_local_conversation_file,write,not_required,local_validation,,,False,,3
+chat conversation-info,chat.get_conversation_info,read,not_required,api_or_business_error,5,,False,,5
+chat crypto decrypt,chat.chat_crypto_decrypt,write,not_required,local_validation,3,,False,,3
+chat data-auth cross-org,chat.chat_permission_grant_cross_org_data,write,user_required,local_validation,3,,False,,3
+chat emotion favorite,chat.favorite_personal_emotion,write,not_required,api_or_business_error,5,,False,,5
+chat emotion list,chat.list_personal_emotions,read,not_required,ok,,,True,list_personal_emotions,0
+chat emotion send,chat.send_personal_emotion,write,not_required,api_or_business_error,5,,False,,5
+chat group audit-join-validation,chat.audit_join_group,write,not_required,api_or_business_error,5,,False,,5
+chat group bots,chat.list_group_bots,read,not_required,local_validation,3,,True,search_groups,3
+chat group create,chat.create_group_conversation,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+chat group dismiss,chat.dismiss_group,destructive,user_required,gated_confirmation,3,,False,,3
+chat group get-by-group-id,chat.get_conv_info_by_group_id,read,not_required,api_or_business_error,1,,True,get_conv_info_by_group_id,1
+chat group get-mute-config,chat.get_group_mute_config,read,not_required,api_or_business_error,1,,True,get_current_user_profile;get_group_mute_config,1
+chat group invite-url,chat.get_group_invite_url,read,not_required,api_or_business_error,1,,True,get_group_invite_url,1
+chat group list-all,chat.list_my_groups_pagination,read,not_required,ok,,,True,list_my_groups_pagination,0
+chat group list-join-validations,chat.list_apply_join_group_records,read,not_required,ok,,,True,list_apply_join_group_records,0
+chat group list-my-groups,chat.list_owned_or_admin_groups,read,not_required,ok,,,True,list_owned_or_admin_groups;pat.batch_plan,0
+chat group members add,chat.add_group_member,write,not_required,denied_permission,,COMMAND_INACTIVE,True,add_group_member,4
+chat group members add-bot,chat.add_robot_to_group,write,not_required,denied_permission,,COMMAND_INACTIVE,True,add_robot_to_group,4
+chat group members list-by-ids,chat.list_group_member_by_ids,read,not_required,api_or_business_error,1,,True,list_group_member_by_ids,1
+chat group members remove,chat.remove_group_member,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_group_members;remove_group_member,4
+chat group members remove-bot,chat.remove_robot_in_group,write,not_required,api_or_business_error,1,,True,remove_robot_in_group,1
+chat group notice create,chat.create_group_notice,write,not_required,api_or_business_error,1,,True,create_group_notice,1
+chat group notice edit,chat.edit_group_notice,write,not_required,api_or_business_error,1,,True,edit_group_notice,1
+chat group notice get,chat.get_group_notice,read,not_required,api_or_business_error,1,,True,get_group_notice,1
+chat group notice list,chat.list_group_notices,read,not_required,api_or_business_error,1,,True,list_group_notices,1
+chat group quit,chat.quit_group,write,not_required,api_or_business_error,1,,True,quit_group,1
+chat group rename,chat.update_group_name,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_group_name,4
+chat group set-admin,chat.update_conv_member_roles,write,not_required,api_or_business_error,5,,False,,5
+chat group set-history,chat.update_show_history_msg_option,write,not_required,api_or_business_error,1,,True,update_show_history_msg_option,1
+chat group share-invite,chat.share_group_invite_url,write,user_required,api_or_business_error,5,,False,,5
+chat group transfer-owner,chat.transfer_group_owner,write,not_required,api_or_business_error,5,,False,,5
+chat group update-alias,chat.update_user_group_alias,write,not_required,api_or_business_error,1,,True,update_user_group_alias,1
+chat group update-icon,chat.update_group_icon,write,not_required,api_or_business_error,1,,True,update_group_icon,1
+chat group update-nick,chat.update_group_nick,write,not_required,api_or_business_error,1,,True,update_group_nick,1
+chat group update-settings,chat.update_group_settings,write,not_required,api_or_business_error,1,,True,update_group_settings,1
+chat group upgrade-to-external,chat.upgrade_group_to_external,destructive,user_required,gated_confirmation,3,,False,,3
+chat group user-settings query,chat.batch_query_group_chat_settings,read,not_required,ok,,,True,batch_query_group_chat_settings,0
+chat group user-settings set,chat.batch_update_group_chat_settings,write,not_required,api_or_business_error,5,,False,,5
+chat group-mute,chat.set_group_mute,write,not_required,api_or_business_error,1,,True,set_group_mute,1
+chat group-mute-member,chat.set_group_member_mute_list,write,not_required,api_or_business_error,5,,False,,5
+chat group-role add,chat.add_custom_group_role,write,not_required,api_or_business_error,1,,True,add_custom_group_role,1
+chat group-role list,chat.list_custom_group_roles,read,not_required,api_or_business_error,1,,True,list_custom_group_roles,1
+chat group-role query-user,chat.query_custom_user_roles,read,not_required,api_or_business_error,1,,True,query_custom_user_roles,1
+chat group-role remove,chat.remove_custom_group_role,write,not_required,api_or_business_error,1,,True,remove_custom_group_role,1
+chat group-role remove-user,chat.remove_custom_user_roles,write,not_required,api_or_business_error,1,,True,remove_custom_user_roles,1
+chat group-role set-user,chat.set_custom_user_roles,write,not_required,api_or_business_error,1,,True,set_custom_user_roles,1
+chat group-role update,chat.update_custom_group_role,write,not_required,api_or_business_error,1,,True,update_custom_group_role,1
+chat hide,chat.hide_conversation,write,not_required,api_or_business_error,5,,False,,5
+chat list-all-conversations,chat.list_all_conversations,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_all_conversations,4
+chat list-top-conversations,chat.list_top_conversations,read,not_required,ok,,,True,list_top_conversations,0
+chat mark-read,chat.mark_message_read,write,not_required,api_or_business_error,5,,False,,5
+chat mark-unread,chat.mark_conversation_unread,write,not_required,api_or_business_error,5,,False,,5
+chat message add-emoji,chat.add_emoji_reaction,write,not_required,local_validation,3,,False,,3
+chat message add-favorite,chat.add_message_favorite,write,not_required,api_or_business_error,1,,True,add_message_favorite,1
+chat message add-text-emotion,chat.add_text_emotion,write,not_required,local_validation,3,,False,,3
+chat message combine-forward,chat.combine_forward_messages,write,not_required,api_or_business_error,1,,True,combine_forward_messages,1
+chat message create-text-emotion,chat.create_text_emotion,write,not_required,api_or_business_error,1,,True,create_text_emotion,1
+chat message download-media,chat.download_media,read,not_required,api_or_business_error,1,,True,get_resource_download_url,1
+chat message edit,chat.edit_message,write,not_required,api_or_business_error,5,,False,,5
+chat message forward,chat.forward_message,write,not_required,api_or_business_error,1,,True,forward_message,1
+chat message list,chat.list_conversation_message_v2,read,not_required,local_validation,3,,False,,3
+chat message list-all,chat.search_messages_by_time_range,read,not_required,ok,,,True,search_messages_by_time_range,0
+chat message list-by-ids,chat.list_messages_by_ids,read,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat message list-by-sender,chat.search_messages_by_sender,read,not_required,api_or_business_error,5,,False,,5
+chat message list-direct,chat.list_individual_chat_message,read,not_required,api_or_business_error,5,,False,,5
+chat message list-emotion-replies,chat.list_message_emotion_replies,read,not_required,api_or_business_error,1,,True,list_message_emotion_replies,1
+chat message list-favorites,chat.list_message_favorites,read,not_required,ok,,,True,list_message_favorites,0
+chat message list-focused,chat.list_special_focus_messages,read,not_required,ok,,,True,list_special_focus_messages,0
+chat message list-mentions,chat.search_at_me_message,read,not_required,denied_permission,,,True,search_at_me_message,0
+chat message list-pin-msg,chat.list_pin_messages,read,not_required,api_or_business_error,1,,True,list_pin_messages,1
+chat message list-unread-conversations,chat.unread_message_conversation_list,read,not_required,ok,,,True,unread_message_conversation_list,0
+chat message query-send-status,chat.query_message_send_status,read,not_required,api_or_business_error,1,,True,query_message_send_status,1
+chat message read-status,chat.query_msg_read_status,read,not_required,api_or_business_error,1,,True,query_msg_read_status,1
+chat message recall,chat.recall_message,write,not_required,api_or_business_error,1,,True,recall_message,1
+chat message recall-by-bot,chat.recall_robot_message,write,not_required,denied_permission,,COMMAND_INACTIVE,True,batch_recall_robot_users_msg,4
+chat message remove-emoji,chat.remove_emoji_reaction,write,not_required,local_validation,3,,False,,3
+chat message remove-favorite,chat.remove_message_favorite,write,not_required,api_or_business_error,1,,True,remove_message_favorite,1
+chat message remove-text-emotion,chat.remove_text_emotion,write,not_required,local_validation,3,,False,,3
+chat message reply,chat.reply_personal_message,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat message search,chat.search_messages_by_keyword,read,not_required,ok,,,True,search_messages_by_keyword,0
+chat message search-advanced,chat.search_messages,read,not_required,ok,,,True,search_messages,0
+chat message send,chat.send_personal_message,write,not_required,local_validation,,,False,,3
+chat message send-a2ui-card,chat.create_and_send_a2ui_card,write,not_required,api_or_business_error,5,,False,,5
+chat message send-by-bot,chat.send_robot_message,write,not_required,local_validation,3,,False,,3
+chat message send-by-webhook,chat.send_message_by_custom_robot,write,not_required,denied_permission,,COMMAND_INACTIVE,True,send_message_by_custom_robot,4
+chat message send-card,chat.create_and_send_card,write,not_required,api_or_business_error,5,,False,,5
+chat message set-pin-msg,chat.set_pin_message,write,not_required,api_or_business_error,1,,True,set_pin_message,1
+chat message set-top-msg,chat.set_top_message,write,not_required,api_or_business_error,1,,True,set_top_message,1
+chat message unset-pin-msg,chat.unset_pin_message,write,not_required,api_or_business_error,1,,True,unset_pin_message,1
+chat message unset-top-msg,chat.unset_top_message,write,not_required,api_or_business_error,1,,True,unset_top_message,1
+chat message update-a2ui-card,chat.update_a2ui_card,write,not_required,local_validation,3,,False,,3
+chat message update-card,chat.update_streaming_card,write,not_required,api_or_business_error,5,,False,,5
+chat message update-text-emotion,chat.update_text_emotion,write,not_required,local_validation,3,,False,,3
+chat mute,chat.update_notification_off,write,not_required,api_or_business_error,5,,False,,5
+chat mute-at-all,chat.update_at_all_notification_off,write,not_required,api_or_business_error,5,,False,,5
+chat mute-red-envelope,chat.update_red_env_notification_off,write,not_required,api_or_business_error,5,,False,,5
+chat search,chat.search_groups,read,not_required,ok,,,True,search_groups,0
+chat search-common,chat.search_common_groups,read,not_required,ok,,,True,search_common_groups,0
+chat set-top,chat.set_top_conversation,write,not_required,api_or_business_error,1,,True,set_top_conversation,1
+chat text translate,chat.translate,read,not_required,ok,,,True,translate,0
+chat thread add-emoji,chat.thread_add_emoji,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread add-text-emotion,chat.thread_add_text_emotion,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread create-group,chat.create_thread_group,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+chat thread forward,chat.forward_topic,write,not_required,api_or_business_error,,,True,forward_topic,1
+chat thread list,chat.list_threads,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_conversation_message_v2,4
+chat thread list-emotion-replies,chat.thread_list_emotion_replies,read,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread list-replies,chat.list_topic_replies,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_topic_replies,4
+chat thread promote,chat.promote_message_to_thread,write,not_required,local_validation,,,False,,3
+chat thread recall-message,chat.thread_recall_message,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread remove-emoji,chat.thread_remove_emoji,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread remove-text-emotion,chat.thread_remove_text_emotion,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat thread reply,chat.reply_thread,write,not_required,local_validation,,,False,,3
+chat thread send,chat.send_thread,write,not_required,local_validation,,,False,,3
+chat thread update-text-emotion,chat.thread_update_text_emotion,write,not_required,api_or_business_error,1,,True,list_messages_by_ids,1
+chat toolbar add,chat.add_shortcut_to_bar,write,not_required,api_or_business_error,5,,False,,5
+chat toolbar create-custom,chat.create_custom_shortcut,write,not_required,api_or_business_error,1,,True,create_custom_shortcut,1
+chat toolbar hide,chat.hide_shortcut_from_bar,write,not_required,api_or_business_error,5,,False,,5
+chat toolbar list,chat.list_chat_toolbar_shortcuts,read,not_required,api_or_business_error,1,,True,list_chat_toolbar_shortcuts,1
+chat toolbar remove-custom,chat.remove_custom_shortcut,destructive,user_required,gated_confirmation,3,,False,,3
+chat toolbar sort,chat.sort_shortcut_bar,write,not_required,api_or_business_error,5,,False,,5
+chat toolbar update-custom,chat.update_custom_shortcut,write,not_required,api_or_business_error,1,,True,update_custom_shortcut,1
+contact +by-mobile,contact.shortcut_by_mobile,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_user_by_mobile,4
+contact +dept-members,contact.shortcut_dept_members,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_dept_by_keyword,4
+contact +friend-list,contact.shortcut_list_friends,read,not_required,ok,,,True,get_friend_list,0
+contact +friend-remove,contact.shortcut_remove_friend,write,user_required,gated_confirmation,,,False,,3
+contact +friend-request-accept,contact.shortcut_accept_friend_request,write,user_required,gated_confirmation,,,False,,3
+contact +friend-request-list,contact.shortcut_list_friend_requests,read,not_required,ok,,,True,get_friend_request_list,0
+contact +friend-request-reject,contact.shortcut_reject_friend_request,write,user_required,gated_confirmation,,,False,,3
+contact +friend-request-send,contact.shortcut_send_friend_request,write,user_required,gated_confirmation,,,False,,3
+contact +get-roster,contact.shortcut_get_roster,read,not_required,api_or_business_error,1,,True,get_authorized_emp_rosterInfo,1
+contact +list-dept-members,contact.shortcut_list_dept_members,read,not_required,api_or_business_error,,,False,,1
+contact +list-followings,contact.shortcut_list_followings,read,not_required,ok,,,True,list_my_followings,0
+contact +list-role-members,contact.shortcut_list_role_members,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_label_members_by_labelId,4
+contact +list-roles,contact.shortcut_list_roles,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_org_labels,4
+contact +list-roster-fields,contact.shortcut_list_roster_fields,read,not_required,ok,,,True,list_authorized_roster_fields,0
+contact +list-sub-depts,contact.shortcut_list_sub_depts,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_sub_depts_by_dept_id,4
+contact +lookup,contact.shortcut_lookup,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+contact +me,contact.shortcut_me,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+contact +org,contact.shortcut_org,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+contact +resolve-dept,contact.shortcut_resolve_dept,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_dept_by_keyword,4
+contact +search-mobile,contact.shortcut_search_mobile,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_user_by_mobile,4
+contact +search-user,contact.shortcut_search_user,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+contact +team,contact.shortcut_team,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+contact account create,contact.exclusive_account_create,write,not_required,ok,,,True,exclusive_account_create,0
+contact account update,contact.exclusive_account_user_update,write,user_required,api_or_business_error,5,,False,,5
+contact dept create,contact.department_create,write,user_required,gated_confirmation,3,,False,,3
+contact dept get-info,contact.get_dept_info_by_dept_id,read,not_required,ok,,,True,get_dept_info_by_dept_id,0
+contact dept invite-audit,contact.set_dept_apply_audit,write,user_required,api_or_business_error,5,,False,,5
+contact dept list-children,contact.get_sub_depts_by_dept_id,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_sub_depts_by_dept_id,4
+contact dept list-members,contact.get_dept_members_by_deptId,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_dept_members_by_deptId,4
+contact dept search,contact.search_dept_by_keyword,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_dept_by_keyword,4
+contact dept update,contact.department_update,write,user_required,api_or_business_error,5,,False,,5
+contact exclusive-account disable,contact.exclusive_account_disable,write,user_required,gated_confirmation,3,,False,,3
+contact exclusive-account enable,contact.exclusive_account_enable,write,user_required,gated_confirmation,3,,False,,3
+contact ext-field create,contact.add_org_ext_attrs,write,user_required,gated_confirmation,3,,False,,3
+contact ext-field delete,contact.remove_org_ext_attrs,write,user_required,gated_confirmation,3,,False,,3
+contact ext-field list,contact.get_org_ext_fields,read,not_required,ok,,,True,get_org_ext_fields,0
+contact ext-field update,contact.update_org_ext_attrs,write,user_required,api_or_business_error,5,,False,,5
+contact label add-members,contact.add_label_members,write,user_required,gated_confirmation,3,,False,,3
+contact label create,contact.add_label,write,user_required,api_or_business_error,5,,False,,5
+contact label delete,contact.delete_label,write,user_required,gated_confirmation,3,,False,,3
+contact label remove-members,contact.remove_label_members,write,user_required,gated_confirmation,3,,False,,3
+contact label update,contact.update_label,write,user_required,gated_confirmation,3,,False,,3
+contact label update-member-scope,contact.update_label_member_scope,write,user_required,api_or_business_error,5,,False,,5
+contact org apply-approve,contact.approve_org_apply,write,user_required,gated_confirmation,3,,False,,3
+contact org apply-block,contact.block_org_apply,write,user_required,gated_confirmation,3,,False,,3
+contact org apply-list,contact.query_org_apply_list,write,not_required,ok,,,True,query_org_apply_list,0
+contact org apply-reject,contact.reject_org_apply,write,user_required,gated_confirmation,3,,False,,3
+contact org apply-remove,contact.remove_org_apply,destructive,user_required,gated_confirmation,3,,False,,3
+contact org create,contact.org_create,write,not_required,api_or_business_error,1,,True,org_create,1
+contact org invite-audit,contact.set_org_apply_audit,write,user_required,gated_confirmation,3,,False,,3
+contact org invite-info,contact.get_org_invite_info,read,not_required,api_or_business_error,1,,True,get_org_invite_info,1
+contact org invite-list,contact.list_team_invite,read,not_required,ok,,,True,list_team_invite,0
+contact org invite-switch,contact.set_org_invite_switch,write,user_required,api_or_business_error,5,,False,,5
+contact relation list-my-followings,contact.list_my_followings,read,not_required,ok,,,True,list_my_followings,0
+contact user dismission search,contact.query_dismission_employee_list,read,not_required,api_or_business_error,1,,True,query_dismission_employee_list,1
+contact user get,contact.get_user_info_by_user_ids,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_info_by_user_ids,4
+contact user get-by-dingtalk-id,contact.get_user_id_by_dingtalk_id,read,not_required,api_or_business_error,1,,True,get_user_id_by_dingtalk_id,1
+contact user get-by-open-dingtalk-id,contact.get_user_id_by_open_dingtalk_id,read,not_required,api_or_business_error,1,,True,get_user_id_by_open_dingtalk_id,1
+contact user get-open-dingtalk-id,contact.get_open_dingtalk_id,read,not_required,api_or_business_error,,,True,get_open_dingtalk_id,1
+contact user get-self,contact.get_current_user_profile,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_current_user_profile,4
+contact user invite,contact.add_employee,write,not_required,api_or_business_error,1,,True,add_employee,1
+contact user profile fields,contact.list_authorized_roster_fields,read,not_required,ok,,,True,list_authorized_roster_fields,0
+contact user profile get,contact.get_authorized_emp_rosterInfo,read,not_required,api_or_business_error,1,,True,get_authorized_emp_rosterInfo,1
+contact user search,contact.search_contact_by_key_word,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_contact_by_key_word,4
+contact user search-mobile,contact.search_user_by_mobile,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_user_by_mobile,4
+contact user update,contact.employee_update,write,user_required,api_or_business_error,5,,False,,5
+contact user update-ownness,contact.user_ownness_update,write,user_required,gated_confirmation,3,,False,,3
+contact user update-self,contact.self_user_profile_update,write,user_required,api_or_business_error,5,,False,,5
+contract account create,contract.account_create,write,not_required,api_or_business_error,5,,False,,5
+contract account delete,contract.account_delete,destructive,user_required,gated_confirmation,3,,False,,3
+contract account get,contract.account_get,read,not_required,api_or_business_error,1,,True,getAccountEntryInfo,1
+contract account list,contract.account_list,read,not_required,ok,,,True,listAccountInfo,0
+contract account update,contract.account_update,write,not_required,api_or_business_error,5,,False,,5
+contract archive,contract.archive,destructive,user_required,api_or_business_error,5,,False,,5
+contract draft,contract.draft,write,not_required,api_or_business_error,5,,False,,5
+contract file-directories,contract.file_directories,read,not_required,ok,,,True,getAllFileDirectory,0
+contract import batch,contract.import_batch,write,not_required,api_or_business_error,1,,True,batchImportContractAsync,1
+contract import batch-result,contract.import_batch_result,read,not_required,ok,,,True,getBatchImportContractResult,0
+contract process-templates,contract.process_templates,read,not_required,ok,,,True,queryContractProcessContent,0
+contract project add,contract.project_add,write,not_required,ok,,,True,addProject,0
+contract project delete,contract.project_delete,destructive,user_required,api_or_business_error,5,,False,,5
+contract project detail,contract.project_detail,read,not_required,api_or_business_error,1,,True,queryProjectDetail,1
+contract project digests,contract.project_digests,read,not_required,ok,,,True,queryProjectDigests,0
+contract project export,contract.project_export,read,not_required,api_or_business_error,5,,False,,5
+contract project import,contract.project_import,write,not_required,ok,,,True,importProject,0
+contract project import-result,contract.project_import_result,read,not_required,ok,,,True,getImportProjectResult,0
+contract project import-template,contract.project_import_template,read,not_required,ok,,,True,getImportProjectTemplate,0
+contract project list,contract.project_list,read,not_required,ok,,,True,queryProjects,0
+contract project set-status,contract.project_set_status,write,not_required,api_or_business_error,1,,True,setProjectStatus,1
+contract project update,contract.project_update,write,not_required,api_or_business_error,1,,True,updateProject,1
+contract record create,contract.record_create,write,not_required,api_or_business_error,5,,False,,5
+contract record get,contract.record_get,read,not_required,ok,,,True,queryContractDetails,0
+contract record list,contract.record_list,read,not_required,ok,,,True,queryContracts,0
+contract record quantity-by-type,contract.record_quantity_by_type,read,not_required,ok,,,True,queryContractQuantityByType,0
+contract review analysis,contract.review_analysis,read,not_required,local_validation,3,,False,,3
+contract review benefit,contract.review_benefit,read,not_required,local_validation,3,,False,,3
+contract review create,contract.review_create,write,not_required,local_validation,3,,False,,3
+contract review result,contract.review_result,read,not_required,local_validation,3,,False,,3
+contract subject add,contract.subject_add,write,not_required,api_or_business_error,5,,False,,5
+contract subject auto-fill,contract.subject_auto_fill,read,not_required,ok,,,True,autoFillSubjectInfo,0
+contract subject base-info,contract.subject_base_info,read,not_required,ok,,,True,querySubjectBaseInfo,0
+contract subject batch-delete,contract.subject_batch_delete,destructive,user_required,api_or_business_error,5,,False,,5
+contract subject delete,contract.subject_delete,destructive,user_required,gated_confirmation,3,,False,,3
+contract subject detail,contract.subject_detail,read,not_required,api_or_business_error,1,,True,querySubjectDetail,1
+contract subject detect-risk,contract.subject_detect_risk,read,not_required,ok,,,True,detectSubjectRisk,0
+contract subject export,contract.subject_export,read,not_required,api_or_business_error,5,,False,,5
+contract subject import,contract.subject_import,write,not_required,ok,,,True,importSubject,0
+contract subject import-result,contract.subject_import_result,read,not_required,ok,,,True,getImportSubjectResult,0
+contract subject import-template,contract.subject_import_template,read,not_required,ok,,,True,getImportSubjectTemplate,0
+contract subject list,contract.subject_list,read,not_required,ok,,,True,querySubjects,0
+contract subject sort,contract.subject_sort,write,not_required,api_or_business_error,5,,False,,5
+contract subject update,contract.subject_update,write,not_required,api_or_business_error,5,,False,,5
+dev app create,dev.create_dev_app,write,user_required,gated_confirmation,,,False,,3
+dev app credentials get,dev.get_dev_app_credentials,read,not_required,api_or_business_error,,,True,get_dev_app_credentials,1
+dev app delete,dev.delete_dev_app,destructive,user_required,gated_confirmation,,,False,,3
+dev app disable,dev.disable_dev_app,write,user_required,gated_confirmation,,,False,,3
+dev app enable,dev.enable_dev_app,write,user_required,gated_confirmation,,,False,,3
+dev app event list,dev.list_dev_app_events,read,not_required,api_or_business_error,,,True,list_dev_app_events,1
+dev app event subscribe,dev.subscribe_dev_app_events,write,user_required,gated_confirmation,,,False,,3
+dev app event unsubscribe,dev.unsubscribe_dev_app_events,write,user_required,gated_confirmation,,,False,,3
+dev app get,dev.get_dev_app,read,not_required,local_validation,,,False,,3
+dev app list,dev.list_dev_app,read,not_required,ok,,,True,list_dev_app,0
+dev app member add,dev.add_dev_app_members,write,user_required,gated_confirmation,,,False,,3
+dev app member list,dev.list_dev_app_members,read,not_required,api_or_business_error,,,True,list_dev_app_members,1
+dev app member remove,dev.remove_dev_app_members,write,user_required,gated_confirmation,,,False,,3
+dev app permission add,dev.apply_dev_app_permissions,write,user_required,gated_confirmation,,,False,,3
+dev app permission list,dev.list_dev_app_permissions,read,not_required,api_or_business_error,,,True,list_dev_app_permissions,1
+dev app permission remove,dev.remove_dev_app_permissions,write,user_required,gated_confirmation,,,False,,3
+dev app robot config,dev.set_extension_robot_config,write,user_required,gated_confirmation,,,False,,3
+dev app robot disable,dev.disable_dev_app_robot,write,user_required,gated_confirmation,,,False,,3
+dev app robot enable,dev.enable_dev_app_robot,write,user_required,gated_confirmation,,,False,,3
+dev app robot get,dev.get_extension_robot_config,read,not_required,api_or_business_error,,,True,get_extension_robot_config,1
+dev app robot result,dev.query_robot_create_result,read,not_required,api_or_business_error,,,True,query_robot_create_result,1
+dev app robot submit,dev.submit_robot_create_task,write,user_required,gated_confirmation,,,False,,3
+dev app security config,dev.update_dev_app_security_config,write,user_required,gated_confirmation,,,False,,3
+dev app update,dev.update_dev_app,write,user_required,gated_confirmation,,,False,,3
+dev app version check-approval,dev.version_check_approval,read,not_required,api_or_business_error,,,True,publish_dev_app_version,1
+dev app version create,dev.create_dev_app_version,write,user_required,gated_confirmation,,,False,,3
+dev app version get,dev.get_dev_app_version_detail,read,not_required,api_or_business_error,,,True,get_dev_app_version_detail,1
+dev app version list,dev.list_dev_app_versions,read,not_required,api_or_business_error,,,True,list_dev_app_versions,1
+dev app version publish,dev.publish_dev_app_version,write,user_required,gated_confirmation,,,False,,3
+dev app version status,dev.get_dev_app_version_status,read,not_required,api_or_business_error,,,True,get_dev_app_version_status,1
+dev app webapp config,dev.set_extension_webapp_config,write,user_required,gated_confirmation,,,False,,3
+dev app webapp get,dev.get_extension_webapp_config,read,not_required,api_or_business_error,,,True,get_extension_webapp_config,1
+dev connect,dev.connect,write,not_required,local_validation,3,,False,,3
+dev connect list,dev.connect_list,read,not_required,ok,,,False,,0
+dev connect restart,dev.connect_restart,destructive,not_required,local_validation,,,False,,3
+dev connect status,dev.connect_status,write,not_required,local_validation,3,,False,,3
+dev connect stop,dev.connect_stop,write,not_required,local_validation,,,False,,3
+dev doc search,dev.search_open_platform_docs_rag,read,not_required,local_validation,3,,False,,3
+dev mcp auth get,dev.mcp_auth_config_get,read,not_required,local_validation,,,False,,3
+dev mcp auth save,dev.mcp_auth_config_save,write,user_required,local_validation,,,False,,3
+dev mcp credential bind,dev.mcp_credential_bind,write,user_required,local_validation,,,False,,3
+dev mcp credential debug,dev.mcp_credential_debug,write,user_required,local_validation,,,False,,3
+dev mcp credential delete,dev.mcp_credential_delete,destructive,user_required,local_validation,,,False,,3
+dev mcp credential get,dev.mcp_credential_get,read,not_required,local_validation,,,False,,3
+dev mcp credential list,dev.mcp_credential_list,read,not_required,local_validation,,,False,,3
+dev mcp credential save,dev.mcp_credential_save,write,user_required,local_validation,,,False,,3
+dev mcp credential unbind,dev.mcp_credential_unbind,write,user_required,local_validation,,,False,,3
+dev mcp hsf method-list,dev.mcp_hsf_method_list,read,not_required,api_or_business_error,,,True,mcp_hsf_method_list,1
+dev mcp member add,dev.mcp_member_add,write,user_required,local_validation,,,False,,3
+dev mcp member list,dev.mcp_member_list,read,not_required,local_validation,,,False,,3
+dev mcp member remove,dev.mcp_member_remove,destructive,user_required,local_validation,,,False,,3
+dev mcp service create,dev.mcp_service_create,write,user_required,local_validation,,,False,,3
+dev mcp service delete,dev.mcp_service_delete,destructive,user_required,local_validation,,,False,,3
+dev mcp service get,dev.mcp_service_get,read,not_required,local_validation,,,False,,3
+dev mcp service list,dev.mcp_service_list,read,not_required,ok,,,True,mcp_service_list,0
+dev mcp service update,dev.mcp_service_update,write,user_required,local_validation,,,False,,3
+dev mcp tool create,dev.mcp_tool_create_http,write,user_required,local_validation,,,False,,3
+dev mcp tool create-hsf,dev.mcp_tool_create_hsf,write,user_required,local_validation,,,False,,3
+dev mcp tool debug,dev.mcp_tool_debug,write,user_required,local_validation,,,False,,3
+dev mcp tool delete,dev.mcp_tool_delete,destructive,user_required,local_validation,,,False,,3
+dev mcp tool get,dev.mcp_tool_get,read,not_required,local_validation,,,False,,3
+dev mcp tool list,dev.mcp_tool_list,read,not_required,local_validation,,,False,,3
+dev mcp tool publish,dev.mcp_tool_publish,write,user_required,local_validation,,,False,,3
+dev mcp tool update,dev.mcp_tool_update_http,write,user_required,local_validation,,,False,,3
+dev mcp tool update-hsf,dev.mcp_tool_update_hsf,write,user_required,local_validation,,,False,,3
+dev mcp tool versions,dev.mcp_tool_versions,read,not_required,local_validation,,,False,,3
+dev mcp url get,dev.mcp_server_url_get,read,not_required,local_validation,,,False,,3
+devapp +create,devapp.shortcut_create,write,user_required,gated_confirmation,,,False,,3
+devapp +credentials-get,devapp.shortcut_credentials_get,read,not_required,api_or_business_error,,,True,get_dev_app_credentials,1
+devapp +delete,devapp.shortcut_delete,destructive,user_required,gated_confirmation,,,False,,3
+devapp +disable,devapp.shortcut_disable,destructive,user_required,gated_confirmation,,,False,,3
+devapp +enable,devapp.shortcut_enable,write,user_required,gated_confirmation,,,False,,3
+devapp +event-list,devapp.shortcut_event_list,read,not_required,api_or_business_error,,,True,list_dev_app_events,1
+devapp +event-subscribe,devapp.shortcut_event_subscribe,write,user_required,gated_confirmation,,,False,,3
+devapp +get,devapp.shortcut_get,read,not_required,api_or_business_error,,,True,get_dev_app,1
+devapp +list,devapp.shortcut_list,read,not_required,api_or_business_error,,,True,list_dev_app,1
+devapp +member-add,devapp.shortcut_member_add,write,user_required,gated_confirmation,,,False,,3
+devapp +member-list,devapp.shortcut_member_list,read,not_required,api_or_business_error,,,True,list_dev_app_members,1
+devapp +member-remove,devapp.shortcut_member_remove,destructive,user_required,gated_confirmation,,,False,,3
+devapp +permission-list,devapp.shortcut_permission_list,read,not_required,api_or_business_error,,,True,list_dev_app_permissions,1
+devapp +robot-config,devapp.shortcut_robot_config,write,user_required,local_validation,,,False,,3
+devapp +robot-disable,devapp.shortcut_robot_disable,destructive,user_required,gated_confirmation,,,False,,3
+devapp +robot-enable,devapp.shortcut_robot_enable,write,user_required,gated_confirmation,,,False,,3
+devapp +robot-get,devapp.shortcut_robot_get,read,not_required,api_or_business_error,,,True,get_extension_robot_config,1
+devapp +update,devapp.shortcut_update,write,user_required,local_validation,,,False,,3
+devapp +version-check-approval,devapp.shortcut_version_check_approval,read,not_required,api_or_business_error,,,True,publish_dev_app_version,1
+devapp +version-create,devapp.shortcut_version_create,write,user_required,gated_confirmation,,,False,,3
+devapp +version-get,devapp.shortcut_version_get,read,not_required,api_or_business_error,,,True,get_dev_app_version_detail,1
+devapp +version-list,devapp.shortcut_version_list,read,not_required,api_or_business_error,,,True,list_dev_app_versions,1
+devapp +version-status,devapp.shortcut_version_status,read,not_required,api_or_business_error,,,True,get_dev_app_version_status,1
+devapp +webapp-config,devapp.shortcut_webapp_config,write,user_required,local_validation,,,False,,3
+devapp +webapp-get,devapp.shortcut_webapp_get,read,not_required,api_or_business_error,,,True,get_extension_webapp_config,1
+devdoc +search-docs,devdoc.shortcut_search_docs,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_open_platform_docs,4
+devdoc article search,devdoc.search_open_platform_docs_rag,read,not_required,local_validation,3,,False,,3
+ding +list,ding.shortcut_list,read,not_required,ok,,,True,list_ding_messages,0
+ding +recall-personal,ding.shortcut_recall_personal,destructive,user_required,gated_confirmation,,,False,,3
+ding +receiver-status,ding.shortcut_receiver_status,read,not_required,api_or_business_error,,,True,list_ding_receiver_status,1
+ding +send-by-message,ding.shortcut_send_by_message,write,user_required,gated_confirmation,,,False,,3
+ding +send-personal,ding.shortcut_send_personal,write,user_required,gated_confirmation,,,False,,3
+ding message recall,ding.recall_ding_message,write,not_required,denied_permission,,COMMAND_INACTIVE,True,recall_ding_message,4
+ding message send,ding.send_ding_message,write,not_required,denied_permission,,COMMAND_INACTIVE,True,send_ding_message,4
+dingtalk-tag capability mcp create,dingtalk-tag.create_mcp,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag capability mcp delete,dingtalk-tag.delete_mcp,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag capability mcp list,dingtalk-tag.list_mcps,read,not_required,api_or_business_error,1,,True,list_mcps,1
+dingtalk-tag capability mcp query,dingtalk-tag.get_mcp_detail,read,not_required,api_or_business_error,1,,True,query_mcp,1
+dingtalk-tag capability mcp update,dingtalk-tag.update_mcp,write,user_required,local_validation,3,,False,,3
+dingtalk-tag capability skill create,dingtalk-tag.create_skill_from_file,write,user_required,local_validation,3,,False,,3
+dingtalk-tag capability skill delete,dingtalk-tag.delete_skill,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag capability skill list,dingtalk-tag.list_skills,read,not_required,api_or_business_error,1,,True,list_skills,1
+dingtalk-tag capability skill query,dingtalk-tag.get_skill_detail,read,not_required,api_or_business_error,1,,True,query_skill,1
+dingtalk-tag capability skill update,dingtalk-tag.update_skill,write,user_required,local_validation,3,,False,,3
+dingtalk-tag channel binding,dingtalk-tag.channel_binding,read,not_required,local_validation,,,False,,3
+dingtalk-tag channel capabilities,dingtalk-tag.channel_capabilities,read,not_required,ok,,,False,,0
+dingtalk-tag channel operator-private,dingtalk-tag.channel_operator_private,write,not_required,local_validation,,,False,,3
+dingtalk-tag channel reply,dingtalk-tag.channel_reply,write,not_required,local_validation,,,False,,3
+dingtalk-tag connect,dingtalk-tag.connect,write,user_required,local_validation,,,False,,3
+dingtalk-tag connect list,dingtalk-tag.connect_list,read,not_required,ok,,agent_initialization_failed,False,,0
+dingtalk-tag connect restart,dingtalk-tag.connect_restart,write,not_required,api_or_business_error,,,False,,5
+dingtalk-tag connect status,dingtalk-tag.connect_status,read,not_required,api_or_business_error,,,False,,5
+dingtalk-tag connect stop,dingtalk-tag.connect_stop,write,not_required,api_or_business_error,,,False,,5
+dingtalk-tag connect unbind,dingtalk-tag.connect_unbind,write,user_required,gated_confirmation,,,False,,3
+dingtalk-tag manage create,dingtalk-tag.create_digital_employee,write,not_required,api_or_business_error,1,,True,create_digital_employee,1
+dingtalk-tag manage delete,dingtalk-tag.delete_digital_employee,destructive,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag manage detail,dingtalk-tag.get_digital_employee_detail,read,not_required,api_or_business_error,1,,True,get_digital_employee_detail,1
+dingtalk-tag manage list,dingtalk-tag.list_digital_employees,read,not_required,ok,,,True,list_digital_employees,0
+dingtalk-tag manage login,dingtalk-tag.login,write,not_required,api_or_business_error,,,True,get_digital_employee_detail,1
+dingtalk-tag manage publish,dingtalk-tag.publish_digital_employee,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag manage save-draft,dingtalk-tag.update_digital_employee_draft,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag manage set-visibility,dingtalk-tag.set_visibility,write,user_required,gated_confirmation,3,,False,,3
+dingtalk-tag run run-status,dingtalk-tag.query_de_run_status,read,not_required,api_or_business_error,1,,True,query_de_run_status,1
+dingtalk-tag run trace,dingtalk-tag.query_de_trace,read,not_required,api_or_business_error,1,,True,query_de_trace,1
+doc +access-change,doc.shortcut_access_change,write,user_required,gated_confirmation,3,,False,,3
+doc +access-grant,doc.shortcut_access_grant,write,user_required,gated_confirmation,3,,False,,3
+doc +access-revoke,doc.shortcut_access_revoke,destructive,user_required,gated_confirmation,3,,False,,3
+doc +background-delete,doc.shortcut_background_delete,write,user_required,gated_confirmation,3,,False,,3
+doc +background-update,doc.shortcut_background_update,write,not_required,local_validation,3,,False,,3
+doc +checkpoint-update,doc.shortcut_checkpoint_update,write,user_required,gated_confirmation,3,,False,,3
+doc +comment-create,doc.shortcut_comment_create,write,user_required,gated_confirmation,3,,False,,3
+doc +comment-delete,doc.shortcut_comment_delete,destructive,user_required,gated_confirmation,3,,False,,3
+doc +comment-list,doc.shortcut_comment_list,read,not_required,api_or_business_error,1,,True,list_comments,1
+doc +comment-reply,doc.shortcut_comment_reply,write,user_required,gated_confirmation,3,,False,,3
+doc +comment-update,doc.shortcut_comment_update,write,not_required,api_or_business_error,1,,True,update_comment,1
+doc +copy,doc.shortcut_copy,write,user_required,gated_confirmation,3,,False,,3
+doc +create,doc.shortcut_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_document,1
+doc +create-from-template,doc.shortcut_create_from_template,write,not_required,local_validation,3,,False,,3
+doc +create-with-media,doc.shortcut_create_with_media,write,user_required,local_validation,,,False,,3
+doc +doc-append,doc.shortcut_doc_append,write,user_required,gated_confirmation,3,,False,,3
+doc +download-overwrite,doc.shortcut_download_overwrite,write,user_required,local_validation,,,False,,3
+doc +export,doc.shortcut_export,read,not_required,api_or_business_error,1,,True,submit_export_job,1
+doc +export-get,doc.shortcut_export_get,read,not_required,api_or_business_error,1,,True,query_export_job,1
+doc +export-submit,doc.shortcut_export_submit,read,not_required,api_or_business_error,1,,True,submit_export_job,1
+doc +fetch,doc.shortcut_fetch,read,not_required,local_validation,3,,False,,3
+doc +find-doc,doc.shortcut_find_doc,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,4
+doc +grant-and-share,doc.shortcut_grant_and_share,write,user_required,gated_confirmation,3,,False,,3
+doc +history-list,doc.shortcut_history_list,read,not_required,api_or_business_error,1,,True,list_doc_versions,1
+doc +history-revert,doc.shortcut_history_revert,destructive,user_required,gated_confirmation,3,,False,,3
+doc +history-save,doc.shortcut_history_save,write,not_required,api_or_business_error,1,,True,save_doc_version,1
+doc +import,doc.shortcut_import,write,not_required,local_validation,3,,False,,3
+doc +inspect,doc.shortcut_inspect,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_document_info,4
+doc +list,doc.shortcut_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_nodes,1
+doc +media-download,doc.shortcut_media_download,read,not_required,local_validation,3,,False,,3
+doc +media-insert,doc.shortcut_media_insert,write,user_required,local_validation,3,,False,,3
+doc +media-list,doc.shortcut_media_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_document_blocks,4
+doc +media-preview,doc.shortcut_media_preview,read,not_required,local_validation,3,,False,,3
+doc +media-upload,doc.shortcut_media_upload,write,user_required,local_validation,,,False,,3
+doc +move,doc.shortcut_move,write,user_required,gated_confirmation,3,,False,,3
+doc +resource-delete,doc.shortcut_resource_delete,destructive,user_required,gated_confirmation,3,,False,,3
+doc +resource-download,doc.shortcut_resource_download,read,not_required,api_or_business_error,1,,True,get_document_style,1
+doc +resource-update,doc.shortcut_resource_update,write,user_required,local_validation,3,,False,,3
+doc +review,doc.shortcut_review,read,not_required,api_or_business_error,1,,True,list_comments,1
+doc +script,doc.shortcut_script,write,not_required,ok,,,False,,0
+doc +search,doc.shortcut_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,1
+doc +share,doc.shortcut_share,write,user_required,gated_confirmation,3,,False,,3
+doc +share-doc,doc.shortcut_share_doc,write,user_required,gated_confirmation,3,,False,,3
+doc +template-list,doc.shortcut_template_list,read,not_required,ok,,,True,list_doc_templates,0
+doc +template-search,doc.shortcut_template_search,read,not_required,ok,,,True,search_doc_templates,0
+doc +update,doc.shortcut_update,write,user_required,local_validation,3,,False,,3
+doc +version-list,doc.shortcut_version_list,read,not_required,api_or_business_error,1,,True,list_doc_versions,1
+doc +version-revert,doc.shortcut_version_revert,destructive,user_required,gated_confirmation,3,,False,,3
+doc +version-save,doc.shortcut_version_save,write,user_required,gated_confirmation,3,,False,,3
+doc block delete,doc.delete_document_block,destructive,user_required,gated_confirmation,3,,False,,3
+doc block insert,doc.insert_document_block,write,not_required,api_or_business_error,5,,False,,5
+doc block list,doc.list_document_blocks,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_document_blocks,4
+doc block update,doc.update_document_block,write,not_required,api_or_business_error,5,,False,,5
+doc comment batch-query,doc.batch_query_comments,read,not_required,api_or_business_error,5,,False,,5
+doc comment create,doc.create_comment,write,not_required,api_or_business_error,1,,True,create_comment,1
+doc comment create-inline,doc.create_inline_comment,write,not_required,api_or_business_error,1,,True,create_inline_comment,1
+doc comment delete,doc.delete_comment,write,user_required,gated_confirmation,3,,False,,3
+doc comment list,doc.list_comments,read,not_required,api_or_business_error,1,,True,list_comments,1
+doc comment list-replies,doc.list_replies,read,not_required,api_or_business_error,,,True,list_replies,1
+doc comment react-reply,doc.react_reply,write,not_required,local_validation,3,,False,,3
+doc comment reply,doc.reply_comment,write,not_required,api_or_business_error,1,,True,reply_comment,1
+doc comment resolve,doc.resolve_comment,write,not_required,api_or_business_error,1,,True,resolve_comment,1
+doc comment restore,doc.restore_comment,write,not_required,api_or_business_error,1,,True,restore_comment,1
+doc comment update,doc.update_comment,write,not_required,api_or_business_error,1,,True,update_comment,1
+doc copy,doc.copy_document,write,not_required,api_or_business_error,1,,True,copy_document,1
+doc create,doc.create_document,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_document,4
+doc delete,doc.delete_document,destructive,user_required,gated_confirmation,3,,False,,3
+doc download,doc.download_file,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_document_info,4
+doc export get,doc.query_export_job,read,not_required,api_or_business_error,1,,True,query_export_job,1
+doc file create,doc.create_file,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_file,4
+doc folder create,doc.create_folder,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_folder,4
+doc import get,doc.import_get,write,not_required,api_or_business_error,1,,True,query_import_task,1
+doc info,doc.get_document_info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_document_info,4
+doc list,doc.list_nodes,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_nodes,4
+doc media download,doc.download_doc_attachment,read,not_required,api_or_business_error,5,,False,,5
+doc media insert,doc.media_insert,write,not_required,api_or_business_error,5,,False,,5
+doc media upload,doc.media_upload,write,user_required,api_or_business_error,5,,False,,5
+doc move,doc.move_document,write,not_required,api_or_business_error,1,,True,move_document,1
+doc permission add,doc.add_permission,write,not_required,api_or_business_error,5,,False,,5
+doc permission list,doc.list_permission,read,not_required,api_or_business_error,1,,True,list_permission,1
+doc permission remove,doc.remove_permission,write,user_required,api_or_business_error,5,,False,,5
+doc permission update,doc.update_permission,write,not_required,api_or_business_error,5,,False,,5
+doc read,doc.get_document_content,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_document_content,4
+doc rename,doc.rename_document,write,not_required,api_or_business_error,1,,True,rename_document,1
+doc search,doc.search_documents,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,4
+doc style background clear,doc.style_background_clear,write,not_required,api_or_business_error,1,,True,update_document_style,1
+doc style background set,doc.style_background_set,write,not_required,api_or_business_error,5,,False,,5
+doc style cover clear,doc.style_cover_clear,write,not_required,api_or_business_error,1,,True,update_document_style,1
+doc style cover set,doc.style_cover_set,write,not_required,api_or_business_error,5,,False,,5
+doc style get,doc.get_document_style,read,not_required,api_or_business_error,1,,True,get_document_style,1
+doc template apply,doc.template_apply,write,not_required,api_or_business_error,1,,True,apply_doc_template,1
+doc template list,doc.template_list,read,not_required,ok,,,True,list_doc_templates,0
+doc template search,doc.template_search,read,not_required,ok,,,True,search_doc_templates,0
+doc update,doc.update_document,write,not_required,api_or_business_error,5,,False,,5
+doc upload,doc.upload,write,not_required,api_or_business_error,5,,False,,5
+doc version list,doc.version_list,read,not_required,api_or_business_error,1,,True,list_doc_versions,1
+doc version revert,doc.version_revert,write,user_required,gated_confirmation,3,,False,,3
+doc version save,doc.version_save,write,not_required,api_or_business_error,1,,True,save_doc_version,1
+doc whiteboard insert,doc.whiteboard_insert,write,user_required,gated_confirmation,3,,False,,3
+drive +copy,drive.shortcut_copy,write,user_required,gated_confirmation,,,False,,3
+drive +cover,drive.shortcut_cover,read,not_required,api_or_business_error,,,True,get_cover,1
+drive +create-folder,drive.shortcut_create_folder,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_folder,4
+drive +create-shortcut,drive.shortcut_create_shortcut,write,not_required,api_or_business_error,,,True,create_shortcut,1
+drive +delete,drive.shortcut_delete,destructive,user_required,gated_confirmation,,,False,,3
+drive +download,drive.shortcut_download,read,not_required,denied_permission,,COMMAND_INACTIVE,True,download_file,4
+drive +find-file,drive.shortcut_find_file,read,not_required,ok,,,True,search_files,0
+drive +info,drive.shortcut_info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_file_info,4
+drive +inspect,drive.shortcut_inspect,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_file_info,4
+drive +list,drive.shortcut_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_files,1
+drive +move,drive.shortcut_move,write,user_required,gated_confirmation,,,False,,3
+drive +publish-get,drive.shortcut_publish_get,read,not_required,api_or_business_error,,,True,get_file_publish_status,1
+drive +publish-set,drive.shortcut_publish_set,write,user_required,gated_confirmation,,,False,,3
+drive +publish-unset,drive.shortcut_publish_unset,write,user_required,gated_confirmation,,,False,,3
+drive +recent,drive.shortcut_recent,read,not_required,ok,,,True,get_recent_list,0
+drive +recycle-list,drive.shortcut_recycle_list,read,not_required,ok,,,True,list_recycle_items,0
+drive +recycle-restore,drive.shortcut_recycle_restore,write,user_required,gated_confirmation,,,False,,3
+drive +rename,drive.shortcut_rename,write,user_required,gated_confirmation,,,False,,3
+drive +search,drive.shortcut_search,read,not_required,ok,,,True,search_files,0
+drive +search-docs,drive.shortcut_search_docs,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,4
+drive +star-add,drive.shortcut_star_add,write,not_required,api_or_business_error,,,True,mark_star,1
+drive +star-list,drive.shortcut_star_list,read,not_required,ok,,,True,get_star_list,0
+drive +star-remove,drive.shortcut_star_remove,write,not_required,api_or_business_error,,,True,unmark_star,1
+drive +stats,drive.shortcut_stats,read,not_required,api_or_business_error,,,True,get_node_stats,1
+drive +upload,drive.shortcut_upload,write,user_required,gated_confirmation,,,False,,3
+drive +version-download,drive.shortcut_version_download,read,not_required,api_or_business_error,,,True,list_file_versions,1
+drive +version-get,drive.shortcut_version_get,read,not_required,api_or_business_error,,,True,list_file_versions,1
+drive +version-history,drive.shortcut_version_history,read,not_required,api_or_business_error,,,True,list_file_versions,1
+drive +version-revert,drive.shortcut_version_revert,write,user_required,gated_confirmation,,,False,,3
+drive comment batch-query,drive.batch_query_comments,read,not_required,api_or_business_error,1,,True,batch_query_comments,1
+drive comment create,drive.create_file_comment,write,user_required,gated_confirmation,3,,False,,3
+drive comment create-v2,drive.create_comment,write,user_required,gated_confirmation,3,,False,,3
+drive comment delete,drive.delete_comment,write,user_required,gated_confirmation,3,,False,,3
+drive comment list,drive.list_file_comments,read,not_required,api_or_business_error,1,,True,list_file_comments,1
+drive comment list-replies,drive.list_replies,read,not_required,api_or_business_error,,,True,list_replies,1
+drive comment list-v2,drive.list_comments,read,not_required,api_or_business_error,1,,True,list_comments,1
+drive comment react-reply,drive.react_reply,write,not_required,local_validation,3,,False,,3
+drive comment reply,drive.reply_comment,write,not_required,api_or_business_error,1,,True,reply_comment,1
+drive comment resolve,drive.resolve_comment,write,not_required,api_or_business_error,1,,True,resolve_comment,1
+drive comment restore,drive.restore_comment,write,not_required,api_or_business_error,1,,True,restore_comment,1
+drive comment update,drive.update_comment,write,not_required,api_or_business_error,1,,True,update_comment,1
+drive commit,drive.commit_upload,write,not_required,denied_permission,,COMMAND_INACTIVE,True,commit_upload,4
+drive copy,drive.copy_document,write,not_required,api_or_business_error,1,,True,copy_document,1
+drive cover,drive.get_cover,read,not_required,api_or_business_error,1,,True,get_cover,1
+drive delete,drive.delete_document,destructive,user_required,gated_confirmation,3,,False,,3
+drive download,drive.download_file,read,not_required,denied_permission,,COMMAND_INACTIVE,True,download_file,4
+drive download-version,drive.download_file_version,read,not_required,api_or_business_error,1,,True,download_file_version,1
+drive export,drive.export_document,read,not_required,api_or_business_error,1,,True,get_document_info;submit_export_job,1
+drive export get,drive.query_export_task,read,not_required,api_or_business_error,1,,True,query_task,1
+drive info,drive.get_file_info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_file_info,4
+drive list,drive.list_files,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_files,4
+drive list-spaces,drive.list_spaces,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_spaces,4
+drive mkdir,drive.create_folder,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_folder,4
+drive move,drive.move_document,write,not_required,api_or_business_error,1,,True,move_document,1
+drive permission add,drive.add_permission,write,not_required,api_or_business_error,5,,False,,5
+drive permission apply,drive.apply_permission,write,user_required,gated_confirmation,3,,False,,3
+drive permission apply-info,drive.query_permission_apply_info,read,not_required,api_or_business_error,1,,True,query_permission_apply_info,1
+drive permission get-setting,drive.get_permission_setting,read,not_required,api_or_business_error,1,,True,get_permission_setting,1
+drive permission list,drive.list_permission,read,not_required,api_or_business_error,1,,True,list_permission,1
+drive permission remove,drive.permission_remove,write,user_required,api_or_business_error,5,,False,,5
+drive permission set-share-scope,drive.set_share_scope,write,user_required,gated_confirmation,,,False,,3
+drive permission transfer-owner,drive.transfer_owner,write,user_required,api_or_business_error,5,,False,,5
+drive permission update,drive.permission_update,write,not_required,api_or_business_error,5,,False,,5
+drive publish get,drive.publish_get,read,not_required,api_or_business_error,1,,True,get_file_publish_status,1
+drive publish set,drive.publish_set,write,user_required,gated_confirmation,3,,False,,3
+drive publish unset,drive.publish_unset,write,user_required,gated_confirmation,3,,False,,3
+drive pull,drive.folder_pull,write,user_required,api_or_business_error,5,,False,,5
+drive push,drive.folder_push,write,user_required,api_or_business_error,5,,False,,5
+drive quota,drive.get_storage_quota,read,not_required,ok,,,True,get_storage_quota,0
+drive quota apps,drive.list_storage_apps,read,not_required,ok,,,True,list_storage_apps,0
+drive recent,drive.recent,read,not_required,ok,,,True,get_recent_list,0
+drive recycle list,drive.recycle_list,read,not_required,ok,,,True,list_recycle_items,0
+drive recycle restore,drive.recycle_restore,write,not_required,api_or_business_error,1,,True,restore_recycle_item,1
+drive rename,drive.rename_document,write,not_required,denied_permission,,COMMAND_INACTIVE,True,get_file_info,4
+drive revert,drive.revert_file_version,write,user_required,gated_confirmation,3,,False,,3
+drive search,drive.search_files,read,not_required,ok,,,True,search_documents;search_files,0
+drive shortcut,drive.create_shortcut,write,not_required,api_or_business_error,1,,True,create_shortcut,1
+drive star add,drive.mark_star,write,not_required,api_or_business_error,1,,True,mark_star,1
+drive star list,drive.get_star_list,read,not_required,ok,,,True,get_star_list,0
+drive star remove,drive.unmark_star,write,not_required,api_or_business_error,1,,True,unmark_star,1
+drive stats,drive.get_node_stats,read,not_required,api_or_business_error,1,,True,get_node_stats,1
+drive status,drive.folder_status,read,not_required,api_or_business_error,5,,False,,5
+drive sync,drive.folder_sync,write,user_required,api_or_business_error,5,,False,,5
+drive task get,drive.query_task,read,not_required,local_validation,,,False,,3
+drive upload,drive.upload,write,not_required,api_or_business_error,5,,False,,5
+drive upload-info,drive.get_upload_info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_upload_info,4
+event +listen-im,event.listen_im,write,not_required,timeout,,,False,,
+event consume,event.consume,write,not_required,local_validation,3,,False,,3
+event list,event.list,read,not_required,ok,,,False,,0
+event schema,event.schema,read,not_required,local_validation,3,,False,,3
+event status,event.status,read,not_required,ok,,,False,,0
+event stop,event.stop,destructive,user_required,local_validation,3,,False,,3
+hrbrain +get-pool,hrbrain.shortcut_get_pool,read,not_required,api_or_business_error,,,True,get_talent_pool_detail,1
+hrbrain +list-pool-employees,hrbrain.shortcut_list_pool_employees,read,not_required,api_or_business_error,,,True,list_pool_employees,1
+hrbrain +list-pools,hrbrain.shortcut_list_pools,read,not_required,ok,,,True,list_talent_pools,0
+hrbrain +profile-career,hrbrain.shortcut_profile_career,read,not_required,api_or_business_error,,,True,get_employee_career,1
+hrbrain +profile-labels,hrbrain.shortcut_profile_labels,read,not_required,api_or_business_error,,,True,get_profile_label,1
+hrbrain +profile-metadata,hrbrain.shortcut_profile_metadata,read,not_required,api_or_business_error,,,True,get_profile_metadata,1
+hrbrain +profile-performance,hrbrain.shortcut_profile_performance,read,not_required,api_or_business_error,,,True,get_employee_performance,1
+hrbrain +query-profile,hrbrain.shortcut_query_profile,read,not_required,local_validation,,,False,,3
+hrbrain +search-employees,hrbrain.shortcut_search_employees,read,not_required,local_validation,,,False,,3
+hrbrain +search-employees-structured,hrbrain.shortcut_search_employees_structured,read,not_required,local_validation,,,False,,3
+hrbrain +search-fields,hrbrain.shortcut_search_fields,read,not_required,api_or_business_error,,,True,get_search_fields,1
+hrbrain profile career,hrbrain.get_employee_career,read,not_required,api_or_business_error,1,,True,get_employee_career,1
+hrbrain profile labels,hrbrain.get_profile_label,read,not_required,ok,,,True,get_profile_label,0
+hrbrain profile metadata,hrbrain.get_profile_metadata,read,not_required,api_or_business_error,1,,True,get_profile_metadata,1
+hrbrain profile performance,hrbrain.get_employee_performance,read,not_required,api_or_business_error,1,,True,get_employee_performance,1
+hrbrain profile query,hrbrain.query_profile_data,read,not_required,api_or_business_error,5,,False,,5
+hrbrain search employees,hrbrain.search_employees,read,not_required,api_or_business_error,1,,True,search_employees,1
+hrbrain search employees-structured,hrbrain.search_employees_structured,read,not_required,api_or_business_error,1,,True,search_employees_structured,1
+hrbrain search fields,hrbrain.get_search_fields,read,not_required,api_or_business_error,1,,True,get_search_fields,1
+hrbrain talent-pool detail,hrbrain.get_talent_pool_detail,read,not_required,api_or_business_error,1,,True,get_talent_pool_detail,1
+hrbrain talent-pool employees,hrbrain.list_pool_employees,read,not_required,api_or_business_error,1,,True,list_pool_employees,1
+hrbrain talent-pool list,hrbrain.list_talent_pools,read,not_required,ok,,,True,list_talent_pools,0
+hrbrain talent-pool move-members,hrbrain.entering_or_leaving_pool,write,user_required,gated_confirmation,3,,False,,3
+hrbrain talent-pool save,hrbrain.create_or_update_pool,write,user_required,gated_confirmation,3,,False,,3
+html create,html.create,write,not_required,api_or_business_error,5,,False,,5
+html fetch,html.fetch,read,not_required,api_or_business_error,5,,True,get_document_info;get_file_info,5
+html overwrite,html.overwrite,destructive,user_required,api_or_business_error,5,,False,,5
+html patch,html.patch,write,user_required,api_or_business_error,5,,False,,5
+live +list-my-lives,live.shortcut_list_my_lives,read,not_required,api_or_business_error,1,,False,,1
+live stream list,live.get_my_lives,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_my_lives,4
+mail +contact-list,mail.shortcut_contact_list,read,not_required,local_validation,3,,False,,3
+mail +draft-create,mail.shortcut_draft_create,write,user_required,local_validation,3,,False,,3
+mail +draft-edit,mail.shortcut_draft_edit,write,user_required,local_validation,3,,False,,3
+mail +find-mail-user,mail.shortcut_find_mail_user,read,not_required,api_or_business_error,,,True,search_mail_users,1
+mail +folder-list,mail.shortcut_folder_list,read,not_required,api_or_business_error,,,True,list_folders,1
+mail +message,mail.shortcut_message,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +messages,mail.shortcut_messages,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +recent-mail,mail.shortcut_recent_mail,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +search-mail,mail.shortcut_search_mail,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +tag-list,mail.shortcut_tag_list,read,not_required,api_or_business_error,1,,True,list_tags,1
+mail +template-create,mail.shortcut_template_create,write,user_required,gated_confirmation,3,,False,,3
+mail +template-list,mail.shortcut_template_list,read,not_required,local_validation,3,,False,,3
+mail +template-update,mail.shortcut_template_update,write,user_required,local_validation,3,,False,,3
+mail +thread,mail.shortcut_thread,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +thread-list,mail.shortcut_thread_list,read,not_required,api_or_business_error,1,,True,list_mailbox_threads,1
+mail +triage,mail.shortcut_triage,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +unread-mail,mail.shortcut_unread_mail,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail +user-search,mail.shortcut_user_search,read,not_required,local_validation,,,False,,3
+mail attachment download,mail.create_download_session,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail attachment list,mail.list_mail_attachments,read,not_required,api_or_business_error,1,,True,list_mail_attachments,1
+mail calendar list,mail.list_mailbox_calendars,read,not_required,api_or_business_error,1,,True,list_mailbox_calendars,1
+mail calendar-event list,mail.list_mailbox_calendar_events,read,not_required,api_or_business_error,1,,True,list_mailbox_calendar_events,1
+mail contact batch-delete,mail.batch_delete_user_mail_contacts,write,not_required,api_or_business_error,1,,True,batch_delete_user_mail_contacts,1
+mail contact create,mail.create_user_mail_contact,write,not_required,api_or_business_error,1,,True,create_user_mail_contact,1
+mail contact list,mail.list_user_mail_contacts,read,not_required,api_or_business_error,1,,True,list_user_mail_contacts,1
+mail contact update,mail.update_user_mail_contact,write,not_required,api_or_business_error,1,,True,update_user_mail_contact,1
+mail draft create,mail.create_draft,write,not_required,api_or_business_error,1,,True,create_draft,1
+mail draft send,mail.send_draft,write,not_required,api_or_business_error,1,,True,send_draft,1
+mail draft update,mail.update_draft,write,not_required,api_or_business_error,1,,True,update_draft,1
+mail folder create,mail.create_mail_folder,write,not_required,api_or_business_error,1,,True,create_mail_folder,1
+mail folder delete,mail.delete_mail_folder,write,not_required,api_or_business_error,1,,True,delete_mail_folder,1
+mail folder list,mail.list_folders,read,not_required,api_or_business_error,1,,True,list_folders,1
+mail folder update,mail.update_mail_folder,write,not_required,api_or_business_error,1,,True,update_mail_folder,1
+mail mailbox list,mail.list_user_mailboxes,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail mailbox shared-with-me,mail.list_shared_with_me,read,not_required,api_or_business_error,1,,True,list_shared_with_me,1
+mail message batch-delete,mail.batch_delete_message,write,not_required,api_or_business_error,1,,True,batch_delete_message,1
+mail message batch-move,mail.batch_move_message,write,not_required,api_or_business_error,1,,True,batch_move_message,1
+mail message export,mail.export_message_mime,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_email_by_message_id,4
+mail message forward,mail.create_forward_draft,write,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail message get,mail.get_email_by_message_id,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_email_by_message_id,4
+mail message list,mail.list_emails,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_emails,4
+mail message reply,mail.create_reply_draft,write,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail message reply-all,mail.create_replyall_draft,write,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_mailboxes,4
+mail message search,mail.search_emails,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_emails,4
+mail message send,mail.send_email,write,not_required,denied_permission,,COMMAND_INACTIVE,True,send_email,4
+mail message share-to-chat,mail.share_message_to_chat,write,user_required,gated_confirmation,3,,False,,3
+mail tag list,mail.list_tags,read,not_required,api_or_business_error,1,,True,list_tags,1
+mail template create,mail.create_user_message_template,write,not_required,api_or_business_error,1,,True,create_user_message_template,1
+mail template delete,mail.delete_user_message_template,write,not_required,api_or_business_error,1,,True,delete_user_message_template,1
+mail template get,mail.get_user_message_template,read,not_required,api_or_business_error,1,,True,get_user_message_template,1
+mail template list,mail.list_user_message_templates,read,not_required,api_or_business_error,1,,True,list_user_message_templates,1
+mail template update,mail.update_user_message_template,write,not_required,api_or_business_error,5,,False,,5
+mail thread get,mail.get_thread,read,not_required,api_or_business_error,1,,True,get_thread,1
+mail user batch-get,mail.batch_get_users_by_org_emails,read,not_required,api_or_business_error,,,True,batch_get_users_by_org_emails,1
+mail user get,mail.get_user_by_org_email,read,not_required,ok,,,True,get_user_by_org_email,0
+mail user search,mail.search_mail_users,read,not_required,api_or_business_error,5,,False,,5
+markdown comment list,markdown.list_comments,read,not_required,api_or_business_error,1,,True,list_comments,1
+markdown create,markdown.create,write,not_required,api_or_business_error,5,,False,,5
+markdown diff,markdown.diff,read,not_required,api_or_business_error,5,,False,,5
+markdown fetch,markdown.fetch,read,not_required,api_or_business_error,5,,True,get_document_info;get_file_info,5
+markdown overwrite,markdown.overwrite,destructive,user_required,api_or_business_error,5,,False,,5
+markdown patch,markdown.patch,write,user_required,api_or_business_error,5,,False,,5
+mcp published invoke,mcp.published_invoke,write,user_required,local_validation,3,,False,,3
+mcp published tools,mcp.published_tools,read,not_required,local_validation,3,,False,,3
+mcp url get,mcp.url_get,read,not_required,local_validation,3,,False,,3
+minutes +action-items,minutes.shortcut_action_items,read,not_required,denied_permission,,,True,list_by_keyword_and_time_range;list_minutes_todos,1
+minutes +apply-permission,minutes.shortcut_apply_permission,write,user_required,gated_confirmation,3,,False,,3
+minutes +detail,minutes.shortcut_detail,read,not_required,local_validation,3,,False,,3
+minutes +download,minutes.shortcut_download,read,not_required,local_validation,3,,False,,3
+minutes +export-pack,minutes.shortcut_export_pack,read,not_required,local_validation,3,,False,,3
+minutes +latest,minutes.shortcut_latest,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_minutes_basic_info;list_by_keyword_and_time_range,4
+minutes +list-all,minutes.shortcut_list_all,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes +list-mine,minutes.shortcut_list_mine,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes +list-shared,minutes.shortcut_list_shared,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes +mindmap,minutes.shortcut_mindmap,write,user_required,gated_confirmation,3,,False,,3
+minutes +minutes-search,minutes.shortcut_minutes_search,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes +prepare-asr,minutes.shortcut_prepare_asr,write,user_required,gated_confirmation,3,,False,,3
+minutes +record-pause,minutes.shortcut_record_pause,write,user_required,gated_confirmation,3,,False,,3
+minutes +record-resume,minutes.shortcut_record_resume,write,user_required,gated_confirmation,3,,False,,3
+minutes +record-start,minutes.shortcut_record_start,write,user_required,gated_confirmation,3,,False,,3
+minutes +record-stop,minutes.shortcut_record_stop,write,user_required,gated_confirmation,3,,False,,3
+minutes +record-wrap-up,minutes.shortcut_record_wrap_up,write,user_required,gated_confirmation,3,,False,,3
+minutes +replace-batch,minutes.shortcut_replace_batch,write,user_required,gated_confirmation,3,,False,,3
+minutes +search,minutes.shortcut_search,read,not_required,local_validation,,,False,,3
+minutes +share,minutes.shortcut_share,write,user_required,local_validation,3,,False,,3
+minutes +speaker-insights,minutes.shortcut_speaker_insights,write,user_required,gated_confirmation,3,,False,,3
+minutes +speaker-replace,minutes.shortcut_speaker_replace,write,user_required,local_validation,3,,False,,3
+minutes +summary,minutes.shortcut_summary,write,user_required,gated_confirmation,3,,False,,3
+minutes +sync-asr,minutes.shortcut_sync_asr,destructive,user_required,gated_confirmation,3,,False,,3
+minutes +transcript,minutes.shortcut_transcript,read,not_required,denied_permission,,,True,get_minutes_transcription;list_by_keyword_and_time_range,1
+minutes +unshare,minutes.shortcut_unshare,write,user_required,local_validation,3,,False,,3
+minutes +update,minutes.shortcut_update,write,user_required,gated_confirmation,3,,False,,3
+minutes +upload,minutes.shortcut_upload,write,user_required,gated_confirmation,3,,False,,3
+minutes +upload-and-analyze,minutes.shortcut_upload_and_analyze,write,user_required,local_validation,3,,False,,3
+minutes +upload-and-notify,minutes.shortcut_upload_and_notify,write,user_required,gated_confirmation,3,,False,,3
+minutes audio-memo list,minutes.list_audio_memos,read,not_required,ok,,,True,list_audio_memos,0
+minutes get audio,minutes.query_minutes_audio_url,read,not_required,api_or_business_error,1,,True,query_minutes_audio_url,1
+minutes get batch,minutes.batch_get_minutes_details,read,not_required,denied_permission,,COMMAND_INACTIVE,True,batch_get_minutes_details,4
+minutes get info,minutes.get_minutes_basic_info,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_minutes_basic_info,4
+minutes get keywords,minutes.get_minutes_keywords,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_minutes_keywords,4
+minutes get summary,minutes.get_minutes_ai_summary,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_minutes_ai_summary,4
+minutes get todos,minutes.list_minutes_todos,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_minutes_todos,4
+minutes get transcription,minutes.get_minutes_transcription,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_minutes_transcription,4
+minutes hot-word add,minutes.add_personal_hot_word,write,not_required,denied_permission,,COMMAND_INACTIVE,True,add_personal_hot_word,4
+minutes hot-word delete,minutes.delete_personal_hotword,write,not_required,ok,,,True,delete_personal_hotword,0
+minutes hot-word list,minutes.list_my_hotwords,read,not_required,ok,,,True,list_my_hotwords,0
+minutes list all,minutes.list_accessible_minutes,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes list mine,minutes.list_by_keyword_and_time_range,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes list shared,minutes.list_shared_minutes,read,not_required,ok,,,True,list_by_keyword_and_time_range,0
+minutes mind-graph create,minutes.create_mind_graph,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_mind_graph,4
+minutes mind-graph status,minutes.query_mind_graph_status,read,not_required,denied_permission,,COMMAND_INACTIVE,True,query_mind_graph_status,4
+minutes permission add,minutes.add_member_permission,write,not_required,local_validation,3,,False,,3
+minutes permission apply,minutes.apply_minutes_permission,write,not_required,local_validation,3,,False,,3
+minutes permission remove,minutes.remove_member_permission,write,not_required,api_or_business_error,1,,True,remove_member_permission,1
+minutes record pause,minutes.record_pause,write,not_required,api_or_business_error,1,,True,执行听记指令-发起AI听记录音,1
+minutes record resume,minutes.record_resume,write,not_required,api_or_business_error,1,,True,执行听记指令-发起AI听记录音,1
+minutes record start,minutes.record_start,write,not_required,ok,,,True,执行听记指令-发起AI听记录音,0
+minutes record stop,minutes.record_stop,write,not_required,api_or_business_error,1,,True,执行听记指令-发起AI听记录音,1
+minutes replace-text,minutes.replace_minutes_text,write,not_required,denied_permission,,COMMAND_INACTIVE,True,replace_minutes_text,4
+minutes speaker replace,minutes.replace_speaker,write,not_required,denied_permission,,COMMAND_INACTIVE,True,replace_speaker,4
+minutes speaker summary create,minutes.create_speaker_summary,write,not_required,api_or_business_error,1,,True,create_speaker_summary,1
+minutes speaker summary get,minutes.get_speaker_summary,read,not_required,api_or_business_error,1,,True,get_speaker_summary,1
+minutes tag list,minutes.query_user_tag_list,read,not_required,ok,,,True,query_user_tag_list,0
+minutes tag query,minutes.query_minutes_by_tag_id,read,not_required,api_or_business_error,1,,True,query_minutes_by_tag_id,1
+minutes update summary,minutes.update_minutes_summary,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_minutes_summary,4
+minutes update title,minutes.update_minutes_title,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_minutes_title,4
+minutes upload cancel,minutes.cancel_upload_session,write,not_required,denied_permission,,COMMAND_INACTIVE,True,cancel_upload_session,4
+minutes upload complete,minutes.complete_upload_session,write,not_required,denied_permission,,COMMAND_INACTIVE,True,complete_upload_session,4
+minutes upload create,minutes.create_upload_session,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_upload_session,4
+minutes upload create-and-notify,minutes.create_upload_session_and_notify,write,user_required,gated_confirmation,3,,False,,3
+oa +approve-by,oa.shortcut_approve_by,write,user_required,gated_confirmation,,,False,,3
+oa +done-approvals,oa.shortcut_done_approvals,read,not_required,api_or_business_error,,,True,get_done_tasks,1
+oa +list-cc,oa.shortcut_list_cc,read,not_required,ok,,,True,get_noticed_instances,0
+oa +list-executed,oa.shortcut_list_executed,read,not_required,ok,,,True,get_done_tasks,0
+oa +list-forms,oa.shortcut_list_forms,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_visible_process,4
+oa +list-pending,oa.shortcut_list_pending,read,not_required,local_validation,,,False,,3
+oa +list-submitted,oa.shortcut_list_submitted,read,not_required,ok,,,True,get_submitted_instances,0
+oa +my-initiated,oa.shortcut_my_initiated,read,not_required,ok,,,True,get_submitted_instances,0
+oa +pending,oa.shortcut_pending,read,not_required,ok,,,True,get_todo_tasks,0
+oa +search-forms,oa.shortcut_search_forms,read,not_required,ok,,,True,search_form,0
+oa approval approve,oa.approve_processInstance,write,not_required,denied_permission,,COMMAND_INACTIVE,True,approve_processInstance,4
+oa approval attachment authorize-download,oa.auth_download_file,write,not_required,local_validation,,,False,,3
+oa approval attachment authorize-preview,oa.auth_preview_attachment,write,not_required,api_or_business_error,,,True,auth_preview_attachment,1
+oa approval attachment download-url,oa.get_attachment_download_url,read,not_required,api_or_business_error,,,True,get_attachment_download_url,1
+oa approval attachment upload,oa.attachment_upload,write,not_required,local_validation,,,False,,3
+oa approval create-instance,oa.start_process_instance,write,user_required,local_validation,3,,False,,3
+oa approval detail,oa.get_processInstance_detail,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_processInstance_detail,4
+oa approval forecast-process,oa.forecast_process,read,not_required,local_validation,3,,False,,3
+oa approval form-schema,oa.get_process_schema,read,not_required,api_or_business_error,1,,True,get_process_schema,1
+oa approval image upload,oa.image_upload,write,not_required,local_validation,,,False,,3
+oa approval list-by-admin,oa.get_process_instances_by_admin,read,not_required,local_validation,3,,False,,3
+oa approval list-cc,oa.get_noticed_instances,read,not_required,ok,,,True,get_noticed_instances,0
+oa approval list-executed,oa.get_done_tasks,read,not_required,ok,,,True,get_done_tasks,0
+oa approval list-forms,oa.list_user_visible_process,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_user_visible_process,4
+oa approval list-initiated,oa.list_initiated_instances,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_initiated_instances,4
+oa approval list-pending,oa.list_pending_approvals,read,not_required,ok,,,True,get_todo_tasks,0
+oa approval list-submitted,oa.get_submitted_instances,read,not_required,ok,,,True,get_submitted_instances,0
+oa approval oa-cc-noticer,oa.oa_cc_noticer,write,not_required,api_or_business_error,1,,True,oa_cc_noticer,1
+oa approval oa-comments,oa.dingflow_comments,write,not_required,api_or_business_error,1,,True,dingflow_comments,1
+oa approval records,oa.get_processInstance_records,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_processInstance_records,4
+oa approval redirect-task,oa.redirect_task,write,not_required,api_or_business_error,1,,True,redirect_task,1
+oa approval reject,oa.reject_processInstance,write,not_required,denied_permission,,COMMAND_INACTIVE,True,reject_processInstance,4
+oa approval revoke,oa.revoke_processInstance,write,user_required,gated_confirmation,3,,False,,3
+oa approval tasks,oa.list_pending_tasks,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_pending_tasks,4
+oa approval template create,oa.create_process_template,write,not_required,local_validation,,,False,,3
+oa approval template detail,oa.get_template_detail,read,not_required,api_or_business_error,,,True,get_template_detail,1
+oa approval template list,oa.list_manage_templates,read,not_required,ok,,,True,list_manage_templates,0
+oa approval template update,oa.update_process_template,write,not_required,local_validation,,,False,,3
+pat +authorize,pat.shortcut_authorize,write,user_required,gated_confirmation,,,False,,3
+pat +browser-policy,pat.shortcut_browser_policy,write,user_required,gated_confirmation,,,False,,3
+pat browser-policy,pat.browser_policy,write,not_required,ok,,,False,,0
+pat chmod,pat.batch_grant,write,user_required,local_validation,3,,False,,3
+pat grant,pat.grant,write,user_required,local_validation,,,False,,3
+report +inbox-list,report.shortcut_inbox_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_received_report_list,4
+report +outbox-list,report.shortcut_outbox_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_send_report_list,4
+report +report-latest,report.shortcut_report_latest,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_send_report_list,4
+report +template-search,report.shortcut_template_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_available_report_templates,4
+report entry get,report.get_report_entry_details,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_report_entry_details,4
+report entry stats,report.get_report_statistics_by_id,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_report_statistics_by_id,4
+report entry submit,report.create_report,write,not_required,local_validation,3,,False,,3
+report inbox list,report.get_received_report_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_received_report_list,4
+report outbox list,report.get_send_report_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_send_report_list,4
+report template get,report.get_template_details_by_name,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_template_details_by_name,4
+report template list,report.get_available_report_templates,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_available_report_templates,4
+sheet +list-sheets,sheet.shortcut_list_sheets,read,not_required,api_or_business_error,,,True,get_all_sheets,1
+sheet +read,sheet.shortcut_read,read,not_required,api_or_business_error,,,True,get_cell_infos,1
+sheet add-dimension,sheet.add_dimension,write,not_required,api_or_business_error,1,,True,add_dimension,1
+sheet append,sheet.append_rows,write,not_required,api_or_business_error,1,,True,append_rows,1
+sheet batch-update,sheet.batch_update,write,user_required,gated_confirmation,3,,False,,3
+sheet changeset-get,sheet.get_sheet_changeset,read,not_required,api_or_business_error,,,True,get_sheet_changeset,1
+sheet chart create,sheet.chart_create,write,not_required,api_or_business_error,1,,True,create_float_chart,1
+sheet chart delete,sheet.chart_delete,write,user_required,gated_confirmation,3,,False,,3
+sheet chart list,sheet.chart_list,read,not_required,api_or_business_error,1,,True,list_float_charts,1
+sheet chart update,sheet.chart_update,write,not_required,api_or_business_error,1,,True,update_float_chart,1
+sheet comment batch-query,sheet.batch_query_comments,read,not_required,api_or_business_error,5,,False,,5
+sheet comment create,sheet.create_sheet_comment,write,not_required,api_or_business_error,1,,True,create_sheet_comment,1
+sheet comment delete,sheet.delete_sheet_comment,write,user_required,gated_confirmation,3,,False,,3
+sheet comment list,sheet.list_sheet_comments,read,not_required,api_or_business_error,1,,True,list_sheet_comments,1
+sheet comment list-replies,sheet.list_replies,read,not_required,api_or_business_error,,,True,list_replies,1
+sheet comment react-reply,sheet.react_reply,write,not_required,local_validation,3,,False,,3
+sheet comment reply,sheet.reply_sheet_comment,write,not_required,api_or_business_error,1,,True,reply_comment,1
+sheet comment resolve,sheet.resolve_comment,write,not_required,api_or_business_error,1,,True,resolve_comment,1
+sheet comment restore,sheet.restore_comment,write,not_required,api_or_business_error,1,,True,restore_comment,1
+sheet comment update,sheet.update_sheet_comment,write,not_required,api_or_business_error,1,,True,update_comment,1
+sheet cond-format create,sheet.create_cond_format,write,not_required,api_or_business_error,1,,True,create_cond_format,1
+sheet cond-format delete,sheet.delete_cond_format,destructive,user_required,gated_confirmation,3,,False,,3
+sheet cond-format list,sheet.get_cond_format,read,not_required,api_or_business_error,1,,True,get_cond_format,1
+sheet cond-format update,sheet.update_cond_format,write,not_required,api_or_business_error,5,,False,,5
+sheet copy,sheet.copy_sheet,write,not_required,api_or_business_error,1,,True,copy_sheet,1
+sheet create,sheet.create_workspace_sheet,write,not_required,ok,,,True,create_workspace_sheet,0
+sheet create-float-image,sheet.create_float_image,write,not_required,api_or_business_error,5,,False,,5
+sheet create-with-data,sheet.create_with_data,write,not_required,api_or_business_error,5,,False,,5
+sheet csv-get,sheet.get_range_as_csv,read,not_required,api_or_business_error,1,,True,get_range_as_csv,1
+sheet csv-put,sheet.set_range_from_csv,write,not_required,api_or_business_error,1,,True,set_range_from_csv,1
+sheet delete-dimension,sheet.delete_dimension,write,user_required,gated_confirmation,3,,False,,3
+sheet delete-dropdown,sheet.delete_dropdown_lists,write,user_required,gated_confirmation,3,,False,,3
+sheet delete-float-image,sheet.delete_float_image,write,user_required,gated_confirmation,3,,False,,3
+sheet delete-sheet,sheet.delete_sheet,write,user_required,gated_confirmation,3,,False,,3
+sheet export,sheet.submit_export_job,read,not_required,api_or_business_error,1,,True,submit_export_job,1
+sheet export-csv,sheet.export_csv,read,not_required,api_or_business_error,1,,True,get_range_as_csv,1
+sheet filter clear-criteria,sheet.filter_clear_criteria,write,not_required,api_or_business_error,1,,True,clear_filter_criteria,1
+sheet filter create,sheet.create_filter,write,not_required,api_or_business_error,1,,True,create_filter,1
+sheet filter delete,sheet.delete_filter,write,user_required,gated_confirmation,3,,False,,3
+sheet filter get,sheet.get_filter,read,not_required,api_or_business_error,1,,True,get_filter,1
+sheet filter sort,sheet.sort_filter,write,not_required,api_or_business_error,1,,True,sort_filter,1
+sheet filter update,sheet.update_filter,write,not_required,api_or_business_error,1,,True,update_filter,1
+sheet filter-view create,sheet.create_filter_view,write,not_required,api_or_business_error,1,,True,create_filter_view,1
+sheet filter-view delete,sheet.delete_filter_view,write,user_required,gated_confirmation,3,,False,,3
+sheet filter-view delete-criteria,sheet.filter_view_delete_criteria,write,user_required,gated_confirmation,3,,False,,3
+sheet filter-view get-criteria,sheet.filter_view_get_criteria,read,not_required,api_or_business_error,1,,True,get_filter_views,1
+sheet filter-view info,sheet.filter_view_info,read,not_required,api_or_business_error,1,,True,get_filter_views,1
+sheet filter-view list,sheet.get_filter_views,read,not_required,api_or_business_error,1,,True,get_filter_views,1
+sheet filter-view list-criteria,sheet.filter_view_list_criteria,read,not_required,api_or_business_error,1,,True,get_filter_views,1
+sheet filter-view update,sheet.update_filter_view,write,not_required,api_or_business_error,5,,False,,5
+sheet filter-view update-criteria,sheet.filter_view_update_criteria,write,not_required,api_or_business_error,1,,True,set_filter_view_criteria,1
+sheet find,sheet.find_cells,read,not_required,api_or_business_error,1,,True,find_cells,1
+sheet formula-verify,sheet.formula_verify,read,not_required,api_or_business_error,1,,True,verify_formula,1
+sheet get-dropdown,sheet.get_dropdown_lists,read,not_required,api_or_business_error,1,,True,get_dropdown_lists,1
+sheet get-float-image,sheet.get_float_image,read,not_required,api_or_business_error,1,,True,get_float_image,1
+sheet group-dimension,sheet.group_dimension,write,not_required,api_or_business_error,1,,True,group_dimension,1
+sheet hide-gridline,sheet.hide_gridline,write,not_required,api_or_business_error,1,,True,set_gridline_visibility,1
+sheet import create,sheet.import,write,not_required,api_or_business_error,5,,False,,5
+sheet import get,sheet.import_get,read,not_required,api_or_business_error,1,,True,query_import_task,1
+sheet info,sheet.info,read,not_required,api_or_business_error,1,,True,get_sheet,1
+sheet insert-dimension,sheet.insert_dimension,write,not_required,api_or_business_error,1,,True,insert_dimension,1
+sheet list,sheet.get_all_sheets,read,not_required,api_or_business_error,1,,True,get_all_sheets,1
+sheet list-float-images,sheet.list_float_images,read,not_required,api_or_business_error,1,,True,list_float_images,1
+sheet media-upload,sheet.media_upload,write,not_required,api_or_business_error,5,,False,,5
+sheet merge-cells,sheet.merge_cells,write,not_required,api_or_business_error,1,,True,merge_cells,1
+sheet move-dimension,sheet.move_dimension,write,not_required,api_or_business_error,1,,True,move_dimension,1
+sheet new,sheet.create_sheet,write,not_required,api_or_business_error,1,,True,create_sheet,1
+sheet pivot-table create,sheet.create_pivot_table,write,not_required,api_or_business_error,1,,True,create_pivot_table,1
+sheet pivot-table delete,sheet.delete_pivot_table,write,user_required,gated_confirmation,3,,False,,3
+sheet pivot-table list,sheet.list_pivot_tables,read,not_required,api_or_business_error,1,,True,list_pivot_tables,1
+sheet pivot-table update,sheet.update_pivot_table,write,not_required,api_or_business_error,1,,True,update_pivot_table,1
+sheet range batch-clear,sheet.range_batch_clear,write,user_required,gated_confirmation,3,,False,,3
+sheet range batch-set-style,sheet.range_batch_set_style,write,not_required,api_or_business_error,5,,False,,5
+sheet range clear,sheet.clear_range,write,user_required,gated_confirmation,3,,False,,3
+sheet range copy-to,sheet.range_copy_to,write,not_required,api_or_business_error,1,,True,copy_range,1
+sheet range fill,sheet.fill_range,write,not_required,api_or_business_error,1,,True,fill_range,1
+sheet range move-to,sheet.range_move_to,write,user_required,gated_confirmation,3,,False,,3
+sheet range read,sheet.range_read,read,not_required,api_or_business_error,1,,True,get_cell_infos,1
+sheet range set-style,sheet.range_set_style,write,not_required,api_or_business_error,5,,False,,5
+sheet range sort,sheet.sort_range,write,not_required,api_or_business_error,5,,False,,5
+sheet range update,sheet.range_update,write,not_required,api_or_business_error,1,,True,set_cell_range,1
+sheet replace,sheet.replace_all,write,not_required,api_or_business_error,1,,True,replace_all,1
+sheet revision-get,sheet.get_sheet_revision,read,not_required,api_or_business_error,,,True,get_sheet_revision,1
+sheet set-dropdown,sheet.set_dropdown_lists,write,not_required,local_validation,3,,False,,3
+sheet show-gridline,sheet.show_gridline,write,not_required,api_or_business_error,1,,True,set_gridline_visibility,1
+sheet table-get,sheet.table_get,read,not_required,api_or_business_error,1,,True,table_get,1
+sheet table-put,sheet.table_put,write,not_required,api_or_business_error,1,,True,table_put,1
+sheet template apply,sheet.template_apply,write,not_required,api_or_business_error,1,,True,apply_sheet_template,1
+sheet template list,sheet.template_list,read,not_required,ok,,,True,list_sheet_templates,0
+sheet template search,sheet.template_search,read,not_required,ok,,,True,search_sheet_templates,0
+sheet ungroup-dimension,sheet.ungroup_dimension,write,not_required,api_or_business_error,1,,True,ungroup_dimension,1
+sheet unmerge-cells,sheet.unmerge_range,write,not_required,api_or_business_error,1,,True,unmerge_range,1
+sheet update,sheet.update_sheet,write,not_required,api_or_business_error,5,,False,,5
+sheet update-dimension,sheet.update_dimension,write,not_required,api_or_business_error,5,,False,,5
+sheet update-float-image,sheet.update_float_image,write,not_required,api_or_business_error,5,,False,,5
+sheet version list,sheet.version_list,read,not_required,api_or_business_error,1,,True,list_doc_versions,1
+sheet version revert,sheet.version_revert,write,user_required,gated_confirmation,3,,False,,3
+sheet version save,sheet.version_save,write,not_required,api_or_business_error,1,,True,save_doc_version,1
+sheet write-image,sheet.write_image,write,not_required,api_or_business_error,5,,False,,5
+todo +assign,todo.shortcut_assign,write,user_required,gated_confirmation,,,False,,3
+todo +assign-multi,todo.shortcut_assign_multi,write,user_required,gated_confirmation,,,False,,3
+todo +comment,todo.shortcut_comment,write,user_required,gated_confirmation,,,False,,3
+todo +complete,todo.shortcut_complete,write,user_required,gated_confirmation,,,False,,3
+todo +create,todo.shortcut_create,write,user_required,gated_confirmation,,,False,,3
+todo +created-todos,todo.shortcut_created_todos,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +due-today,todo.shortcut_due_today,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +get,todo.shortcut_get,read,not_required,api_or_business_error,,,True,get_todo_detail,1
+todo +get-my-tasks,todo.shortcut_get_my_tasks,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +get-related-tasks,todo.shortcut_get_related_tasks,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +list-attachment,todo.shortcut_list_attachment,read,not_required,api_or_business_error,,,True,list_todo_attachment,1
+todo +list-comment,todo.shortcut_list_comment,read,not_required,api_or_business_error,,,True,list_todo_comment,1
+todo +list-sub,todo.shortcut_list_sub,read,not_required,api_or_business_error,,,True,list_sub_tasks,1
+todo +overdue,todo.shortcut_overdue,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +remind,todo.shortcut_remind,write,user_required,gated_confirmation,,,False,,3
+todo +reminder,todo.shortcut_reminder,write,user_required,local_validation,,,False,,3
+todo +reopen,todo.shortcut_reopen,write,user_required,gated_confirmation,,,False,,3
+todo +search,todo.shortcut_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo +todo-done,todo.shortcut_todo_done,write,user_required,gated_confirmation,,,False,,3
+todo +update,todo.shortcut_update,write,user_required,local_validation,,,False,,3
+todo +upload-attachment,todo.shortcut_upload_attachment,write,user_required,gated_confirmation,,,False,,3
+todo comment add,todo.add_todo_comment,write,not_required,api_or_business_error,1,,True,add_todo_comment,1
+todo comment delete,todo.delete_todo_comment,destructive,user_required,gated_confirmation,3,,False,,3
+todo comment list,todo.list_todo_comment,read,not_required,api_or_business_error,1,,True,list_todo_comment,1
+todo tag add,todo.tag_todo,write,not_required,api_or_business_error,1,,True,tag_todo,1
+todo tag create,todo.create_todo_tag,write,not_required,api_or_business_error,1,,True,create_todo_tag,1
+todo tag delete,todo.delete_todo_tag,destructive,user_required,gated_confirmation,3,,False,,3
+todo tag list,todo.list_todo_tags,read,not_required,ok,,,True,list_todo_tags,0
+todo tag update,todo.update_todo_tag,write,not_required,api_or_business_error,1,,True,update_todo_tag,1
+todo task add-attachment,todo.add_todo_attachment,write,not_required,api_or_business_error,5,,False,,5
+todo task add-executor,todo.add_task_executors,write,not_required,api_or_business_error,1,,True,add_task_executors,1
+todo task add-participant,todo.add_task_participants,write,not_required,api_or_business_error,1,,True,add_task_participants,1
+todo task add-reminder,todo.add_todo_reminder,write,not_required,api_or_business_error,5,,False,,5
+todo task create,todo.create_personal_todo,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_personal_todo,4
+todo task create-sub,todo.create_personal_sub_todo,write,not_required,api_or_business_error,1,,True,create_personal_sub_todo,1
+todo task delete,todo.delete_todo,destructive,user_required,gated_confirmation,3,,False,,3
+todo task done,todo.update_todo_done_status,write,not_required,api_or_business_error,1,,True,get_todo_detail,1
+todo task get,todo.get_todo_detail,read,not_required,api_or_business_error,1,,True,get_todo_detail,1
+todo task list,todo.get_user_todos_in_current_org,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_user_todos_in_current_org,4
+todo task list-attachment,todo.list_todo_attachment,read,not_required,api_or_business_error,1,,True,get_todo_detail,1
+todo task remove-executor,todo.remove_task_executors,write,not_required,api_or_business_error,1,,True,remove_task_executors,1
+todo task remove-participant,todo.remove_task_participants,write,not_required,api_or_business_error,1,,True,remove_task_participants,1
+todo task reset-reminder,todo.reset_todo_reminder,write,not_required,api_or_business_error,1,,True,reset_todo_reminder,1
+todo task update,todo.update_todo_task,write,not_required,denied_permission,,COMMAND_INACTIVE,True,update_todo_task,4
+whiteboard +diff,whiteboard.shortcut_diff,read,not_required,local_validation,,,False,,3
+whiteboard +query,whiteboard.shortcut_query,read,not_required,api_or_business_error,,,True,get_whiteboard_detail,1
+whiteboard +update,whiteboard.shortcut_update,write,user_required,local_validation,,,False,,3
+whiteboard create-with-content,whiteboard.create_with_content,write,user_required,local_validation,,,False,,3
+whiteboard export,whiteboard.export_whiteboard,read,not_required,api_or_business_error,1,,True,export_whiteboard,1
+whiteboard export-get,whiteboard.query_export_job,read,not_required,api_or_business_error,1,,True,query_export_job,1
+whiteboard query,whiteboard.query,read,not_required,api_or_business_error,1,,True,get_whiteboard_detail,1
+whiteboard render,whiteboard.render,write,user_required,local_validation,,,False,,3
+whiteboard template personal create,whiteboard.apply_personal_whiteboard_tpl,write,not_required,api_or_business_error,,,True,apply_personal_whiteboard_tpl,1
+whiteboard template personal list,whiteboard.list_personal_whiteboard_tpls,read,not_required,ok,,,True,list_personal_whiteboard_tpls,0
+whiteboard template personal save,whiteboard.save_personal_whiteboard_tpl,write,user_required,gated_confirmation,,,False,,3
+whiteboard template public create,whiteboard.apply_public_whiteboard_tpl,write,not_required,api_or_business_error,,,True,apply_public_whiteboard_tpl,1
+whiteboard template public list,whiteboard.list_public_whiteboard_tpls,read,not_required,ok,,,True,list_public_whiteboard_tpls,0
+whiteboard template team create,whiteboard.apply_team_whiteboard_tpl,write,not_required,api_or_business_error,,,True,apply_team_whiteboard_tpl,1
+whiteboard template team list,whiteboard.list_team_whiteboard_tpls,read,not_required,api_or_business_error,,,True,list_team_whiteboard_tpls,1
+whiteboard template team save,whiteboard.save_team_whiteboard_tpl,write,user_required,gated_confirmation,,,False,,3
+whiteboard update,whiteboard.update,write,user_required,local_validation,3,,False,,3
+wiki +delete-space,wiki.shortcut_delete_space,destructive,user_required,gated_confirmation,,,False,,3
+wiki +feed-list,wiki.shortcut_feed_list,read,not_required,api_or_business_error,,,True,list_workspace_feeds,1
+wiki +member-add,wiki.shortcut_member_add,write,not_required,api_or_business_error,,,True,add_member,1
+wiki +member-list,wiki.shortcut_member_list,read,not_required,api_or_business_error,,,True,list_member,1
+wiki +member-remove,wiki.shortcut_member_remove,write,user_required,gated_confirmation,,,False,,3
+wiki +member-update,wiki.shortcut_member_update,write,not_required,api_or_business_error,,,True,update_member,1
+wiki +move,wiki.shortcut_move,write,user_required,gated_confirmation,,,False,,3
+wiki +move-to-drive,wiki.shortcut_move_to_drive,write,user_required,gated_confirmation,,,False,,3
+wiki +node-copy,wiki.shortcut_node_copy,write,user_required,local_validation,,,False,,3
+wiki +node-create,wiki.shortcut_node_create,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_file,4
+wiki +node-delete,wiki.shortcut_node_delete,destructive,user_required,gated_confirmation,,,False,,3
+wiki +node-get,wiki.shortcut_node_get,read,not_required,denied_permission,,COMMAND_INACTIVE,True,get_document_info,4
+wiki +node-list,wiki.shortcut_node_list,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_nodes,4
+wiki +node-search,wiki.shortcut_node_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,4
+wiki +resolve-space,wiki.shortcut_resolve_space,read,not_required,local_validation,,,True,search_wikiSpaces,3
+wiki +space-create,wiki.shortcut_space_create,write,not_required,ok,,,True,create_wikiSpace;get_wikiSpace;list_wikiSpaces,0
+wiki +space-get,wiki.shortcut_space_get,read,not_required,api_or_business_error,,,True,get_wikiSpace,1
+wiki +space-list,wiki.shortcut_space_list,read,not_required,ok,,,True,list_wikiSpaces,0
+wiki +space-search,wiki.shortcut_space_search,read,not_required,ok,,,True,search_wikiSpaces,0
+wiki +wiki-new-doc,wiki.shortcut_wiki_new_doc,write,not_required,local_validation,,,True,search_wikiSpaces,3
+wiki feed list,wiki.list_workspace_feeds,read,not_required,api_or_business_error,1,,True,list_workspace_feeds,1
+wiki member add,wiki.add_member,write,not_required,api_or_business_error,5,,False,,5
+wiki member list,wiki.list_member,read,not_required,api_or_business_error,1,,True,list_member,1
+wiki member remove,wiki.remove_member,write,user_required,api_or_business_error,5,,False,,5
+wiki member update,wiki.update_member,write,not_required,api_or_business_error,5,,False,,5
+wiki node copy,wiki.node_copy,write,not_required,api_or_business_error,1,,True,copy_document,1
+wiki node create,wiki.create_file,write,not_required,denied_permission,,COMMAND_INACTIVE,True,create_file,4
+wiki node delete,wiki.delete_document,destructive,user_required,gated_confirmation,3,,False,,3
+wiki node list,wiki.list_nodes,read,not_required,denied_permission,,COMMAND_INACTIVE,True,list_nodes,4
+wiki node move,wiki.node_move,write,not_required,api_or_business_error,1,,True,move_document,1
+wiki node search,wiki.node_search,read,not_required,denied_permission,,COMMAND_INACTIVE,True,search_documents,4
+wiki permission set-share-scope,wiki.set_space_share_scope,write,user_required,gated_confirmation,,,False,,3
+wiki space create,wiki.create_wikiSpace,write,not_required,ok,,,True,create_wikiSpace,0
+wiki space delete,wiki.delete_wikiSpace,destructive,user_required,gated_confirmation,3,,False,,3
+wiki space get,wiki.get_wikiSpace,read,not_required,api_or_business_error,1,,True,get_wikiSpace,1
+wiki space list,wiki.list_wikiSpaces,read,not_required,ok,,,True,list_wikiSpaces,0
+wiki space search,wiki.search_wikiSpaces,read,not_required,api_or_business_error,5,,False,,5

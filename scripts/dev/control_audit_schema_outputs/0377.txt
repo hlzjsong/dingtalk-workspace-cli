@@ -1,0 +1,24 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +free --end 2027-01-15T11:00:00+08:00 --start 2027-01-15T10:00:00+08:00 --who who-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "resolution_not_found",
+    "exit_code": 3,
+    "message": "没有找到与 \"who-smoke\" 唯一匹配且可用于当前操作的用户",
+    "hint": "请提供更完整的名称或直接传稳定 ID",
+    "origin": "client",
+    "stage": "target_resolution",
+    "execution_started": false,
+    "details": {
+      "candidates": [],
+      "entityType": "user",
+      "query": "who-smoke",
+      "subtype": "not_found",
+      "type": "resolution"
+    }
+  }
+}
+

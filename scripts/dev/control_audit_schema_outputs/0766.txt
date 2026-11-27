@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract subject import-template
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "templateDownloadUrl": "https://files.alicdn.com/tpsservice/81970bb1b9f1a977ccef18ac08ff0dff.xlsx"
+  },
+  "success": true
+}
+

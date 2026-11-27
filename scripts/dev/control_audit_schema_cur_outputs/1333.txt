@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet create-with-data --name SchemaSmoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--values 与 --sheets 必须给一个（只建空表格请用 dws sheet create）"
+  }
+}

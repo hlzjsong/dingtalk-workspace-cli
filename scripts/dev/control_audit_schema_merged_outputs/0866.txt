@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws ding +receiver-status --ding-id ding-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "invalid_request",
+    "exit_code": 1,
+    "upstream_code": "PARAM_ERROR",
+    "message": "openDingId 无效",
+    "hint": "请求未通过后端参数校验；请核对当前 leaf Help/Schema 和稳定 ID 类型后重试。",
+    "operation": "tools/call",
+    "server_key": "im",
+    "origin": "dingtalk_api",
+    "stage": "tool_validation",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

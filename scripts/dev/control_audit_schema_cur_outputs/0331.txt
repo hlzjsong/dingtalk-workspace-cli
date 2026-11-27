@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance approve templates --type 2026-07-09T10:00:00+08:00
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "无效的审批类型: 2026-07-09T10:00:00+08:00，支持: repair-check/patch/补卡、leave/请假、overtime/加班、travel/外出、out/trip/出差，或 REPAIR_CHECK/LEAVE/OVERTIME/TRAVEL/OUT"
+  }
+}

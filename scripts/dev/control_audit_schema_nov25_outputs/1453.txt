@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard export --node https://example.com --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_INVALID_PATH] --output 必须是目录，已有路径不是目录: /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt"
+  }
+}

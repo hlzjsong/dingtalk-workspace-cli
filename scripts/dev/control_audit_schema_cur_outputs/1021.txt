@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive +star-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 1,
+    "hasMore": true,
+    "items": [
+      {
+        "createTime": "2024-04-01T11:03:39+08:00",
+        "name": "市场洞察",
+        "nodeId": "AR4GpnMqJzKpOoklF0yyoa5p8Ke0xjE3"
+      }
+    ],
+    "nextCursor": "20"
+  }
+}
+

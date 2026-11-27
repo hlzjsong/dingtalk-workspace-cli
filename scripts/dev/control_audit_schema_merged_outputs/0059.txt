@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +datasource-get-fields --base-id base-id-smoke --datasource-type app --source-config {}
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"UNSUPPORTED_DATASOURCE_TYPE\",\"message\":\"Unsupported datasourceType: app. Currently only OA is supported.\",\"retryable\":false,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to get datasource fields because datasourceType is not supported\"}"
+  }
+}

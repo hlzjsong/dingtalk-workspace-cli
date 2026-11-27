@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki +space-search --query query-smoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 0,
+    "spaces": []
+  }
+}
+

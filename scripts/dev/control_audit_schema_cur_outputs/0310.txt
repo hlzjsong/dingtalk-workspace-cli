@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +get-overtime-rule --overtime-id 1
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "object_identity_mismatch",
+    "exit_code": 1,
+    "message": "响应 id 与请求 overtimeId 不一致",
+    "operation": "attendance-wukong/get_overtime_rule_detail",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

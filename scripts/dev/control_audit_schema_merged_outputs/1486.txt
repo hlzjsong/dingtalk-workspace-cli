@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki feed list --workspace https://example.com
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "workspaceId 格式不合法：https://example.com。期望格式：知识库 ID（纯字符串），如：abcXXXXXXXXXXXXXXXXXXXXXXXXXXXX；或知识库 URL，如：https://alidocs.dingtalk.com/i/spaces/abcXXXXXXXXXXXXXXXXXXXXXXXXXXXX/overview。可能原因：1. 您提供了文档或文件夹的 URL，文件夹请使用 folderId，文档请使用 nodeId 或文档 URL。2. 您提供了其他页面的 URL，请从知识库首页复制 URL。3. 参数填错了，workspaceId 应为知识库 ID 或 URL，而非文档/文件夹标识符。",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "invalidRequest.inputArgs.invalid",
+    "server_key": "wiki"
+  }
+}

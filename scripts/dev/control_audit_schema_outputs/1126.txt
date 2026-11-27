@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail +folder-list --email user@example.com
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"errorCode\":\"1001\",\"errorMsg\":\"User has no permission to access this email: user@example.com\",\"folders\":null,\"success\":\"false\"}\n  hint: 请确认邮箱地址正确，查看可用邮箱: dws mail mailbox list",
+    "hint": "请确认邮箱地址正确，查看可用邮箱: dws mail mailbox list"
+  }
+}
+

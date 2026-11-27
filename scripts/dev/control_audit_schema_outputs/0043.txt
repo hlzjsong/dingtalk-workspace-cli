@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +chart-share-get --base-id base-id-smoke --chart-id chart-id-smoke --dashboard-id dashboard-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] baseId must contain only letters and digits (code: INVALID_BASE_ID)"
+  }
+}

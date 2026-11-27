@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws todo task create-sub --executors executors-smoke --parent-id 1 --title SchemaSmoke
+
+
+{
+  "error": {
+    "actions": [
+      "检查目标资源的当前状态，确认本次操作是否已经生效",
+      "状态未确认前不要直接重试写操作",
+      "持续失败时携带 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "上游服务发生内部异常；请保留 Trace ID 和 Server Code，确认操作结果后再决定是否重试。",
+    "message": "system error: java.lang.NullPointerException",
+    "operation": "tools/call",
+    "origin": "dingtalk_api",
+    "reason": "upstream_internal_error",
+    "server_error_code": "999",
+    "server_key": "todo",
+    "stage": "upstream_execution"
+  }
+}

@@ -1,0 +1,140 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +list-shared
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": false,
+    "count": 10,
+    "minutes": [
+      {
+        "endTime": 1795522468000,
+        "flashUserInfo": {
+          "name": "越川"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795517929000,
+        "status": 2,
+        "taskUuid": "76327569643534363731373839355f35303534313030395f39",
+        "title": "AI工程之夜 11期",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534363731373839355f35303534313030395f39"
+      },
+      {
+        "flashUserInfo": {
+          "name": "浩军"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795483841000,
+        "status": 4,
+        "taskUuid": "7632756964353435343838303135333133375f3437303038315f35",
+        "title": "2026-11-24 早会",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353435343838303135333133375f3437303038315f35"
+      },
+      {
+        "endTime": 1795426337000,
+        "flashUserInfo": {
+          "name": "季强（篱泽）"
+        },
+        "orgName": "钉钉合作伙伴",
+        "startTime": 1795424442000,
+        "status": 2,
+        "taskUuid": "76327569643534343537323935335f323730393739353432355f39",
+        "title": "DWS问题沟通",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534343537323935335f323730393739353432355f39"
+      },
+      {
+        "flashUserInfo": {
+          "name": "浩军"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795397449000,
+        "status": 4,
+        "taskUuid": "7632756964353433353138393333333133375f3437303038315f35",
+        "title": "2026-11-23 早会",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353433353138393333333133375f3437303038315f35"
+      },
+      {
+        "endTime": 1795330491000,
+        "flashUserInfo": {
+          "name": "冬翔"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795329758000,
+        "status": 2,
+        "taskUuid": "76327569643534333132383336385f32353639383838375f39",
+        "title": "小钉-MA内DWS使用问题_1122",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534333132383336385f32353639383838375f39"
+      },
+      {
+        "flashUserInfo": {
+          "name": "浩军"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795161756000,
+        "status": 4,
+        "taskUuid": "7632756964353431323532393238333133375f3437303038315f35",
+        "title": "11-20 周会",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353431323532393238333133375f3437303038315f35"
+      },
+      {
+        "endTime": 1795143003000,
+        "flashUserInfo": {
+          "name": "奕皓"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795140192000,
+        "status": 2,
+        "taskUuid": "76327569643534303535303438335f333135303932353735385f39",
+        "title": "DWS CLI权限管理长期方案",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534303535303438335f333135303932353735385f39"
+      },
+      {
+        "flashUserInfo": {
+          "name": "浩军"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795138229000,
+        "status": 4,
+        "taskUuid": "7632756964353430343538333035333133375f3437303038315f35",
+        "title": "2026-11-20 早会",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353430343538333035333133375f3437303038315f35"
+      },
+      {
+        "endTime": 1795093235000,
+        "flashUserInfo": {
+          "name": "句望"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795086114000,
+        "status": 2,
+        "taskUuid": "76327569643533393939363235325f3234303534385f30",
+        "title": "会议录制：AI工程之夜 10期",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643533393939363235325f3234303534385f30"
+      },
+      {
+        "endTime": 1795093235000,
+        "flashUserInfo": {
+          "name": "句望"
+        },
+        "orgName": "钉钉",
+        "startTime": 1795085926000,
+        "status": 2,
+        "taskUuid": "76327569643533393937373239335f3234303534385f39",
+        "title": "AI工程之夜 10期",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643533393937373239335f3234303534385f39"
+      }
+    ],
+    "pages": 1,
+    "scope": "shared"
+  },
+  "meta": {
+    "count": 10,
+    "pagination": {
+      "endpoint_exhausted": false,
+      "pages": 1,
+      "items": 10,
+      "next_token": "774cb1492cee21fb34df7fc122aa0800892146c7af8e5bd9560c0d1fcc0f7a50@0|1795140192000"
+    }
+  }
+}
+

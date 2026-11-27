@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance selfsetting save --setting-scene setting-scene-smoke --user user-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "invalid --setting-scene \"setting-scene-smoke\", supported: checkRemind, fastCheck, checkResultNotify, lackRemind, personalAttendStatNotify, bossAttendStatNotify"
+  }
+}

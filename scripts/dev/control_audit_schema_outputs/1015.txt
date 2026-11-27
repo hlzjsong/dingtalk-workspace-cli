@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive +recycle-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 0,
+    "hasMore": false,
+    "items": []
+  }
+}
+

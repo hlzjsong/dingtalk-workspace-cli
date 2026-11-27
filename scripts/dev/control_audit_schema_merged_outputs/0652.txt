@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat toolbar create-custom --conversation-id conversation-id-smoke --icon-url https://example.com --pc-url https://example.com --title SchemaSmoke --url https://example.com
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "自定义菜单标题 name.zh_CN 实际长度为 11，最多允许 6 个字符",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "1002",
+    "server_key": "im"
+  }
+}

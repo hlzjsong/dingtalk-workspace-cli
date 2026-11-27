@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message list-by-sender
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--sender-user-id or --sender-open-dingtalk-id is required"
+  }
+}

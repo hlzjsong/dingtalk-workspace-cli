@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance vacation balance --leave-code leave-code-smoke --users users-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "参数无效",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "100000",
+    "server_key": "attendance-wukong"
+  }
+}

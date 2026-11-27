@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +get-checkin-record --end 2027-01-15T11:00:00+08:00 --operator-corp-id operator-corp-id-smoke --operator-staff-id operator-staff-id-smoke --staff-ids value1,value2 --start 2027-01-15T10:00:00+08:00
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "--start 格式错误，应为 yyyy-MM-dd HH:mm:ss: parsing time \"2027-01-15T10:00:00+08:00\" as \"2006-01-02 15:04:05\": cannot parse \"T10:00:00+08:00\" as \" \"",
+    "code": 3,
+    "message": "--start 格式错误，应为 yyyy-MM-dd HH:mm:ss: parsing time \"2027-01-15T10:00:00+08:00\" as \"2006-01-02 15:04:05\": cannot parse \"T10:00:00+08:00\" as \" \"",
+    "reason": "invalid_parameters"
+  }
+}

@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive +upload --file /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt --yes
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "internal",
+    "exit_code": 5,
+    "message": "--file 只接受工作目录内的相对文件路径"
+  }
+}
+

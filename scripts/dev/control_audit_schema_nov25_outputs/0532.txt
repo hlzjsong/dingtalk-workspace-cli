@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat chmod chat.message:list --conversation-id cidProbe0000000000000000000==
+
+
+{
+  "error": {
+    "actions": [
+      "确认授权 scope 和影响范围",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认授权 scope、目标会话/用户和有效期；用户明确同意后以相同参数追加 --yes",
+    "message": "授予 chat 高风险操作权限需要用户确认；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

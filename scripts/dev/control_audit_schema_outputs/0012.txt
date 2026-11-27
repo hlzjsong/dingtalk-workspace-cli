@@ -1,0 +1,1103 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aisearch behavior
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cid1N3HSM5Ew3k0HZR7VWRaLQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 21:25:36",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 21:25:36",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 1,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "75232963743",
+        "conversation_title": "集团版dws用户答疑",
+        "dataType": "im",
+        "dataTypeIcon": "@lQLPM5T5kobbWpvNAljNAliwUfkhq2bJ45gKXmmeNUU4AA",
+        "dataTypeName": "消息",
+        "message_count": 4,
+        "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ=="
+      },
+      "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+      "snippet": "标题:集团版dws用户答疑\n内容:恒玄:@钉仔 帮我拉AIAI239进群\n钉仔:[[链接]摘要]恒玄，拉人入群属于写入操作，我作为答疑机器人不执行群管理动作\n恒玄:@钉仔 是AI239，帮我拉他进群。\n钉仔:[[链接]摘要]数字员工回复\n",
+      "sourceIcon": "@lQLPM5T5kobbWpvNAljNAliwUfkhq2bJ45gKXmmeNUU4AA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "集团版dws用户答疑 | @钉仔 帮我拉AIAI239进群",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=75232963743\u0026msgId=27814737715570"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidl4+PcBnJCQ5d7TQ/e0koCg=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 21:20:50",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 21:20:50",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 2,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "74848212158",
+        "conversation_title": "开发者体验-运产研",
+        "dataType": "im",
+        "dataTypeIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrDN3Wrgg8w8LAo825WTg_kAB9IABmuYCAAJomltCgAL0gAAtlA",
+        "dataTypeName": "消息",
+        "message_count": 1,
+        "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg=="
+      },
+      "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+      "snippet": "标题:开发者体验-运产研\n内容:\n[发送者:大柚] ![图片](https://static.dingtalk.com/media/lQLPJxdcr4nPN73NAYbNCcKwKt2yQdTOlycK1QwXZ869AA_2498_390.png)\n\nhttps://mcp-gw2.dingtalk.com 这个 gw2 好不专业，当时为啥搞这么一个域名 \n",
+      "sourceIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrDN3Wrgg8w8LAo825WTg_kAB9IABmuYCAAJomltCgAL0gAAtlA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "开发者体验-运产研 | [图片]",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=74848212158\u0026msgId=27770752002886"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidD0RyClYqA7ooHvFJ9iVimA=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 21:03:29",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 21:03:29",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 3,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "24736609382",
+        "conversation_title": "智能开放技术团队",
+        "dataType": "im",
+        "dataTypeIcon": "$iwEdAqNwbmcDBgTRArwF0QK8BrA7d-sYA1-gDQqwhU9CLX0AB9IABrACCAAJomltCgAL0Xwe",
+        "dataTypeName": "消息",
+        "message_count": 2,
+        "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA=="
+      },
+      "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+      "snippet": "标题:智能开放技术团队\n内容:\n[发送者:大柚] @梁众兴(子帆(主用钉)) 顺丰的需求嘛，加表的作用是什么\n[发送者:子帆(主用钉)] @杨平羽(大柚) 对的，就是顺丰的那个敏感信息JWT的需求，本次加的表主要是把拉回来的公钥信息持久化存下来，运行时会加载到缓存中。\n",
+      "sourceIcon": "$iwEdAqNwbmcDBgTRArwF0QK8BrA7d-sYA1-gDQqwhU9CLX0AB9IABrACCAAJomltCgAL0Xwe",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "智能开放技术团队 | @梁众兴(子帆(主用钉)) 顺丰的...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=24736609382\u0026msgId=27770512011197"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidkmafplvOsqJpRqrcywWAFQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 21:03:23",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 21:03:23",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 4,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "68256066915",
+        "conversation_title": "Claude Code\u0026\u0026Codex经验交流分享",
+        "dataType": "im",
+        "dataTypeIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrA_jQKcntjKBwhM8Yuz1VoAB9IC0yg2CAAJomltCgAL0gABDA0",
+        "dataTypeName": "消息",
+        "message_count": 3,
+        "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ=="
+      },
+      "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+      "snippet": "标题:Claude Code\u0026\u0026Codex经验交流分享\n内容:\n[发送者:许嘉鹏] @田心泰(田心泰) 我一直在想这样会不会有问题。。\n[发送者:俞超程] @许嘉鹏(许嘉鹏) 应该没啥问题吧。codeX 咋监控。。。\n[发送者:田心泰] 重开会话也不行  而且设置很多功能打不开    莫非因为我是外包。。。\n!![图片](https://static.dingtalk.com/media/lQLPJwI4SCoHL53NAxzNCvWwOCMcDJuSahYK1QjtpxioAA_2805_796.png)(https://static.dingtalk.com/media/lQLPKH8-reOBIJ3NBR7NCN6wzdEBVT-XLMMK1Qjtpsx5AQ_2270_1310.png)\n[图片]\n\n",
+      "sourceIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrA_jQKcntjKBwhM8Yuz1VoAB9IC0yg2CAAJomltCgAL0gABDA0",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "Claude Code\u0026\u0026Codex经验交流分享 | @田心泰(田心泰) 我一直在想这样...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=68256066915\u0026msgId=27807217444621"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "ciddqUYFE9kzWJk21DpjE994w=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 21:01:46",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 21:01:46",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 5,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "74560983387",
+        "conversation_title": "集团dws 对接",
+        "dataType": "im",
+        "dataTypeIcon": "@lQLPM4ffWyuOFE3NAljNAliwd_Qd1zaikPYJ0wWTsafmAA",
+        "dataTypeName": "消息",
+        "message_count": 2,
+        "openConversationId": "ciddqUYFE9kzWJk21DpjE994w=="
+      },
+      "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+      "snippet": "标题:集团dws 对接\n内容:\n[发送者:南凇] @方永乐(蓝鸢/yuān/) curl -fsSL https://aliding-ai-oss.oss-cn-wulanchabu.aliyuncs.com/dws/binary/latest/install.sh | DWS_VERSION=v1.0.69 sh用这个指定版本号试下了\n[发送者:蓝鸢/yuān/] @田进松(南凇) 嗯，我临时先指定版本号来绕过了，AI Niubility\n",
+      "sourceIcon": "@lQLPM4ffWyuOFE3NAljNAliwd_Qd1zaikPYJ0wWTsafmAA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "集团dws 对接 | @方永乐(蓝鸢/yuān/) cu...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=74560983387\u0026msgId=27770448032900"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidt7y3UeIKhPrVXwabEXtbQQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:58:36",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:58:36",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 6,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "74320328690",
+        "conversation_title": "千问办公｜钉钉同学专属内测群",
+        "dataType": "im",
+        "dataTypeIcon": "$iwEdAqNwbmcDBgTRArwF0QK8BrAwQ4QmIcqvLgoymrW48X8AB9Im3SUDCAAJomltCgAL0gABRW4",
+        "dataTypeName": "消息",
+        "message_count": 5,
+        "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ=="
+      },
+      "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+      "snippet": "标题:千问办公｜钉钉同学专属内测群\n内容:\n[发送者:严颜] ![图片](https://down.dingtalk.com/ddmedia/iwEdAqNwbmcDAQTRAdoF0QGaBrBANcLdu_sZWgrVBuWVKGwAB9IFlc1ECAAJomltCgAL0gABC-Y.png)\n我的千问办公今天升级到 2.2版本 后，所有项目信息全部丢失。重启后信息会闪现一下，随后又消失。\n[发送者:严颜] @张浩(子澄) \n[发送者:严颜] ![图片](https://static.dingtalk.com/media/lQLPJx4k6Rieb93NA7bNA_6wkXC9DTl4iYwK1QoeiUMPAA_1022_950.png)\n千问办公提交问题反馈也报错\n[发送者:子澄] @马海军(严颜) 导出诊断包 \n\n@张亮(鲸凌) 看看新版问题\n[发送者:慧翎] 我这边也有客户反馈，回到2.1.0版本就没事了，2.2.0还有2.2.1的协作空间的好多入口都不见了\n",
+      "sourceIcon": "$iwEdAqNwbmcDBgTRArwF0QK8BrAwQ4QmIcqvLgoymrW48X8AB9Im3SUDCAAJomltCgAL0gABRW4",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "千问办公｜钉钉同学专属内测群 | [图片]",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=74320328690\u0026msgId=27807281265895"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cid1N3HSM5Ew3k0HZR7VWRaLQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:57:49",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:57:49",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 7,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "75232963743",
+        "conversation_title": "集团版dws用户答疑",
+        "dataType": "im",
+        "dataTypeIcon": "@lQLPM5T5kobbWpvNAljNAliwUfkhq2bJ45gKXmmeNUU4AA",
+        "dataTypeName": "消息",
+        "message_count": 12,
+        "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ=="
+      },
+      "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+      "snippet": "标题:集团版dws用户答疑\n内容:泽予:@钉仔 send-a2ui-card 卡片如何做级联的选择，比如消息卡片有两个按钮，赞、踩。用户点击 踩 时 需要让用户选择原因，然后再提交\n钉仔:[[链接]摘要]数字员工回复\n周虚:@钉仔  支持应用范畴 \n钉仔:[[链接]摘要]数字员工回复\n周虚:@钉仔 支持Antigravity 吗\n钉仔:[[链接]摘要]数字员工回复\n泽予:@钉仔 extended_blue0_color、extended_blue1_color 分别是什么颜色\n钉仔:[[链接]摘要]数字员工回复\nJon｜溪歌:@钉仔 如何确定是否使用的集团版dws\n钉仔:[[链接]摘要]Jon，运行以下命令：dws version\n看输出中的 E\n泽予:@钉仔 send-a2ui-card 发送的卡片如果做到一次性全部展示出来，不要用户点击更多\n钉仔:[[链接]摘要]数字员工回复\n",
+      "sourceIcon": "@lQLPM5T5kobbWpvNAljNAliwUfkhq2bJ45gKXmmeNUU4AA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "集团版dws用户答疑 | @钉仔 send-a2ui-car...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=75232963743\u0026msgId=27787696845405"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "ciddqUYFE9kzWJk21DpjE994w=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:28:31",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:28:31",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 8,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "74560983387",
+        "conversation_title": "集团dws 对接",
+        "dataType": "im",
+        "dataTypeIcon": "@lQLPM4ffWyuOFE3NAljNAliwd_Qd1zaikPYJ0wWTsafmAA",
+        "dataTypeName": "消息",
+        "message_count": 11,
+        "openConversationId": "ciddqUYFE9kzWJk21DpjE994w=="
+      },
+      "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+      "snippet": "标题:集团dws 对接\n内容:\n[发送者:苏十] @倪天雪(晓田) 已经接了很多应用了，有什么问题吗\n[发送者:蓝鸢/yuān/] ![图片](https://down.dingtalk.com/ddmedia/iwEcAqNwbmcDAQTRB8QF0QQEBrBUSK1rg29bpgrU_9uufKUAB9IHvYCYCAAJomltCgAL0gAPY1g.png)\n安装命令走不下去了\n[发送者:蓝鸢/yuān/] @薛楠凤(苏十) \n[发送者:蓝鸢/yuān/] Could not determine the latest version. Set DWS_VERSION explicitly.\n[发送者:苏十] @方永乐(蓝鸢/yuān/) @田进松(南凇) cc\n[发送者:南凇] @方永乐(蓝鸢/yuān/) 跑的哪个命令啊 \n[发送者:蓝鸢/yuān/] 文档里面的这个哎\n![图片](https://static.dingtalk.com/media/lQLPKHoX6YQQvF3NAb7NBpyworMlUMMdPRMK1QGJL5yRAA_1692_446.png)\n[发送者:蓝鸢/yuān/] 这个分析是AI分析这个 install.sh的脚本问题，为什么执行会出现 Could not determine the latest version. Set DWS_VERSION explicitly. 这个错误的原因\n[发送者:蓝鸢/yuān/] @田进松(南凇) 怎么说\n[发送者:南凇] @方永乐(蓝鸢/yuān/) 什么环境调的啊，我刚mac和linux测了下都是ok的\n[发送者:蓝鸢/yuān/] @田进松(南凇) 执行是docker容器内的，\n![图片](https://static.dingtalk.com/media/lQLPJxKhPPu6-L3M1s0FALDkedjNtJBPRgrVBBf3QBMA_1280_214.png)\n问题是这样提示词分析的\n",
+      "sourceIcon": "@lQLPM4ffWyuOFE3NAljNAliwd_Qd1zaikPYJ0wWTsafmAA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "集团dws 对接 | @倪天雪(晓田) 已经接了很多应用...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=74560983387\u0026msgId=27806913284471"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:24:54",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:24:54",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 9,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "34797255:747225036",
+        "conversation_title": "",
+        "dataType": "im",
+        "dataTypeIcon": "",
+        "dataTypeName": "消息",
+        "message_count": 7,
+        "openConversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0="
+      },
+      "openConversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0=",
+      "snippet": "木翎（主用钉）:[图片]\n木翎（主用钉）:附录 A：Excel 有而 snapshot / 平台缺失的工具检查表\n这里的toolName，我看是aitable的\n龙允:[图片]\n龙允:很奇怪，MCP平台上没有 也搜不到\n龙允:看起来只是dws才有， 应该管控不到吧？\n\n或者若需要管控， 那我再跑下呢\n木翎（主用钉）:嗯，我这边先维护了，你先不用管\n龙允:好 附录A ，我也让AI 跑了下，更新到这个表格里了\n",
+      "sourceIcon": "",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "龙允和木翎（主用钉） | [图片]",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=34797255:747225036\u0026msgId=27769712284704"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:21:38",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:21:38",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 10,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "747225036:3150925758",
+        "conversation_title": "",
+        "dataType": "im",
+        "dataTypeIcon": "",
+        "dataTypeName": "消息",
+        "message_count": 5,
+        "openConversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI="
+      },
+      "openConversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI=",
+      "snippet": "木翎（主用钉）:aicard是什么？\n奕皓:Ai 卡片吗？\n木翎（主用钉）:是的，他要独立一个模块吗？\n奕皓:和IM一起吧\n木翎（主用钉）:👌\n",
+      "sourceIcon": "",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "木翎（主用钉）和奕皓 | aicard是什么？",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=747225036:3150925758\u0026msgId=27814353668960"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "470081"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "470081"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 09:30:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "470081",
+      "date": "2026-11-24 09:30:00",
+      "entityScope": "org:230920003",
+      "eventId": "29057221356",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 11,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 470081,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 15,
+        "eventId": "29057221356",
+        "status": "completed"
+      },
+      "snippet": "日程标题：开发者体验周一早会\n时间安排：2026年11月24日 星期二 09:30 - 09:45(GMT+8)\n备注信息：开发者体验\u0026服务 - Scrum周看板",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "开发者体验周一早会",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DcGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09%2526recurrenceId%253D1795483800000\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DcGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09%26recurrenceId%3D1795483800000"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "337419968"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "337419968"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-05-26 10:00:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "337419968",
+      "date": "2026-05-26 10:00:00",
+      "entityScope": "org:230920003",
+      "eventId": "23049343688",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 12,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 337419968,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 120,
+        "eventId": "23049343688",
+        "status": "completed"
+      },
+      "snippet": "日程标题：FY26 绩效沟通\n时间安排：2026年5月26日 星期二 10:00 - 12:00(GMT+8)\n备注信息：1. 青路\n2. 南析\n3. 陈松\n4. 赤川",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "FY26 绩效沟通",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DYzFIczd6bUgzOG9vcmpidDNQNTFhdz09\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DYzFIczd6bUgzOG9vcmpidDNQNTFhdz09"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidkmafplvOsqJpRqrcywWAFQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:06:14",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:06:14",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 13,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "68256066915",
+        "conversation_title": "Claude Code\u0026\u0026Codex经验交流分享",
+        "dataType": "im",
+        "dataTypeIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrA_jQKcntjKBwhM8Yuz1VoAB9IC0yg2CAAJomltCgAL0gABDA0",
+        "dataTypeName": "消息",
+        "message_count": 11,
+        "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ=="
+      },
+      "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+      "snippet": "标题:Claude Code\u0026\u0026Codex经验交流分享\n内容:\n[发送者:_朱昊] @董殿宇(董殿宇) 要用小号吗？会不会被封杀啊\n[发送者:蒋济] ![图片](https://static.dingtalk.com/media/lQLPJx3K3uWz9t3NBADNBgCwMqU8QRG4PzIK1PsOigFkAA_1536_1024.png)\n[发送者:霖初] @郑艺林(蒋济) 这个太不直观了 我智商不够\n[发送者:董殿宇] 用别怕，怕别用\n[发送者:蒋济] @郭天晨(霖初) \n![图片](https://static.dingtalk.com/media/lQLPJwkVbRBzwX3NBADNBgCwSYr2ONhxnB8K1Puq95crAA_1536_1024.png)\n[发送者:Ling(泠馨)] 大佬们请教一下，gemini 反代用家庭组去反代，被封会影响主号么\n[发送者:旭宁] 连坐@陈令(Ling(泠馨)) \n[发送者:田心泰] 有人用codex 遇到过这种情况嘛\nYou've hit your usage limit. Upgrade your plan or add credits to continue, or try again later.\n![图片](https://static.dingtalk.com/media/lQLPJw-T-5LGy_3NAi_NBdqwDvQAjDiiwlwK1QXxr8-cAA_1498_559.png)\n\n[发送者:鸣枫] 这不用量限制了吗\n[发送者:郑年平] 五小时限额？\n[发送者:槐硕] 这不是用完了吗？[流鼻血]，让你升级订阅计划或者添加额外额度吗\n",
+      "sourceIcon": "$iwEcAqNwbmcDBgTRArwF0QK8BrA_jQKcntjKBwhM8Yuz1VoAB9IC0yg2CAAJomltCgAL0gABDA0",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "Claude Code\u0026\u0026Codex经验交流分享 | @董殿宇(董殿宇) 要用小号吗？会...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=68256066915\u0026msgId=27787312816115"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "331540296"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "331540296"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-06-03 18:30:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "331540296",
+      "date": "2026-06-03 18:30:00",
+      "entityScope": "org:230920003",
+      "eventId": "23406202223",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 14,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 331540296,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 120,
+        "eventId": "23406202223",
+        "status": "completed"
+      },
+      "snippet": "日程标题：喜园妈妈菜*新衢味（未来科技城永福店）\n时间安排：2026年6月3日 星期三 18:30 - 20:30(GMT+8)\n备注信息：日常小聚",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "喜园妈妈菜*新衢味（未来科技城永福店）",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DNk1pSUFFVHhtL0tMWVcwVjdlUy9Mdz09\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DNk1pSUFFVHhtL0tMWVcwVjdlUy9Mdz09"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "470081"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "470081"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-08-03 09:30:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "470081",
+      "date": "2026-08-03 09:30:00",
+      "entityScope": "org:230920003",
+      "eventId": "25210413372",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 15,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 470081,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 60,
+        "eventId": "25210413372",
+        "status": "completed"
+      },
+      "snippet": "日程标题：开发者体验周一早会\n时间安排：2026年8月3日 星期一 09:30 - 10:30(GMT+8)\n备注信息：开发者体验\u0026服务 - Scrum周看板",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "开发者体验周一早会",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DRFpud01QNHIxUVhTdCs3NFRmcWZQUT09%2526recurrenceId%253D1785720600000\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DRFpud01QNHIxUVhTdCs3NFRmcWZQUT09%26recurrenceId%3D1785720600000"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cidqz2ot9gnh5I1/yKonVq+HQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:03:03",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:03:03",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 16,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "230904390902",
+        "conversation_title": "宁德DWS问题沟通",
+        "dataType": "im",
+        "dataTypeIcon": "@lQLPM4O1bZ6jSRXNAljNAliwsal9vJBYTi0K1H0-f-t2AA",
+        "dataTypeName": "消息",
+        "message_count": 1,
+        "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ=="
+      },
+      "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+      "snippet": "标题:宁德DWS问题沟通\n内容:\n[发送者:木翎（主用钉）] @郑小辉  你们代理到固定节点，是否正常了》\n",
+      "sourceIcon": "@lQLPM4O1bZ6jSRXNAljNAliwsal9vJBYTi0K1H0-f-t2AA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "宁德DWS问题沟通 | @郑小辉  你们代理到固定节点，是...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=230904390902\u0026msgId=27814081840558"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "498822"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "498822"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-06-17 11:30:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "498822",
+      "date": "2026-06-17 11:30:00",
+      "entityScope": "org:230920003",
+      "eventId": "23802147884",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 17,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 498822,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 120,
+        "eventId": "23802147884",
+        "status": "completed"
+      },
+      "snippet": "日程标题：🍻 欢送会 · 感谢同行，未来可期「栋哥\u0026霖泽」\n时间安排：2026年6月17日 星期三 11:30 - 13:30(GMT+8)\n备注信息：〖环球渔市．西溪天虹店〗\n\n地址：杭州市余杭区五常街道联胜路6号西嘉广场1楼1号门（肯德基旁）\n\n停车：地下室斜坡左转即到",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "🍻 欢送会 · 感谢同行，未来可期「栋哥\u0026霖泽」",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DWmhYNFlwYjlPaUhlMm5GcTYxRkxtZz09\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DWmhYNFlwYjlPaUhlMm5GcTYxRkxtZz09"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [],
+        "matchedTerms": [],
+        "messageEvidence": {
+          "deliveryRelationVerified": false,
+          "note": "a conversation snippet may contain multiple senders; conversation visibility does not prove every message was sent by or directly to the requested person",
+          "perMessageVerified": false
+        },
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "im",
+        "stableRefs": [
+          {
+            "domain": "chat.openConversationId",
+            "value": "cid/GYghgo2WrdzVj0UE+tVYQ=="
+          }
+        ],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-11-24 20:00:38",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "date": "2026-11-24 20:00:38",
+      "entityScope": "org:230920003",
+      "hostlogo": "",
+      "hostname": "消息",
+      "idx": 18,
+      "meta": {
+        "behaviorDesc": "消息",
+        "behaviorType": "all",
+        "chat_type": "direct",
+        "cid": "74993312075",
+        "conversation_title": "dws开源沟通群",
+        "dataType": "im",
+        "dataTypeIcon": "@lQDPJ8GQwejM5p3NA1LNA1KwEXpEGTaAJr4JnkheGXZGAA",
+        "dataTypeName": "消息",
+        "message_count": 2,
+        "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ=="
+      },
+      "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ==",
+      "snippet": "标题:dws开源沟通群\n内容:泽予:@钉仔 send-a2ui-card 的详细用法\n钉仔:[[链接]摘要]数字员工回复\n",
+      "sourceIcon": "@lQDPJ8GQwejM5p3NA1LNA1KwEXpEGTaAJr4JnkheGXZGAA",
+      "sourceName": "消息",
+      "sourceType": "im",
+      "title": "dws开源沟通群 | @钉仔 send-a2ui-car...",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "https://applink.dingtalk.com/page/conversation?cid=74993312075\u0026msgId=27769552314120"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "50541009"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "50541009"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-07-03 17:00:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "50541009",
+      "date": "2026-07-03 17:00:00",
+      "entityScope": "org:230920003",
+      "eventId": "24511629654",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 19,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 50541009,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 30,
+        "eventId": "24511629654",
+        "status": "completed"
+      },
+      "snippet": "日程标题：组织升级沟通\n时间安排：2026年7月3日 星期五 17:00 - 17:30(GMT+8)",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "组织升级沟通",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DMXRGTU9WZFFIZ2Y1b09yOTJ2QTQ4dz09\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DMXRGTU9WZFFIZ2Y1b09yOTJ2QTQ4dz09"
+    },
+    {
+      "_searchEvidence": {
+        "contentKind": "search_snippet",
+        "identityRefs": [
+          {
+            "domain": "aisearch.actor",
+            "value": "747225036"
+          },
+          {
+            "domain": "aisearch.creatorId",
+            "value": "747225036"
+          }
+        ],
+        "matchedTerms": [],
+        "originalContentRead": false,
+        "queryMatch": "not_requested",
+        "queryMatchNote": "partial_text_evidence and no_text_evidence are unverified semantic candidates, not confirmed full-topic matches",
+        "sourceType": "calendar",
+        "stableRefs": [],
+        "timeEvidence": {
+          "note": "returnedAt is the search result date; its business meaning still depends on the source object",
+          "returnedAt": "2026-07-16 14:00:00",
+          "status": "not_requested",
+          "withinRequestedRange": null
+        }
+      },
+      "actor": "747225036",
+      "date": "2026-07-16 14:00:00",
+      "entityScope": "org:230920003",
+      "eventId": "24747439142",
+      "hostlogo": "",
+      "hostname": "日程",
+      "idx": 20,
+      "meta": {
+        "behaviorDesc": "日程",
+        "behaviorType": "all",
+        "creatorId": 747225036,
+        "dataType": "calendar",
+        "dataTypeIcon": "",
+        "dataTypeName": "日程",
+        "duration": 60,
+        "eventId": "24747439142",
+        "status": "completed"
+      },
+      "snippet": "日程标题：探客接口沟通\n时间安排：2026年7月16日 星期四 14:00 - 15:00(GMT+8)",
+      "sourceIcon": "",
+      "sourceName": "日程",
+      "sourceType": "calendar",
+      "title": "探客接口沟通",
+      "turn": "CURRENT_RETRIEVAL",
+      "url": "dingtalk://dingtalkclient/action/open_platform_link?pcLink=dingtalk%3A%2F%2Fdingtalkclient%2Faction%2Fopenapp%3Fslide_panel_option%3D%257B%2522minWidth%2522%253A2%252C%2522maxWidth%2522%253A2%252C%2522hidesTitle%2522%253Atrue%257D%26redirect_url%3Dhttps%253A%252F%252Fh5.dingtalk.com%252Fh5-pc-ding%252FcalendarDetail.html%253FviewerKey%253DCalendarDetailViewController%2526uniqueId%253DVFZWa01LYm5tVE1BSkJ3VTV1R2JYZz09\u0026mobileLink=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26uniqueId%3DVFZWa01LYm5tVE1BSkJ3VTV1R2JYZz09"
+    }
+  ],
+  "searchEvidence": {
+    "coverage": {
+      "complete": false,
+      "reason": "backend response has no verified pagination or completeness evidence",
+      "status": "unknown"
+    },
+    "delivery": {
+      "action": "answer_from_this_response",
+      "doNotRetryOrExpand": true,
+      "note": "list retained candidates only; omitted candidates had no textual evidence or were outside the requested time range",
+      "omittedOutOfRangeCount": 0,
+      "omittedUnverifiedCandidateCount": 0,
+      "returnedToAgentCount": 20
+    },
+    "interpretation": "no_returned_items means this request returned no candidates; it does not prove the source has no matching object",
+    "requestConstraints": {
+      "behaviorType": "all",
+      "queries": null,
+      "searchTypes": [
+        "calendar",
+        "im"
+      ]
+    },
+    "returnedItemCount": 20,
+    "sources": [
+      {
+        "itemCount": 7,
+        "requested": true,
+        "sourceType": "calendar",
+        "status": "items_returned"
+      },
+      {
+        "itemCount": 13,
+        "requested": true,
+        "sourceType": "im",
+        "status": "items_returned"
+      }
+    ]
+  },
+  "success": true
+}
+

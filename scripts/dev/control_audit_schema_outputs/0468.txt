@@ -1,0 +1,435 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +conversation-list
+
+{
+  "complete": true,
+  "conversations": [
+    {
+      "conversationName": "开发者体验-运产研",
+      "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg=="
+    },
+    {
+      "conversationName": "集团dws 对接",
+      "openConversationId": "ciddqUYFE9kzWJk21DpjE994w=="
+    },
+    {
+      "conversationName": "邮箱助手",
+      "openConversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g="
+    },
+    {
+      "conversationName": "开放平台稳定性告警群",
+      "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ=="
+    },
+    {
+      "conversationName": "千问办公｜钉钉同学专属内测群",
+      "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ=="
+    },
+    {
+      "conversationName": "木翎（主用钉）",
+      "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4="
+    },
+    {
+      "conversationName": "宁德时代DWS",
+      "openConversationId": "cid3BkZLcgiU3whcYBkGNDenA=="
+    },
+    {
+      "conversationName": "智能开放技术团队",
+      "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA=="
+    },
+    {
+      "conversationName": "dws开源沟通群",
+      "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ=="
+    },
+    {
+      "conversationName": "宁德DWS问题沟通",
+      "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ=="
+    },
+    {
+      "conversationName": "千问办公全员群",
+      "openConversationId": "cidgZJfiikbtb6VSj2g5p2UEA=="
+    },
+    {
+      "conversationName": "AuthPat问题定位群",
+      "openConversationId": "cidRojNts4db0eYy+umq9dTmQ=="
+    },
+    {
+      "conversationName": "技术中心全员群",
+      "openConversationId": "cidgc2QGYnsCSnwvs0Xo2GMOw=="
+    },
+    {
+      "conversationName": "DWS发布&CR直通车",
+      "openConversationId": "cidoB1qRQSpiMFCBOIBg95lUA=="
+    },
+    {
+      "conversationName": "开放平台客户反馈统一沟通群（开发者）",
+      "openConversationId": "cidNxhP6EtnqigJ8KZ9YD56wg=="
+    },
+    {
+      "conversationName": "李晓军",
+      "openConversationId": "cidtrm8Py3S6Kt4xLknBELL/f7boILJle3/AsegHkmj2vs="
+    },
+    {
+      "conversationName": "组织关系值班播报群-全员禁言-直接单聊",
+      "openConversationId": "cidzXINni3v82b8nqaBNww7Dw=="
+    },
+    {
+      "conversationName": "DWS小群",
+      "openConversationId": "cidi+o+PpDglAGo21JTvifelg=="
+    },
+    {
+      "conversationName": "大柚",
+      "openConversationId": "cid9b6UG4tCKl00/YgysbjpNfML5zzQGOkDHSQfIeaPP4g="
+    },
+    {
+      "conversationName": "钉钉小秘书",
+      "openConversationId": "cidsu0+aq1hohqru9ikTT/s5/ML5zzQGOkDHSQfIeaPP4g="
+    },
+    {
+      "conversationName": "应用管控群",
+      "openConversationId": "cidnrcYYU+X434e6csBfB81tQ=="
+    },
+    {
+      "conversationName": "霖泽(主用钉)",
+      "openConversationId": "cidKG08R6mHwrI+fYkshIONFzG+9K4vffeMjIiENcCKPv4="
+    },
+    {
+      "conversationName": "钉钉MCP",
+      "openConversationId": "cidc5XFQbBx/Zvtji/o9DyWlw=="
+    },
+    {
+      "conversationName": "阳光电源&千问办公",
+      "openConversationId": "cidSMZXz/liGJsfftWw/glpRQ=="
+    },
+    {
+      "conversationName": "千问办公-DWS",
+      "openConversationId": "cid359BkXQgia70RBwIA5AYJg=="
+    },
+    {
+      "conversationName": "AAA值班小助手",
+      "openConversationId": "cid9sfJKOC1p8fh3IBtvrTuiw=="
+    },
+    {
+      "conversationName": "AAAA定位问题群",
+      "openConversationId": "cidnK1DbgtegGPepdmwKOB70Q=="
+    },
+    {
+      "conversationName": "武汉市第十九初级中学｜钉钉AI作业速改机服务群",
+      "openConversationId": "cidFhaXj2KzqoCqN3nqg3ISqQ=="
+    },
+    {
+      "conversationName": "DWS-Cli / MCP 安全生产专项",
+      "openConversationId": "cid6TDDWpyElw5f0VaLLGQyAg=="
+    },
+    {
+      "conversationName": "dws接入审批",
+      "openConversationId": "cidewTF6cp22aYPmqaF2ANJ1g=="
+    },
+    {
+      "conversationName": "DWS-接入层增加域标",
+      "openConversationId": "cidO3snbSMhXXxW8wXsna55kg=="
+    },
+    {
+      "conversationName": "DWS权限关系治理-安全",
+      "openConversationId": "cidbLCnCjH5w20U+sg23D9C+w=="
+    },
+    {
+      "conversationName": "【宁德高优】开放平台相关问题对接",
+      "openConversationId": "cidTzws6WaQV3vP40rGFL5OKg=="
+    },
+    {
+      "conversationName": "千问办公-个人登录获取主组织dws身份",
+      "openConversationId": "cidDs5RAf7JRFcM6MERLzZdSw=="
+    },
+    {
+      "conversationName": "HTTP 400登录 exit 2工单处理",
+      "openConversationId": "cidT+91pXUdUWgvlphSDnxQmw=="
+    },
+    {
+      "conversationName": "dws登陆问题排查",
+      "openConversationId": "cidrh20QpdrrupqoTcgjoZFhg=="
+    },
+    {
+      "conversationName": "kumate对接",
+      "openConversationId": "cidVNgVXJhjEnjhr6m9JM9TEw=="
+    },
+    {
+      "conversationName": "千问办公DWS管控支持",
+      "openConversationId": "cidKHY7E9nYdnAiN8h8VLLuMw=="
+    },
+    {
+      "conversationName": "dws安全&权限优化",
+      "openConversationId": "cidY42GhgF9LSaSHk96WKNX6A=="
+    },
+    {
+      "conversationName": "钉钉DWS 连接器异常",
+      "openConversationId": "cidogg3zaQeBCW8131DhEtu/g=="
+    },
+    {
+      "conversationName": "宁德时代核心内部小群",
+      "openConversationId": "cidaeh4lH4UZwaNkqOS8Ce2NA=="
+    },
+    {
+      "conversationName": "安恒DWS 调用沟通群",
+      "openConversationId": "cidAD/YPC4bb7+zPk1VlVco9Q=="
+    },
+    {
+      "conversationName": "三年级1班",
+      "openConversationId": "cid/J832h/xUFzjib0aJET4xw=="
+    },
+    {
+      "conversationName": "dws持续出现  旧版登录态已无法由当前认证服务刷新",
+      "openConversationId": "cidMzxWvuTfKKiQXR/cHUHngw=="
+    },
+    {
+      "conversationName": "数字员工消息授权沟通",
+      "openConversationId": "cidb6Dup9daVIMcT80/BOnmYA=="
+    },
+    {
+      "conversationName": "三年级1班",
+      "openConversationId": "cidnvx1QFNZyMwI/Z2ptvVvTw=="
+    },
+    {
+      "conversationName": "DWS授权依赖CRM服务迁移",
+      "openConversationId": "cidwVyQipVvNQ+ZkPVrq7BSaQ=="
+    },
+    {
+      "conversationName": "阿朱-常用",
+      "openConversationId": "cidpBByRJRNeXUClCrMXXQTh+Ydmc/lO8bWyidOisoKAzM="
+    },
+    {
+      "conversationName": "【0号】【重保】教育稳定性保障群",
+      "openConversationId": "cidjDqrNv4RwdtDVOqGqS3i5w=="
+    },
+    {
+      "conversationName": "昊淼,黄国全,前津",
+      "openConversationId": "cid0JFmXwTwiEawrtvOw2GMag=="
+    },
+    {
+      "conversationName": "clawbot",
+      "openConversationId": "cidqge1YdmWODrHdWREzqk+eQ=="
+    },
+    {
+      "conversationName": "赤川",
+      "openConversationId": "cids5zdFlLF9K6xs5S91xVgujRaMg+5UAvnm+tx00sVAx0="
+    },
+    {
+      "conversationName": "集团版dws用户答疑",
+      "openConversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ=="
+    },
+    {
+      "conversationName": "钉钉配置人员群",
+      "openConversationId": "cidIbiBZy+2B+UojwRoj5+P3A=="
+    },
+    {
+      "conversationName": "DWS权限遗漏治理",
+      "openConversationId": "cid3JHFCw6t6cUKIWTAgQj5uA=="
+    },
+    {
+      "conversationName": "龙允",
+      "openConversationId": "ciduEYjICPjnvTMXVYXSIajtzlem9WQoa+GZ/KBoV5jYb0="
+    },
+    {
+      "conversationName": "DWS消息三方加密解密群",
+      "openConversationId": "cidCCT4IEZ50XWdR2uUJapOIQ=="
+    },
+    {
+      "conversationName": "AI作业速改机预警群",
+      "openConversationId": "cidNMqSCl6riRFSdmm1PVl/Aw=="
+    },
+    {
+      "conversationName": "萧连,奕皓,无岳,yoyo",
+      "openConversationId": "cidaAD72I9aKZq3SHY09CBxnQ=="
+    },
+    {
+      "conversationName": "Claude Code&&Codex经验交流分享",
+      "openConversationId": "cidkmafplvOsqJpRqrcywWAFQ=="
+    },
+    {
+      "conversationName": "小钉千人内测群",
+      "openConversationId": "cidQut/l8hPG8mqsLdccskiSg=="
+    },
+    {
+      "conversationName": "阿里招聘红娘群",
+      "openConversationId": "cidOFIi2JwugA27VMDo7caEAA=="
+    },
+    {
+      "conversationName": "千问办公 2.0 集团内体验反馈",
+      "openConversationId": "cidFHd3HKO6IM0GiB2PWixOMA=="
+    },
+    {
+      "conversationName": "AI 提效俱乐部 6 群",
+      "openConversationId": "cidDwKqBEgkvonJHNuMiMOgGQ=="
+    },
+    {
+      "conversationName": "奕皓",
+      "openConversationId": "cidH5KBnrOzpYpPoLVeuSLsu6SnAv7InsseWwmgkac30YI="
+    },
+    {
+      "conversationName": "”入群先看群公告-按官方方案解决最快”-白盒stc扫描",
+      "openConversationId": "cid5k/7aNOgfAmPkoqlAs8h9A=="
+    },
+    {
+      "conversationName": "黄国全",
+      "openConversationId": "cid3c8VX8lMbKNEZO0PSkU2/f9U1zaH4z8qoAGF8xYqHYU="
+    },
+    {
+      "conversationName": "蔚澜测试",
+      "openConversationId": "cidyEemPgvfHPqMSjyQj79e5g=="
+    },
+    {
+      "conversationName": "钉钉电话",
+      "openConversationId": "cidvQPenGqTjXbOOcNpEQHbl/ML5zzQGOkDHSQfIeaPP4g="
+    },
+    {
+      "conversationName": "QWAPP（原工作台）集团内天使用户共创群",
+      "openConversationId": "cidVltEFGFytW5WZXUwT22o1g=="
+    },
+    {
+      "conversationName": "天工",
+      "openConversationId": "cidz+O/TsAMi7soyV9xKDzeA34dmlGjvmQrIuIw83FQELc="
+    },
+    {
+      "conversationName": "胜利测试幼儿园",
+      "openConversationId": "ciduhzQrhh5415xIOT3pvbyLA=="
+    },
+    {
+      "conversationName": "【重要】钉钉故障处理官方群",
+      "openConversationId": "cidQ42PK5Dvcar1cK9jCnWN7w=="
+    },
+    {
+      "conversationName": "行业化-基础消防群",
+      "openConversationId": "cidkM6LA5a6oCH90NeRt4C9eA=="
+    },
+    {
+      "conversationName": "【客】满帮 DWS 安全问题处理重保群",
+      "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A=="
+    },
+    {
+      "conversationName": "【千问灯塔1期】满帮Qwenwork项目推进群 | VPC旗舰版",
+      "openConversationId": "cidc9kw1GklSj4KW9ND6B97zQ=="
+    },
+    {
+      "conversationName": "蚂蚁版dws【蚂蚁钉钉团队协作群】",
+      "openConversationId": "cidASTBw3GysS0NuDraBMx8DA=="
+    },
+    {
+      "conversationName": "千办职场测评舆情处理",
+      "openConversationId": "cidyiHmKJSufBM3GjUSLkPhcA=="
+    },
+    {
+      "conversationName": "千西",
+      "openConversationId": "cidoaruR+0zv38fu/rFTE8sGZTDd16tQuVfIZ6a/7VRZ0U="
+    },
+    {
+      "conversationName": "【阿里控股集团】集团内云通信业务服务",
+      "openConversationId": "cide/qGiqXA8c1gtgmQ6QobCw=="
+    },
+    {
+      "conversationName": "百炼咨询钉钉DWS的auth持久化问题",
+      "openConversationId": "cid+FftAy3vOmhywax00ZNlDA=="
+    },
+    {
+      "conversationName": "数字化教师互助群",
+      "openConversationId": "cidSTs1u1ekgsDuJAYX6o42Yg=="
+    },
+    {
+      "conversationName": "赤川,易彩虹,木翎（主用钉）",
+      "openConversationId": "cidWIbQXDY+lbEzLIK5FOgglA=="
+    },
+    {
+      "conversationName": "dws支持",
+      "openConversationId": "cidrb2f1WJeh1Vu2kBhjqZnJg=="
+    },
+    {
+      "conversationName": "DWS私有化沟通",
+      "openConversationId": "cid8jPjTsmYnGLe1gsMuLoHgQ=="
+    },
+    {
+      "conversationName": "dws蚂蚁钉登录沟通群",
+      "openConversationId": "cid/g5iLeRCeNH9H6tEzwsMwg=="
+    },
+    {
+      "conversationName": "汝班",
+      "openConversationId": "cidxq/st+KcYGrazpSRetPAUTG+9K4vffeMjIiENcCKPv4="
+    },
+    {
+      "conversationName": "王嘉铭",
+      "openConversationId": "cidT88lrgH2s2SwSWlMjALc2mVsiJ8HMkwaz9kknHx3uR8="
+    },
+    {
+      "conversationName": "昊淼",
+      "openConversationId": "cidvYNqETCr3oRkseD1m4mOWPML5zzQGOkDHSQfIeaPP4g="
+    },
+    {
+      "conversationName": "HSF交流群",
+      "openConversationId": "cidmZheJUrXyyE9RBXjUzGEaA=="
+    },
+    {
+      "conversationName": "工作通知:fzfz0915",
+      "openConversationId": "cida7zuhhZI8hi3AxULLFfSaQ=="
+    },
+    {
+      "conversationName": "itrace用户交流③群（啄木鸟）",
+      "openConversationId": "cidt0pdhshcAeIDGZgYWtzD9A=="
+    },
+    {
+      "conversationName": "无岳",
+      "openConversationId": "cidVXbLpf6NcsOFh11lyT1f3jlem9WQoa+GZ/KBoV5jYb0="
+    },
+    {
+      "conversationName": "CI BOT",
+      "openConversationId": "cidoTGEfEsnRtsvDQgJxVDmyQ=="
+    },
+    {
+      "conversationName": "Sentinel&Switch答疑群(看群公告)",
+      "openConversationId": "cidTMwutpwpAD8b6UQVZY4HUA=="
+    },
+    {
+      "conversationName": "数字人QoderWake云部署答疑群",
+      "openConversationId": "cid0chbHue+4LwxSN1fYx+oyw=="
+    },
+    {
+      "conversationName": "钉钉-dubbo3升级支持群",
+      "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA=="
+    },
+    {
+      "conversationName": "胜利小学-钉钉AI作业速改机测试群",
+      "openConversationId": "cidRdsxCnAbwImdz97SeLYtXg=="
+    },
+    {
+      "conversationName": "mó尛熊",
+      "openConversationId": "cidasRk6OI1SpWqGvJ0x/ifFB+s67nvuI60Q5TmBChBiVo="
+    },
+    {
+      "conversationName": "365会员开发群",
+      "openConversationId": "cidxusswuTK8vjgOZNSmXfSBw=="
+    }
+  ],
+  "count": 100,
+  "discoveryOnly": true,
+  "failedCount": 0,
+  "failures": [],
+  "hasMore": false,
+  "nextActions": [
+    {
+      "argumentSource": "conversations[].openConversationId",
+      "arguments": {
+        "direction": "older"
+      },
+      "cliPath": "chat +chat-messages",
+      "ready": false,
+      "requiredArguments": [
+        "group"
+      ],
+      "when": "按任务范围读取每个会话的消息正文；会话列表本身不能完成总结或统计"
+    }
+  ],
+  "nextCursor": 0,
+  "pagesFetched": 1,
+  "paginationKnown": true,
+  "partial": false,
+  "stopReason": "source_complete",
+  "truncated": false,
+  "truncatedByPageLimit": false,
+  "truncatedByResultLimit": false
+}
+

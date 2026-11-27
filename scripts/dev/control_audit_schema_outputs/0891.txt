@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag manage create --description 192.0.2.10 --name SchemaSmoke --type open_code
+
+
+[WARN] 未提供 --prompt；本次仅创建草稿，请在发布前使用 manage save-draft --agent-uuid <agentUuid> --prompt 配置人设。
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "数字员工不允许保存在组织根节点",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "INVALID_PARAM",
+    "server_key": "deap-dev"
+  }
+}

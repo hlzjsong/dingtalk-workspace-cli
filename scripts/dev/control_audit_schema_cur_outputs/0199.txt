@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable datasource update --base-id base-id-smoke --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "至少需要一个配置变更：--source-config、--auto 或 --auto-sync-setting；仅触发同步请使用 datasource sync"
+  }
+}

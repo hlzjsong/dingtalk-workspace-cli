@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard render --output /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt --source {"schemaVersion":"1.0","catalogVersion":"dml-v1","nodes":[]} --yes
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "exit_code": 3,
+    "upstream_code": "INPUT_INVALID_PATH",
+    "message": "[INPUT_INVALID_PATH] --output 必须使用 .svg 扩展名\n  hint: 例如 --output ./preview.svg",
+    "hint": "例如 --output ./preview.svg"
+  }
+}
+

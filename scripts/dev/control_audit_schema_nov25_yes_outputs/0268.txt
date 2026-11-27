@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws ding +send-by-message --group group-smoke --message-id schema smoke --users value1,value2 --yes
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "discovery",
+    "subtype": "write_fixture_unavailable",
+    "exit_code": 6,
+    "message": "该 DING 写 Shortcut 虽有稳定写回执，但下游没有稳定接收人身份和可查询撤回终态，当前不可执行",
+    "operation": "ding/+send-by-message",
+    "origin": "shortcut_registry",
+    "stage": "capability_gate",
+    "execution_started": false
+  }
+}
+

@@ -1,0 +1,23 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive star list
+
+{
+  "hasMore": true,
+  "logId": "212b872a17955276735071197e097a",
+  "nextCursor": "20",
+  "starList": [
+    {
+      "contentType": null,
+      "dentryType": "folder",
+      "extension": null,
+      "id": null,
+      "name": "市场洞察",
+      "nodeId": "AR4GpnMqJzKpOoklF0yyoa5p8Ke0xjE3",
+      "resourceType": "DENTRY",
+      "spaceType": null,
+      "starTime": "2024-04-01T11:03:39+08:00",
+      "url": "https://pre-alidocs.dingtalk.com/i/nodes/AR4GpnMqJzKpOoklF0yyoa5p8Ke0xjE3?utm_scene=team_space"
+    }
+  ],
+  "success": true
+}
+

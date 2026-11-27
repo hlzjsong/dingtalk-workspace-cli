@@ -1,0 +1,66 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-batch-create --base-id base-id-smoke --records [{"cells":{"fld1":"value"}}] --table-id table-id-smoke --yes
+
+
+{
+  "error": {
+    "actions": [
+      "dws aitable +record-write-result --base-id base-id-smoke --table-id table-id-smoke --client-token 011e3549-083b-4a2e-84cb-ceb6a7b6cb81"
+    ],
+    "category": "api",
+    "cause": "record_upsert returned 0 created record IDs for 1 creates",
+    "code": 1,
+    "details": {
+      "result": {
+        "contractVersion": "aitable.composite.v1",
+        "operation": "record_create",
+        "status": "unknown",
+        "executed": true,
+        "retryable": false,
+        "requestedCount": 1,
+        "failedCount": 1,
+        "plan": [
+          {
+            "index": 1,
+            "name": "write record batch",
+            "tool": "create_records",
+            "status": "planned",
+            "count": 1
+          }
+        ],
+        "completedSteps": [
+          {
+            "index": 1,
+            "name": "write record batch",
+            "tool": "create_records",
+            "status": "unknown",
+            "count": 1,
+            "error": "create_records outcome is unknown (clientToken 011e3549-083b-4a2e-84cb-ceb6a7b6cb81); reconcile without repeating the write: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"aitable.record:query\",\"scopeName\":\"查询记录\",\"toolName\":\"get_record_write_result\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}; original receipt: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"aitable.record:create\",\"scopeName\":\"新增记录\",\"toolName\":\"create_records\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}"
+          }
+        ],
+        "verification": {
+          "batchOffset": 0,
+          "error": "record_upsert returned 0 created record IDs for 1 creates",
+          "status": "failed"
+        },
+        "checkpoint": {
+          "batchSize": 100,
+          "clientToken": "011e3549-083b-4a2e-84cb-ceb6a7b6cb81",
+          "createdRecordIds": [],
+          "nextOffset": 0
+        },
+        "nextCommand": "dws aitable +record-write-result --base-id base-id-smoke --table-id table-id-smoke --client-token 011e3549-083b-4a2e-84cb-ceb6a7b6cb81",
+        "warnings": [
+          "write response error: create_records outcome is unknown (clientToken 011e3549-083b-4a2e-84cb-ceb6a7b6cb81); reconcile without repeating the write: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"aitable.record:query\",\"scopeName\":\"查询记录\",\"toolName\":\"get_record_write_result\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}; original receipt: {\"code\":\"PAT_ORG_POLICY_DENIED\",\"data\":{\"action\":\"contact_org_admin\",\"agentCode\":\"qoder\",\"authRequestId\":null,\"channelClientId\":\"dingmb********bbjv3g\",\"channelClientName\":\"其他渠道\",\"clientId\":\"dingmb********bbjv3g\",\"clientSecret\":null,\"controlLevel\":\"COMMAND\",\"desc\":null,\"flowId\":null,\"grantOptions\":null,\"hint\":\"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。\",\"message\":\"指令未启用\",\"openBrowser\":false,\"policy\":\"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN\",\"policyDesc\":\"指令未启用\",\"policyScope\":\"APPLICATION\",\"reasonCode\":\"COMMAND_INACTIVE\",\"requiredScopes\":null,\"retryable\":false,\"sceneId\":\"\",\"scope\":\"aitable.record:create\",\"scopeName\":\"新增记录\",\"toolName\":\"create_records\",\"unifiedAppId\":null,\"uri\":null},\"success\":false}"
+        ]
+      }
+    },
+    "execution_started": true,
+    "hint": "inspect error.details.result before retrying; unknown means the remote effect could not be proven",
+    "message": "AI Table composite record_create ended with status unknown",
+    "operation": "aitable.record_create",
+    "origin": "mcp",
+    "reason": "aitable_composite_unknown",
+    "retryable": false,
+    "stage": "composite_execution"
+  }
+}

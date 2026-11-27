@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes permission add --ids ids-smoke --policy 0
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请指定 --member-uids、--member-staff-ids 之一"
+  }
+}

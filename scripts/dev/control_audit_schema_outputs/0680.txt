@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact account create --login-id login-id-smoke --org-user-name SchemaSmoke
+
+{
+  "result": {
+    "loginId": "login-id-smoke",
+    "orgUserName": "SchemaSmoke",
+    "pwd": "8y29H455",
+    "userId": "400892059"
+  },
+  "success": true
+}
+

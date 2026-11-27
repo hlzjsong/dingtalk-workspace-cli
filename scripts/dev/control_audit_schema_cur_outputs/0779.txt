@@ -1,0 +1,145 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev app list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "items": [
+      {
+        "creatorName": "陈松",
+        "desc": "测试三方应用",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "测试三方应用",
+        "unifiedAppId": "a14c2ff6-61c1-416c-aa8d-ccee7603c3d7"
+      },
+      {
+        "creatorName": "瞻衡",
+        "desc": "瞻衡测试应用",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "瞻衡测试应用",
+        "unifiedAppId": "2ac7276f-4c79-42aa-95bb-79aa19fa53ba"
+      },
+      {
+        "creatorName": "陈松",
+        "desc": "测试自建应用",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "测试自建应用",
+        "unifiedAppId": "be33d003-dd78-4058-978c-ceda0d0cabcd"
+      },
+      {
+        "creatorName": "南析",
+        "desc": "测试应用",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "南析测试应用",
+        "unifiedAppId": "9f1b58d3-2659-4dc8-9678-ced21a7d4abf"
+      },
+      {
+        "creatorName": "陈松",
+        "desc": "dws测试自建测试1111",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "dws测试自建1",
+        "unifiedAppId": "77bd8627-f363-4a36-b9f0-bd87417330e8"
+      },
+      {
+        "creatorName": "梦霞",
+        "desc": "老师无痕评价",
+        "icon": "@lADPD06TYGREQ7XNBADNBAA",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPD06TYGREQ7XNBADNBAA_1024_1024.jpg",
+        "name": "老师无痕评价",
+        "unifiedAppId": "0559fc72-42b1-431d-a6e8-0490f16fe371"
+      },
+      {
+        "creatorName": "伍语菲爸爸/小川子爸爸",
+        "desc": "clawdbot test",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "clawdbottest",
+        "robotName": "chichuanclawbot",
+        "unifiedAppId": "ae3b161a-f86f-4ee6-8cb4-1ff94f8ba18a"
+      },
+      {
+        "creatorName": "良栋",
+        "desc": "阿西吧",
+        "icon": "@lADPD0m9jdzuwMfM8Mzw",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPD0m9jdzuwMfM8Mzw_240_240.jpg",
+        "name": "阿西吧",
+        "unifiedAppId": "9733da9f-9837-4432-93a3-709675ad420d"
+      },
+      {
+        "creatorName": "良栋",
+        "desc": "测试测试测试",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "测试",
+        "unifiedAppId": "53d7cf7e-d5d3-4572-8527-07f442431b2c"
+      },
+      {
+        "creatorName": "方天文",
+        "desc": "该应用用来创建审批单到 IM 群的酷应用，删除将导致群相关酷应用不可用。",
+        "icon": "@lALPECrphudZp-XMkMyQ",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lALPECrphudZp-XMkMyQ_144_144.png",
+        "name": "OA审批群助手",
+        "robotName": "OA审批群助手",
+        "unifiedAppId": "eaa01622-d165-4a21-91c3-41b05d80d932"
+      },
+      {
+        "creatorName": "方天文",
+        "desc": "该应用用来创建审批单到 IM 群的酷应用，删除将导致群相关酷应用不可用。",
+        "icon": "@lALPECrphudZp-XMkMyQ",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lALPECrphudZp-XMkMyQ_144_144.png",
+        "name": "OA审批群助手",
+        "unifiedAppId": "99631dd2-141f-46a1-b5ef-c8c2e5b0496c"
+      },
+      {
+        "creatorName": "景松",
+        "desc": "景松测试小程序",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "景松测试小程序",
+        "unifiedAppId": "4c631937-707f-4e7a-940f-3c5072862156"
+      },
+      {
+        "creatorName": "方天文",
+        "desc": "edatatest",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "edatatest",
+        "unifiedAppId": "c34dc7d0-4617-4b23-842b-bb727f436ac4"
+      },
+      {
+        "creatorName": "方天文",
+        "desc": "师生档案预发",
+        "icon": "@lALPDe7s1H69PqrM8Mzw",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lALPDe7s1H69PqrM8Mzw_240_240.png",
+        "name": "师生档案预发"
+      },
+      {
+        "creatorName": "仲签",
+        "desc": "xxx",
+        "icon": "@lADPDfmVQafoVxrMyMzI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDfmVQafoVxrMyMzI_200_200.jpg",
+        "name": "xxx",
+        "unifiedAppId": "4ace96dc-0567-478a-a89d-9ec18e4e13a4"
+      },
+      {
+        "creatorName": "方天文",
+        "desc": "在线公开课预发",
+        "icon": "@lADPDefRz0QMOTvNAeLNAeI",
+        "iconUrl": "https://i01.lw.aliimg.com/media/lADPDefRz0QMOTvNAeLNAeI_482_482.jpg",
+        "name": "在线公开课预发",
+        "unifiedAppId": "5367f232-434d-47a9-80c9-6352f9c33ce9"
+      }
+    ]
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

@@ -1,0 +1,33 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +today
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 3,
+    "events": [
+      {
+        "end": "2026-11-24 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795483800000",
+        "location": "浩军位置",
+        "start": "2026-11-24 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-24 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795484700000",
+        "start": "2026-11-24 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-24 21:00",
+        "eventId": "TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09",
+        "location": "D1-1505",
+        "start": "2026-11-24 19:00",
+        "title": "AI工程之夜 11期"
+      }
+    ]
+  }
+}
+

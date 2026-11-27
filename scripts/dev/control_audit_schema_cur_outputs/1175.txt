@@ -1,0 +1,25 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail user batch-get --org-emails value1,value2
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "message": "no email lookup has a confirmed result",
+    "details": {
+      "failed": [],
+      "unknown": [
+        {
+          "id": "value1",
+          "reason": "lookup did not return a valid employee or confirm not-found; retry this address"
+        },
+        {
+          "id": "value2",
+          "reason": "lookup did not return a valid employee or confirm not-found; retry this address"
+        }
+      ]
+    }
+  }
+}
+

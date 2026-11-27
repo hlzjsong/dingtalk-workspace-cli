@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval redirect-task --task-id task-id-smoke --to-actioner-id to-actioner-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "不合法的参数 taskId",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_key": "oa"
+  }
+}

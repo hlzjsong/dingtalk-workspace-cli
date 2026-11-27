@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact user get-open-dingtalk-id --keyword keyword-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "ability_not_full_open",
+    "message": "能力尚未完全开放，请耐心等待",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "operation": "tools/call",
+    "server_key": "contact",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

@@ -1,0 +1,188 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat list-top-conversations
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "conversations": [
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795527399807,
+        "notificationOff": 0,
+        "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+        "singleChat": false,
+        "title": "开放平台稳定性告警群",
+        "unreadPoint": 1
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795514366634,
+        "notificationOff": 0,
+        "openConversationId": "cidoB1qRQSpiMFCBOIBg95lUA==",
+        "singleChat": false,
+        "title": "DWS发布\u0026CR直通车",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795518047283,
+        "notificationOff": 0,
+        "openConversationId": "cidgc2QGYnsCSnwvs0Xo2GMOw==",
+        "singleChat": false,
+        "title": "技术中心全员群",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795527205520,
+        "notificationOff": 0,
+        "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+        "singleChat": false,
+        "title": "开发者体验-运产研",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795527356326,
+        "notificationOff": 0,
+        "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+        "singleChat": false,
+        "title": "集团dws 对接",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795526442250,
+        "notificationOff": 1,
+        "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+        "singleChat": false,
+        "title": "千问办公｜钉钉同学专属内测群",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding9296ba9efb98ee22",
+        "lastMsgCreateAt": 1795512122063,
+        "notificationOff": 0,
+        "openConversationId": "cidNxhP6EtnqigJ8KZ9YD56wg==",
+        "singleChat": false,
+        "title": "开放平台客户反馈统一沟通群（开发者）",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795507448127,
+        "notificationOff": 0,
+        "openConversationId": "cidzXINni3v82b8nqaBNww7Dw==",
+        "singleChat": false,
+        "title": "组织关系值班播报群-全员禁言-直接单聊",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795159035589,
+        "notificationOff": 0,
+        "openConversationId": "cidsu0+aq1hohqru9ikTT/s5/ML5zzQGOkDHSQfIeaPP4g=",
+        "singleChat": true,
+        "title": "钉钉小秘书",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795527019157,
+        "notificationOff": 0,
+        "openConversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g=",
+        "singleChat": true,
+        "title": "邮箱助手",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795526159711,
+        "notificationOff": 0,
+        "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+        "singleChat": true,
+        "title": "木翎（主用钉）",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795090179390,
+        "notificationOff": 0,
+        "openConversationId": "cid3BkZLcgiU3whcYBkGNDenA==",
+        "singleChat": false,
+        "title": "宁德时代DWS",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795525559982,
+        "notificationOff": 0,
+        "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+        "singleChat": false,
+        "title": "智能开放技术团队",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795521639657,
+        "notificationOff": 0,
+        "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ==",
+        "singleChat": false,
+        "title": "dws开源沟通群",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795521783988,
+        "notificationOff": 0,
+        "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+        "singleChat": false,
+        "title": "宁德DWS问题沟通",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795516393272,
+        "notificationOff": 1,
+        "openConversationId": "cidgZJfiikbtb6VSj2g5p2UEA==",
+        "singleChat": false,
+        "title": "千问办公全员群",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "dingd8e1123006514592",
+        "lastMsgCreateAt": 1795514550667,
+        "notificationOff": 0,
+        "openConversationId": "cidRojNts4db0eYy+umq9dTmQ==",
+        "singleChat": false,
+        "title": "AuthPat问题定位群",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795511360937,
+        "notificationOff": 0,
+        "openConversationId": "cidtrm8Py3S6Kt4xLknBELL/f7boILJle3/AsegHkmj2vs=",
+        "singleChat": true,
+        "title": "李晓军",
+        "unreadPoint": 0
+      },
+      {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "lastMsgCreateAt": 1795504219313,
+        "notificationOff": 0,
+        "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+        "singleChat": false,
+        "title": "DWS小群",
+        "unreadPoint": 0
+      },
+      {
+        "lastMsgCreateAt": 1795504122977,
+        "notificationOff": 0,
+        "openConversationId": "cid9b6UG4tCKl00/YgysbjpNfML5zzQGOkDHSQfIeaPP4g=",
+        "singleChat": true,
+        "title": "大柚",
+        "unreadPoint": 0
+      }
+    ],
+    "hasMore": false
+  },
+  "success": true
+}
+

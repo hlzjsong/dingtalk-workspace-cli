@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat mark-unread
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "flag --conversation-id is required\n  hint: dws chat mark-unread --conversation-id <openConversationId>"
+  }
+}

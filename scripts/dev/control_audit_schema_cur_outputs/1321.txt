@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet comment react-reply --comment-key comment-key-smoke --node https://example.com --reaction schema smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--reaction/--content 必须是受支持的钉钉表情名称（如 憨笑、鼓掌、比心、赞），不要传 Unicode Emoji 或任意文本",
+    "reason": "unsupported_comment_reaction"
+  }
+}

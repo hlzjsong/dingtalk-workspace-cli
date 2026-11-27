@@ -1,0 +1,19 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +search-event --query query-smoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 0,
+    "events": [],
+    "query": "query-smoke"
+  },
+  "meta": {
+    "count": 0,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message send-by-bot --robot-code mock-test --title mock-test --text mock-test --conversation-id cidProbe0000000000000000000== --reply mock-test --ref-sender 2026-11-01 --msg-type markdown --image-url mock-test --file-path /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe-upload.txt --at-user-ids 123,456 --at-open-dingtalk-ids 123,456 --at-all
+
+
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "hint": "确认消息与会话信息可读取后重试；Thread 回复请使用 chat thread reply",
+    "message": "读取被引用消息失败，无法确认其是否属于话题圈，已阻止发送",
+    "operation": "im/list_messages_by_ids",
+    "origin": "mcp_gateway",
+    "reason": "topic_quote_guard_unavailable",
+    "retryable": true
+  }
+}

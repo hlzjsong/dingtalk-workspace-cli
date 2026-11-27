@@ -1,0 +1,40 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +base-list
+
+{
+  "bases": [
+    {
+      "baseId": "7NkDwLng8ZzMGeyNTpbevpKj8KMEvZBY",
+      "baseName": "SchemaSmoke(5)"
+    },
+    {
+      "baseId": "jb9Y4gmKWrQ7ndjzFrN9olvG8GXn6lpz",
+      "baseName": "SchemaSmoke(4)"
+    },
+    {
+      "baseId": "gwva2dxOW4gK1DP7cnQ7Pn3w8bkz3BRL",
+      "baseName": "SchemaSmoke(3)"
+    },
+    {
+      "baseId": "dpYLaezmVN4L362PuN6azlRn8rMqPxX6",
+      "baseName": "SchemaSmoke(2)"
+    },
+    {
+      "baseId": "14lgGw3P8vQvrPpbFn2jokXlJ5daZ90D",
+      "baseName": "SchemaSmoke(1)"
+    },
+    {
+      "baseId": "NZQYprEoWoQeZwDjFXg02Xa7J1waOeDk",
+      "baseName": "SchemaSmoke"
+    },
+    {
+      "baseId": "P7QG4Yx2JpQ7aYgkFpaYN4DY89dEq3XD",
+      "baseName": "mock-test(1)"
+    },
+    {
+      "baseId": "ZgpG2NdyVXprEgYDi5K3zQ9nVMwvDqPk",
+      "baseName": "mock-test"
+    }
+  ],
+  "count": 8
+}
+

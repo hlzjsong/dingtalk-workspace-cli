@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +next-event
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "event": {
+      "end": "2026-11-25 09:45",
+      "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795570200000",
+      "location": "浩军位置",
+      "start": "2026-11-25 09:30",
+      "title": "开发者体验周一早会"
+    }
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard update --node https://example.com --source {}
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 3,
+    "message": "[INPUT_FILE_NOT_FOUND] 无法读取白板更新文件 \"{}\"\n  hint: 确认 --source 指向可读的 UTF-8 JSON 文件"
+  }
+}

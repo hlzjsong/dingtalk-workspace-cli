@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc permission add --node https://example.com --role role-smoke
+
+
+[WARN] ⚠️  'dws doc permission add' is deprecated, use 'dws drive permission add' instead.
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "必须指定 --members（新格式）或 --users（旧格式）之一"
+  }
+}

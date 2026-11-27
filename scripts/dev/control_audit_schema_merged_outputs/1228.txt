@@ -1,0 +1,312 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes list all
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "hasMore": true,
+    "itemList": [
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 232653000,
+        "endTimeISO": "2026-11-24T19:51:43+08:00",
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "keywordsInfo": {
+          "genKeywordsStatus": 1,
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 0,
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353436383634333333343034345f3734373232353033365f35",
+        "startTime": 1795520871000,
+        "startTimeISO": "2026-11-24T19:47:51+08:00",
+        "status": 4,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "与奕皓的语音通话_1124",
+        "uuid": "7632756964353436383634333333343034345f3734373232353033365f35"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 4539335000,
+        "endTime": 1795522468000,
+        "endTimeISO": "2026-11-24T20:14:28+08:00",
+        "flashUserInfo": {
+          "name": "越川"
+        },
+        "keywordsInfo": {
+          "keywords": [
+            "闪退治理",
+            "Harness进化",
+            "移动端诊断",
+            "测试验证",
+            "T+0交付",
+            "知识库沉淀",
+            "SOC漏洞",
+            "Agent调优"
+          ],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 439446171,
+        "orgName": "钉钉",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534363731373839355f35303534313030395f39",
+        "startTime": 1795517929000,
+        "startTimeISO": "2026-11-24T18:58:49+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "AI工程之夜 11期",
+        "uuid": "76327569643534363731373839355f35303534313030395f39"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 79176000,
+        "endTimeISO": "2026-11-24T15:30:59+08:00",
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "keywordsInfo": {
+          "genKeywordsStatus": 1,
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 0,
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353436333337313338343034345f3734373232353033365f35",
+        "startTime": 1795505380000,
+        "startTimeISO": "2026-11-24T15:29:40+08:00",
+        "status": 4,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "与无岳的语音通话_1124",
+        "uuid": "7632756964353436333337313338343034345f3734373232353033365f35"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 1895706000,
+        "endTime": 1795426337000,
+        "endTimeISO": "2026-11-23T17:32:17+08:00",
+        "flashUserInfo": {
+          "name": "季强（篱泽）"
+        },
+        "keywordsInfo": {
+          "keywords": [
+            "DWS",
+            "Refresh Token",
+            "登录失效",
+            "WebSocket代理",
+            "事件注册",
+            "网络连通性",
+            "工单集成"
+          ],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 4692451,
+        "orgName": "钉钉合作伙伴",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534343537323935335f323730393739353432355f39",
+        "startTime": 1795424442000,
+        "startTimeISO": "2026-11-23T17:00:42+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "DWS问题沟通",
+        "uuid": "76327569643534343537323935335f323730393739353432355f39"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 733375000,
+        "endTime": 1795330491000,
+        "endTimeISO": "2026-11-22T14:54:51+08:00",
+        "flashUserInfo": {
+          "name": "冬翔"
+        },
+        "keywordsInfo": {
+          "keywords": [
+            "DWS访问拦截",
+            "阿里钉白名单",
+            "可信设备校验",
+            "渠道码申请",
+            "千问办公",
+            "木翎支持",
+            "苏石对接"
+          ],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 439446171,
+        "orgName": "钉钉",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534333132383336385f32353639383838375f39",
+        "startTime": 1795329758000,
+        "startTimeISO": "2026-11-22T14:42:38+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "小钉-MA内DWS使用问题_1122",
+        "uuid": "76327569643534333132383336385f32353639383838375f39"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 116638000,
+        "endTimeISO": "2026-11-20T18:54:04+08:00",
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "keywordsInfo": {
+          "genKeywordsStatus": 1,
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 0,
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353431363737373035343034345f3734373232353033365f35",
+        "startTime": 1795171928000,
+        "startTimeISO": "2026-11-20T18:52:08+08:00",
+        "status": 4,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "与须莫🥥的语音通话_1120",
+        "uuid": "7632756964353431363737373035343034345f3734373232353033365f35"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 2811830000,
+        "endTime": 1795143003000,
+        "endTimeISO": "2026-11-20T10:50:03+08:00",
+        "flashUserInfo": {
+          "name": "奕皓"
+        },
+        "keywordsInfo": {
+          "keywords": [
+            "存量治理",
+            "增量管控",
+            "指令注册",
+            "事件管理",
+            "风险分级",
+            "权限外化",
+            "开放平台",
+            "边界划分"
+          ],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 439446171,
+        "orgName": "钉钉",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643534303535303438335f333135303932353735385f39",
+        "startTime": 1795140192000,
+        "startTimeISO": "2026-11-20T10:03:12+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "DWS CLI权限管理长期方案",
+        "uuid": "76327569643534303535303438335f333135303932353735385f39"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 7309047000,
+        "endTime": 1795093235000,
+        "endTimeISO": "2026-11-19T21:00:35+08:00",
+        "flashUserInfo": {
+          "name": "句望"
+        },
+        "keywordsInfo": {
+          "keywords": [],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 439446171,
+        "orgName": "钉钉",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643533393937373239335f3234303534385f39",
+        "startTime": 1795085926000,
+        "startTimeISO": "2026-11-19T18:58:46+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "AI工程之夜 10期",
+        "uuid": "76327569643533393937373239335f3234303534385f39"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 2634664000,
+        "endTime": 1794991443000,
+        "endTimeISO": "2026-11-18T16:44:03+08:00",
+        "flashUserInfo": {
+          "name": "庆川"
+        },
+        "keywordsInfo": {
+          "keywords": [],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 688688,
+        "orgName": "杭州蚂蚁未来科技有限公司",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643533373531313837355f37373231393838325f30",
+        "startTime": 1794988807000,
+        "startTimeISO": "2026-11-18T16:00:07+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "会议录制：dws企业网关交流",
+        "uuid": "76327569643533373531313837355f37373231393838325f30"
+      },
+      {
+        "domesticSummaryOutcome": false,
+        "durationMicros": 6068472000,
+        "endTime": 1794919314000,
+        "endTimeISO": "2026-11-17T20:41:54+08:00",
+        "flashUserInfo": {
+          "name": "大野"
+        },
+        "keywordsInfo": {
+          "keywords": [
+            "钉仔",
+            "自进化",
+            "CosStack",
+            "自动评测",
+            "移动端答疑",
+            "E2E测试",
+            "真机验证",
+            "Harness评测"
+          ],
+          "statusCode": 200
+        },
+        "liveType": 0,
+        "orgId": 439446171,
+        "orgName": "钉钉",
+        "qwenNoteSummaryDisplay": false,
+        "shareUrl": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643533363133373636395f32313035315f39",
+        "startTime": 1794913246000,
+        "startTimeISO": "2026-11-17T19:00:46+08:00",
+        "status": 2,
+        "summaryEmptyTranscriptComplete": false,
+        "summaryStoredOriginalTooShort": false,
+        "summaryTranscriptPending": false,
+        "title": "AI工程之夜 09期",
+        "uuid": "76327569643533363133373636395f32313035315f39"
+      }
+    ],
+    "nextToken": "305f335f305f375f313738373838303330353030305f31373934393133323436303030"
+  },
+  "success": true
+}
+

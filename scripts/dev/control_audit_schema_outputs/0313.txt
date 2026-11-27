@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +get-summary --date 2026-07-09 --stats-type week --user user-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": true,
+    "server_error_code": "SYSTEM_ERROR",
+    "server_key": "attendance-wukong",
+    "trace_id": "212b872a17955271669558993e097b"
+  }
+}

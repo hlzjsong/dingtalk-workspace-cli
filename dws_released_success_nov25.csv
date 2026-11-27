@@ -1,0 +1,2 @@
+序号,CLI指令,读写,实测toolName,真实效果核验,证据
+1,pat grant,write,pat.grant;个人授权,真实成功,本轮复测仍授权成功 pat.grant

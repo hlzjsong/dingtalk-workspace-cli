@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain +profile-career --work-no work-no-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "4002",
+    "message": "无接口权限",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "trace_id": "212b872a17955277709723260e099c",
+    "operation": "tools/call",
+    "server_key": "hrbrain",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

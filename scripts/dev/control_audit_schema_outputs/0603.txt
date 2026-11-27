@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message list-favorites
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "friendlyHint": "",
+    "hasMore": false,
+    "items": [
+      {
+        "openConversationId": "cidUxQAcQXEjsEa6IazeDAoUw==",
+        "openMessageId": "msgAZ+OI8YgQR2hd+foyMsm5A==",
+        "summary": "[语音]",
+        "tagCode": "assetCateTagUntagged"
+      }
+    ],
+    "retryable": false
+  },
+  "success": true
+}
+

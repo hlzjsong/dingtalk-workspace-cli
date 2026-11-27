@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet range batch-clear --node https://example.com --ranges ["Sheet1!A1:B2"]
+
+
+{
+  "error": {
+    "actions": [
+      "确认文档、工作表、清除范围和清除类型",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认文档、工作表、清除范围和清除类型；用户明确同意后以相同参数追加 --yes",
+    "message": "批量清除工作表区域可能删除工作表内容或结构；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

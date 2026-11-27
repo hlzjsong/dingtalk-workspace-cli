@@ -1,0 +1,1381 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message list-mentions
+
+{
+  "arguments": [],
+  "decryptAllowedCount": 0,
+  "decryptCandidateCount": 0,
+  "decryptFailedCount": 0,
+  "decryptedCount": 0,
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "conversationMessagesList": [
+      {
+        "messages": [
+          {
+            "content": "@木翎（主用钉） 就是点击那个千问办公自带的连接器进行配置的",
+            "conversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "conversationTitle": "【客】满帮 DWS 安全问题处理重保群",
+            "createTime": "2026-11-24 18:02:49",
+            "messageId": "msg/UVrFCJdi6LtWvcF2wavaQ==",
+            "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "openMessageId": "msg/UVrFCJdi6LtWvcF2wavaQ==",
+            "quotedMessage": {
+              "content": "@云朴  实在不行，拉个会议看看他，在千问办公怎么操作登陆dws的",
+              "createTime": "2026-11-24 18:01:44",
+              "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+              "openMessageId": "msgZwGgRyXrWh1J1sUnAEBXOg==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "云朴",
+            "senderId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "singleChat": false,
+            "text": "@木翎（主用钉） 就是点击那个千问办公自带的连接器进行配置的"
+          },
+          {
+            "content": "这边也不行，确认是用满帮钉钉登录的千问办公，是专属定制版的原因吗@奕皓 @木翎（主用钉） ",
+            "conversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "conversationTitle": "【客】满帮 DWS 安全问题处理重保群",
+            "createTime": "2026-11-24 17:55:05",
+            "messageId": "msgh+3hbCfZyFWGDpgUfNrxFg==",
+            "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "openMessageId": "msgh+3hbCfZyFWGDpgUfNrxFg==",
+            "sendType": "user",
+            "sender": "云朴",
+            "senderId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "singleChat": false,
+            "text": "这边也不行，确认是用满帮钉钉登录的千问办公，是专属定制版的原因吗@奕皓 @木翎（主用钉） "
+          },
+          {
+            "content": "@秦磊 好的！@白贲(AI普惠) @奕皓 @木翎（主用钉） 咱们内部的治理方案到时候确定后，咱们可以再约专项和客户汇报哈",
+            "conversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "conversationTitle": "【客】满帮 DWS 安全问题处理重保群",
+            "createTime": "2026-11-24 15:15:28",
+            "messageId": "msgb3QunXfsJopcgaBQrgMdkQ==",
+            "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "openMessageId": "msgb3QunXfsJopcgaBQrgMdkQ==",
+            "quotedMessage": {
+              "content": "@4525722024 @2702568826 @5748001653 虽然开了，但是待修复项也要抓紧修复啊，我这边会定期巡检的",
+              "createTime": "2026-11-24 15:14:34",
+              "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+              "openMessageId": "msg1Q0ZHBwQsyegYfBHrr4fZw==",
+              "sendType": "user",
+              "sender": "秦磊",
+              "senderOpenDingTalkId": "DGrpmnLxWy8064gqGWiS0iPE56Bdm3FRlKd"
+            },
+            "sendType": "user",
+            "sender": "芊樱（主用钉）",
+            "senderId": "DPfii3ZiSNpIjxqGqU6t5iSBQu465S68DMkU",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxqGqU6t5iSBQu465S68DMkU",
+            "singleChat": false,
+            "text": "@秦磊 好的！@白贲(AI普惠) @奕皓 @木翎（主用钉） 咱们内部的治理方案到时候确定后，咱们可以再约专项和客户汇报哈"
+          },
+          {
+            "content": "@奕皓 @木翎（主用钉） 今天测出来的几个问题怎么样啦",
+            "conversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "conversationTitle": "【客】满帮 DWS 安全问题处理重保群",
+            "createTime": "2026-11-20 18:14:12",
+            "messageId": "msgzI0HascUDJGqsa9tOpjQJg==",
+            "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "openMessageId": "msgzI0HascUDJGqsa9tOpjQJg==",
+            "sendType": "user",
+            "sender": "芊樱（主用钉）",
+            "senderId": "DPfii3ZiSNpIjxqGqU6t5iSBQu465S68DMkU",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxqGqU6t5iSBQu465S68DMkU",
+            "singleChat": false,
+            "text": "@奕皓 @木翎（主用钉） 今天测出来的几个问题怎么样啦"
+          },
+          {
+            "content": "@奕皓 @木翎（主用钉） 还有这几个测试有点问题，请帮忙处理下",
+            "conversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "conversationTitle": "【客】满帮 DWS 安全问题处理重保群",
+            "createTime": "2026-11-20 15:20:32",
+            "messageId": "msglUeyJUpF2uWNSzr3tyFYRg==",
+            "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+            "openMessageId": "msglUeyJUpF2uWNSzr3tyFYRg==",
+            "sendType": "user",
+            "sender": "云朴",
+            "senderId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxBmKUDdvD06OeMAuynfj8Y",
+            "singleChat": false,
+            "text": "@奕皓 @木翎（主用钉） 还有这几个测试有点问题，请帮忙处理下"
+          }
+        ],
+        "openConversationId": "cidedcXA/Rv6GIWWTT74l7N1A==",
+        "singleChat": false,
+        "title": "【客】满帮 DWS 安全问题处理重保群"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 我们这边接好了 忘记之前\ndws auth login  这种授权命令 想指定使用我环境里的accessToken是加什么参数的\ndws auth login  --xxxx?",
+            "conversationId": "cid+FftAy3vOmhywax00ZNlDA==",
+            "conversationTitle": "百炼咨询钉钉DWS的auth持久化问题",
+            "createTime": "2026-11-24 17:16:44",
+            "messageId": "msgfjjBrEas0ANRz2Dj+7jkvQ==",
+            "openConversationId": "cid+FftAy3vOmhywax00ZNlDA==",
+            "openMessageId": "msgfjjBrEas0ANRz2Dj+7jkvQ==",
+            "sendType": "user",
+            "sender": "艾添",
+            "senderId": "DPfii3ZiSNpIjyuxWdKeoHbez4ZYlwLQ6tg",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyuxWdKeoHbez4ZYlwLQ6tg",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 我们这边接好了 忘记之前\ndws auth login  这种授权命令 想指定使用我环境里的accessToken是加什么参数的\ndws auth login  --xxxx?"
+          }
+        ],
+        "openConversationId": "cid+FftAy3vOmhywax00ZNlDA==",
+        "singleChat": false,
+        "title": "百炼咨询钉钉DWS的auth持久化问题"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 我，我去问问，一般不都是两台预发，其他都正式",
+            "conversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "conversationTitle": "DWS小群",
+            "createTime": "2026-11-24 15:05:48",
+            "messageId": "msgq0vXKa4ddT8E/RG6w3rmPw==",
+            "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "openMessageId": "msgq0vXKa4ddT8E/RG6w3rmPw==",
+            "quotedMessage": {
+              "content": "@林若淼(重鱼)  正式环境只有40台，要下线24台，这个肯定有问题，他统计的机器是各个环境的所有机器，有些环境的机器是下不了的",
+              "createTime": "2026-11-24 15:04:50",
+              "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+              "openMessageId": "msgP86g6LJDlDWHYVy6KRcFIQ==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "重鱼",
+            "senderId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 我，我去问问，一般不都是两台预发，其他都正式"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 这里应该都是正式环境的，你指的环境是？",
+            "conversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "conversationTitle": "DWS小群",
+            "createTime": "2026-11-24 15:02:04",
+            "messageId": "msgLLfnBby/FoR5dgp3TA0dbg==",
+            "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "openMessageId": "msgLLfnBby/FoR5dgp3TA0dbg==",
+            "quotedMessage": {
+              "content": "@林若淼(重鱼)  这个减5台，有考虑环境没？",
+              "createTime": "2026-11-24 14:28:38",
+              "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+              "openMessageId": "msg+8j/4+HWu/zLxsoUkZQCqA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "重鱼",
+            "senderId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 这里应该都是正式环境的，你指的环境是？"
+          },
+          {
+            "content": "@王先锋(昊淼) @陈松(木翎（主用钉）)[图片消息](mediaId=@lQLPJv-F-d6iQp3NASTNCfSwjoVzAyW3KCQK1Ke31EXTAA)尽快处理一下，缩容",
+            "conversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "conversationTitle": "DWS小群",
+            "createTime": "2026-11-24 14:02:17",
+            "emotionReplyList": [
+              {
+                "backgroundId": "im_bg_4",
+                "emoji": "done",
+                "emotionId": "130030",
+                "replyUsers": [
+                  "昊淼"
+                ]
+              }
+            ],
+            "messageId": "msgTHGtKW26lXJNFayAv/muEg==",
+            "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "openMessageId": "msgTHGtKW26lXJNFayAv/muEg==",
+            "reactions": {
+              "counts": [
+                {
+                  "count": 1,
+                  "emoji": "done"
+                }
+              ],
+              "details": [
+                {
+                  "emoji": "done",
+                  "replyUsers": [
+                    "昊淼"
+                  ]
+                }
+              ]
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgTHGtKW26lXJNFayAv/muEg==",
+                    "open-conversation-id": "cidi+o+PpDglAGo21JTvifelg==",
+                    "resource-id": "@lQLPJv-F-d6iQp3NASTNCfSwjoVzAyW3KCQK1Ke31EXTAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJv-F-d6iQp3NASTNCfSwjoVzAyW3KCQK1Ke31EXTAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "重鱼",
+            "senderId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@王先锋(昊淼) @陈松(木翎（主用钉）)[图片消息](mediaId=@lQLPJv-F-d6iQp3NASTNCfSwjoVzAyW3KCQK1Ke31EXTAA)尽快处理一下，缩容"
+          },
+          {
+            "content": "大柚直接 DWS 相关 OKR  \n1. 【企业级DWS】做到可管、可控和可定制化的企业级DWS，让大客户更安全可控的使用DWS；可定制化让客户做裁剪和定制私有版本实现特定大客能力； - 可定制化：DWS2.0模块化架构来支撑； （主责：赤川 相关：木翎 昊淼重鱼）  \n  \n1. 【DWS业务增长】DWS调用量周工作日均S2达到10亿次，组织渗透S2 5w家，贡献ARR xxx；（主责：重鱼 相关：全员）  \n  \n1. 【DWS能力对齐】DWS开源版本「指令」对齐率保持95%以上，「事件」全面对齐甚至超越竞品助力Agent主动感知能力升级；（主责：重鱼 相关：昊淼）  \n  \n1. 研发流程实现端到端AI驱动，实现AI研发“线上化”、“团队化”、“自动化”的升级，需求交付效率提升 5 倍，50%的需求实现T+0上线；（主责：重鱼 相关：赤川）  \n  \n1. 围绕业务打造全链路闭环团队，业务团队研发实现100%全栈升级，30%的同学具备端到端“业务需求和技术方案”评审能力；（主责：重鱼 相关：昊淼 木翎）（7以上需体现业务能力，有业务增长贡献）  \n  \n  \n  \n其它 DWS 关键事项：  \n1. 【DWE 事件中心】建设并完善 DWS 事件中心，归一钉钉整体事件解决方案，并通过事件调用提升DWS 调用量贡献；（主责：昊淼）  \n  \n1. 【DWS 安全体系】完善 DWS安全能力，对接专属安全、完善指令权限和管控能力及相关开发都平台能力建设，完成产品闭环；（主责：木翎）  \n  \n1. 【DWS 工程体系】 制定 DWS CLI产品的测量标准及相关能力确保产品竞争力，并完善评测集和 GoldenSet 确保产品发布质量 （主责：赤川 玉澜）  \n  \n1. 【常规】DWS 相关业务迭代核心支持： 事件-昊淼、安全权限-木翎、发版 Agent 对接-赤川 DWS 相关开发者平台-玉澜 指令、协同能力-重鱼  \n  \n  \n@王先锋(昊淼) @郝峰(赤川) @王清玉(玉澜) @陈松(木翎（主用钉）) 看看今天录一下 OKR，周未大柚要过一下， 有调整和输出同步一下给我， @王清玉(玉澜) 你的情况比较特殊，他的要求是50%投入 DWS， 50%投入开发者，你先看看，我们再聊聊。",
+            "conversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "conversationTitle": "DWS小群",
+            "createTime": "2026-11-20 15:40:42",
+            "messageId": "msgkb1PvLTdZjXHD7hhCkjG2w==",
+            "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+            "openMessageId": "msgkb1PvLTdZjXHD7hhCkjG2w==",
+            "sendType": "user",
+            "sender": "重鱼",
+            "senderId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DSQoKpSCiS5wlnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "大柚直接 DWS 相关 OKR  \n1. 【企业级DWS】做到可管、可控和可定制化的企业级DWS，让大客户更安全可控的使用DWS；可定制化让客户做裁剪和定制私有版本实现特定大客能力； - 可定制化：DWS2.0模块化架构来支撑； （主责：赤川 相关：木翎 昊淼重鱼）  \n  \n1. 【DWS业务增长】DWS调用量周工作日均S2达到10亿次，组织渗透S2 5w家，贡献ARR xxx；（主责：重鱼 相关：全员）  \n  \n1. 【DWS能力对齐】DWS开源版本「指令」对齐率保持95%以上，「事件」全面对齐甚至超越竞品助力Agent主动感知能力升级；（主责：重鱼 相关：昊淼）  \n  \n1. 研发流程实现端到端AI驱动，实现AI研发“线上化”、“团队化”、“自动化”的升级，需求交付效率提升 5 倍，50%的需求实现T+0上线；（主责：重鱼 相关：赤川）  \n  \n1. 围绕业务打造全链路闭环团队，业务团队研发实现100%全栈升级，30%的同学具备端到端“业务需求和技术方案”评审能力；（主责：重鱼 相关：昊淼 木翎）（7以上需体现业务能力，有业务增长贡献）  \n  \n  \n  \n其它 DWS 关键事项：  \n1. 【DWE 事件中心】建设并完善 DWS 事件中心，归一钉钉整体事件解决方案，并通过事件调用提升DWS 调用量贡献；（主责：昊淼）  \n  \n1. 【DWS 安全体系】完善 DWS安全能力，对接专属安全、完善指令权限和管控能力及相关开发都平台能力建设，完成产品闭环；（主责：木翎）  \n  \n1. 【DWS 工程体系】 制定 DWS CLI产品的测量标准及相关能力确保产品竞争力，并完善评测集和 GoldenSet 确保产品发布质量 （主责：赤川 玉澜）  \n  \n1. 【常规】DWS 相关业务迭代核心支持： 事件-昊淼、安全权限-木翎、发版 Agent 对接-赤川 DWS 相关开发者平台-玉澜 指令、协同能力-重鱼  \n  \n  \n@王先锋(昊淼) @郝峰(赤川) @王清玉(玉澜) @陈松(木翎（主用钉）) 看看今天录一下 OKR，周未大柚要过一下， 有调整和输出同步一下给我， @王清玉(玉澜) 你的情况比较特殊，他的要求是50%投入 DWS， 50%投入开发者，你先看看，我们再聊聊。"
+          }
+        ],
+        "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+        "singleChat": false,
+        "title": "DWS小群"
+      },
+      {
+        "messages": [
+          {
+            "content": "@木翎（主用钉）  木翎  我这边和网络什么都验证了 找不到问题。还是需要你那边出力帮忙定位下[抱大腿]",
+            "conversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "conversationTitle": "宁德DWS问题沟通",
+            "createTime": "2026-11-24 14:38:09",
+            "messageId": "msgHBeO/nAh7c9GmJQ439ECzw==",
+            "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "openMessageId": "msgHBeO/nAh7c9GmJQ439ECzw==",
+            "sendType": "user",
+            "sender": "郑小辉",
+            "senderId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "singleChat": false,
+            "text": "@木翎（主用钉）  木翎  我这边和网络什么都验证了 找不到问题。还是需要你那边出力帮忙定位下[抱大腿]"
+          },
+          {
+            "content": "[图片消息](mediaId=$iwHSAAGGtgKjcG5nAwEE0QObBdECDgaw1OXjD1yL1UsK1IJaEQANAAfTAAAAAKwv2kYIAAmiaW0KAAvSAAHlOg)@魏为盛  @木翎（主用钉）  这个漂移是否影响了事件的消息推送 建立通道和推送会话不在同一台‘",
+            "conversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "conversationTitle": "宁德DWS问题沟通",
+            "createTime": "2026-11-24 11:19:02",
+            "messageId": "msge/9s9hI7nMY7nbo43J0MTw==",
+            "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "openMessageId": "msge/9s9hI7nMY7nbo43J0MTw==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msge/9s9hI7nMY7nbo43J0MTw==",
+                    "open-conversation-id": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+                    "resource-id": "$iwHSAAGGtgKjcG5nAwEE0QObBdECDgaw1OXjD1yL1UsK1IJaEQANAAfTAAAAAKwv2kYIAAmiaW0KAAvSAAHlOg",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "$iwHSAAGGtgKjcG5nAwEE0QObBdECDgaw1OXjD1yL1UsK1IJaEQANAAfTAAAAAKwv2kYIAAmiaW0KAAvSAAHlOg",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "郑小辉",
+            "senderId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "singleChat": false,
+            "text": "[图片消息](mediaId=$iwHSAAGGtgKjcG5nAwEE0QObBdECDgaw1OXjD1yL1UsK1IJaEQANAAfTAAAAAKwv2kYIAAmiaW0KAAvSAAHlOg)@魏为盛  @木翎（主用钉）  这个漂移是否影响了事件的消息推送 建立通道和推送会话不在同一台‘"
+          },
+          {
+            "content": "会不会是事件推送的IP 地址不在这5台上 [暗中观察]@木翎（主用钉）  ",
+            "conversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "conversationTitle": "宁德DWS问题沟通",
+            "createTime": "2026-11-24 11:16:03",
+            "messageId": "msgNBgDKtV6VBRdchBfxm4Eeg==",
+            "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "openMessageId": "msgNBgDKtV6VBRdchBfxm4Eeg==",
+            "sendType": "user",
+            "sender": "郑小辉",
+            "senderId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "singleChat": false,
+            "text": "会不会是事件推送的IP 地址不在这5台上 [暗中观察]@木翎（主用钉）  "
+          },
+          {
+            "content": "@木翎（主用钉）  对的 ",
+            "conversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "conversationTitle": "宁德DWS问题沟通",
+            "createTime": "2026-11-24 11:01:36",
+            "messageId": "msgB5+xxm+aMjh0Y3aVRnWxlw==",
+            "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "openMessageId": "msgB5+xxm+aMjh0Y3aVRnWxlw==",
+            "quotedMessage": {
+              "content": "账号对吗？",
+              "createTime": "2026-11-24 11:01:06",
+              "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+              "openMessageId": "msg/5cjFrAd2YBu88X+d1TDqA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "郑小辉",
+            "senderId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw5lEQnFbhFURXtejWl3iP4iP",
+            "singleChat": false,
+            "text": "@木翎（主用钉）  对的 "
+          },
+          {
+            "content": "@木翎（主用钉） @郑小辉 dws的问题，在这个群里说吧",
+            "conversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "conversationTitle": "宁德DWS问题沟通",
+            "createTime": "2026-11-24 10:47:46",
+            "messageId": "msgl3OjUqM62Tpa4kEep9G7sA==",
+            "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+            "openMessageId": "msgl3OjUqM62Tpa4kEep9G7sA==",
+            "sendType": "user",
+            "sender": "季强（篱泽）",
+            "senderId": "DPfii3ZiSNpIjwkt8fzbM8c20QsjKsswmii6",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjwkt8fzbM8c20QsjKsswmii6",
+            "singleChat": false,
+            "text": "@木翎（主用钉） @郑小辉 dws的问题，在这个群里说吧"
+          }
+        ],
+        "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+        "singleChat": false,
+        "title": "宁德DWS问题沟通"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) https://alidocs.dingtalk.com/i/nodes/m9bN7RYPWdyrPBREcoOZKo7zVZd1wyK0 ",
+            "conversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "conversationTitle": "钉钉-dubbo3升级支持群",
+            "createTime": "2026-11-24 14:18:19",
+            "messageId": "msgrb6/Uacnm7P7FQa59WFH2Q==",
+            "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "openMessageId": "msgrb6/Uacnm7P7FQa59WFH2Q==",
+            "quotedMessage": {
+              "content": "@苏峰(宽夫)  这个是要暴露到网关上的是吧？",
+              "createTime": "2026-11-24 14:16:29",
+              "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+              "openMessageId": "msgCxpJ021oBfBxHg9+bmqdqA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "宽夫",
+            "senderId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) https://alidocs.dingtalk.com/i/nodes/m9bN7RYPWdyrPBREcoOZKo7zVZd1wyK0 "
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 是的，陈哥。",
+            "conversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "conversationTitle": "钉钉-dubbo3升级支持群",
+            "createTime": "2026-11-24 14:18:08",
+            "messageId": "msg92EuKscVztE+t1fMfn4/9w==",
+            "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "openMessageId": "msg92EuKscVztE+t1fMfn4/9w==",
+            "quotedMessage": {
+              "content": "@苏峰(宽夫)  这个是要暴露到网关上的是吧？",
+              "createTime": "2026-11-24 14:16:29",
+              "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+              "openMessageId": "msgCxpJ021oBfBxHg9+bmqdqA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "宽夫",
+            "senderId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 是的，陈哥。"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) ，https://project.aone.alibaba-inc.com/v2/project/874891/req/89344929?_dt_ac=SB0p6Huo3Yp0F0LhZSEQm3OfalN1Dtzw%2B7PI1xvADA78XXVz78QTSVxAxDqfLGIf0TtJx8KQ4Xr8KUV%2B&_dt_sig=VJFEqHsNy%2FBX6D0EmC0Yep16qw%2Bk7WAyz2EjG%2F0Ctlo%3D&_dt_ts=1795500849 这个aone帮忙看下",
+            "conversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "conversationTitle": "钉钉-dubbo3升级支持群",
+            "createTime": "2026-11-24 14:14:26",
+            "messageId": "msgKn8gTRH2JKnOeS9D5BcO/g==",
+            "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+            "openMessageId": "msgKn8gTRH2JKnOeS9D5BcO/g==",
+            "sendType": "user",
+            "sender": "宽夫",
+            "senderId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DiPBNWr9AL0stnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) ，https://project.aone.alibaba-inc.com/v2/project/874891/req/89344929?_dt_ac=SB0p6Huo3Yp0F0LhZSEQm3OfalN1Dtzw%2B7PI1xvADA78XXVz78QTSVxAxDqfLGIf0TtJx8KQ4Xr8KUV%2B&_dt_sig=VJFEqHsNy%2FBX6D0EmC0Yep16qw%2Bk7WAyz2EjG%2F0Ctlo%3D&_dt_ts=1795500849 这个aone帮忙看下"
+          }
+        ],
+        "openConversationId": "cidwTCtZ8v/IUDtYtK9OwYpxA==",
+        "singleChat": false,
+        "title": "钉钉-dubbo3升级支持群"
+      },
+      {
+        "messages": [
+          {
+            "content": " @陈松(木翎（主用钉）)  客户用过数字员工身份登录DWS 报错，具体traceId是：d5cc33f07f644b0fb0419d101becf022 ，请确认一下是否是数字员工身份导致的",
+            "conversationId": "cidrb2f1WJeh1Vu2kBhjqZnJg==",
+            "conversationTitle": "dws支持",
+            "createTime": "2026-11-24 13:51:46",
+            "messageId": "msgWErCMB3A1EhPLLFlFSGmOQ==",
+            "openConversationId": "cidrb2f1WJeh1Vu2kBhjqZnJg==",
+            "openMessageId": "msgWErCMB3A1EhPLLFlFSGmOQ==",
+            "quotedMessage": {
+              "content": "[文件] dws.log fileId: 4lgGw3P8vzPNzg9vUneB1YLn85daZ90D 注意：如需下载使用dws drive download命令下载",
+              "createTime": "2026-11-24 13:51:38",
+              "openConversationId": "cidrb2f1WJeh1Vu2kBhjqZnJg==",
+              "openMessageId": "msgZodvsblq6Ggj+pP9cT7H2w==",
+              "resources": [
+                {
+                  "downloadCommand": "注意：如需下载使用dws drive download命令下载",
+                  "resourceId": "4lgGw3P8vzPNzg9vUneB1YLn85daZ90D",
+                  "resourceIdType": "fileId",
+                  "resourceType": "file",
+                  "url": "https://pre-alidocs.dingtalk.com/i/nodes/4lgGw3P8vzPNzg9vUneB1YLn85daZ90D"
+                }
+              ],
+              "sendType": "user",
+              "sender": "言宥",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjys9XZEfL4sfp9a4kum5kmv"
+            },
+            "resourceRefs": [
+              {
+                "contentType": "file",
+                "download": {
+                  "arguments": {
+                    "resource-id": "4lgGw3P8vzPNzg9vUneB1YLn85daZ90D",
+                    "type": "fileId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "name": "dws.log",
+                "resourceId": "4lgGw3P8vzPNzg9vUneB1YLn85daZ90D",
+                "resourceIdType": "fileId",
+                "type": "fileId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "言宥",
+            "senderId": "DPfii3ZiSNpIjys9XZEfL4sfp9a4kum5kmv",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjys9XZEfL4sfp9a4kum5kmv",
+            "singleChat": false,
+            "text": " @陈松(木翎（主用钉）)  客户用过数字员工身份登录DWS 报错，具体traceId是：d5cc33f07f644b0fb0419d101becf022 ，请确认一下是否是数字员工身份导致的"
+          }
+        ],
+        "openConversationId": "cidrb2f1WJeh1Vu2kBhjqZnJg==",
+        "singleChat": false,
+        "title": "dws支持"
+      },
+      {
+        "messages": [
+          {
+            "content": "@所有人   \n**VOC & 线上问题工单：每周二拉取统计数据，VOC和工单的完成情况会分开统计，****重点关注4个解决率****，不再算出一个综合分数**  \n  \nPD同学要重点关注@罗军(白贲(AI普惠)) @唐浩超(奕皓) @原晨瑜(丞天) @丁宁(丁宁) @魏会文(若清予)   \n1）VOC：2026.4.1~上周一，不包含定开、顺丰（专项支持）的 VOC 需求；  \n**VOC完成率** = 需求已完成 /  需求全量，  \n已完成需求：PD评估不做 或 现有能力需求 或 绑定 aone 状态是：'全量交付','已发布/已发版','灰度中','灰度大于百分之一','已发布','封版','已取消'  \n2）KA升级：前线每周二升级需求会；一般是在1）范围内的 VOC，且是专属，专业+高管；  \n**KA完成率** = 需求已完成 且 KA高优 / 需求全量且 KA高优，已完成需求 同1）  \n  \n研发同学要重点关注@杨平羽(大柚) @李晓军(李晓军) @林若淼(重鱼) @所有人  \n3）Bug：2026.4.1~上周一，从钉钉线上问题空间拉取数据；  \n**Bug解决率** =  已解决 / 所有Bug，Bug已解决：'Fixed','Closed','Worksforme','Duplicate','Invalid', 'External','ByDesign',\"Won'tfix\"  \n大家记未解决比较简单：'New','Open','Reopen','Later‘  \n4）高优Bug：是在 3）范围内 优先级是 紧急 或 高 的Bug  \n**高优Bug解决率** = 高优Bug 已解决/所有高优Bug  \n  \n**截止到23日的情况：Bug解决率91.9%，高优Bug解决率92.7%；两个差不多**[图片消息](mediaId=$iwEdAqNwbmcDAQTRCC4F0QUSBrA5UiP1lOe7JArUczRfMRAAB9IAByxBCAAJomltCgAL0gATa3I)**高优Bug大家优先处理掉，尽量保持在100% **@唐浩超(奕皓) @陈松(木翎（主用钉）) @李晓军(李晓军) @韩立伟(炳昱) @梁众兴(子帆(主用钉)) @林若淼(重鱼) @王清玉(玉澜) @余炜伦(鹿恩)   \n**Bug解决率大家尽快推进解决**",
+            "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "conversationTitle": "开发者体验-运产研",
+            "createTime": "2026-11-24 10:12:53",
+            "emotionReplyList": [
+              {
+                "emoji": "赞",
+                "replyUsers": [
+                  "大柚"
+                ]
+              }
+            ],
+            "messageId": "msgn033VR/nLZBJ/bw9s7049g==",
+            "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "openMessageId": "msgn033VR/nLZBJ/bw9s7049g==",
+            "reactions": {
+              "counts": [
+                {
+                  "count": 1,
+                  "emoji": "赞"
+                }
+              ],
+              "details": [
+                {
+                  "emoji": "赞",
+                  "replyUsers": [
+                    "大柚"
+                  ]
+                }
+              ]
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgn033VR/nLZBJ/bw9s7049g==",
+                    "open-conversation-id": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+                    "resource-id": "$iwEdAqNwbmcDAQTRCC4F0QUSBrA5UiP1lOe7JArUczRfMRAAB9IAByxBCAAJomltCgAL0gATa3I",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "$iwEdAqNwbmcDAQTRCC4F0QUSBrA5UiP1lOe7JArUczRfMRAAB9IAByxBCAAJomltCgAL0gATa3I",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "浩军",
+            "senderId": "DjVx0jG0f01lnkBO6TP4Eq78cZhk3htv8",
+            "senderOpenDingTalkId": "DjVx0jG0f01lnkBO6TP4Eq78cZhk3htv8",
+            "singleChat": false,
+            "text": "@所有人   \n**VOC & 线上问题工单：每周二拉取统计数据，VOC和工单的完成情况会分开统计，****重点关注4个解决率****，不再算出一个综合分数**  \n  \nPD同学要重点关注@罗军(白贲(AI普惠)) @唐浩超(奕皓) @原晨瑜(丞天) @丁宁(丁宁) @魏会文(若清予)   \n1）VOC：2026.4.1~上周一，不包含定开、顺丰（专项支持）的 VOC 需求；  \n**VOC完成率** = 需求已完成 /  需求全量，  \n已完成需求：PD评估不做 或 现有能力需求 或 绑定 aone 状态是：'全量交付','已发布/已发版','灰度中','灰度大于百分之一','已发布','封版','已取消'  \n2）KA升级：前线每周二升级需求会；一般是在1）范围内的 VOC，且是专属，专业+高管；  \n**KA完成率** = 需求已完成 且 KA高优 / 需求全量且 KA高优，已完成需求 同1）  \n  \n研发同学要重点关注@杨平羽(大柚) @李晓军(李晓军) @林若淼(重鱼) @所有人  \n3）Bug：2026.4.1~上周一，从钉钉线上问题空间拉取数据；  \n**Bug解决率** =  已解决 / 所有Bug，Bug已解决：'Fixed','Closed','Worksforme','Duplicate','Invalid', 'External','ByDesign',\"Won'tfix\"  \n大家记未解决比较简单：'New','Open','Reopen','Later‘  \n4）高优Bug：是在 3）范围内 优先级是 紧急 或 高 的Bug  \n**高优Bug解决率** = 高优Bug 已解决/所有高优Bug  \n  \n**截止到23日的情况：Bug解决率91.9%，高优Bug解决率92.7%；两个差不多**[图片消息](mediaId=$iwEdAqNwbmcDAQTRCC4F0QUSBrA5UiP1lOe7JArUczRfMRAAB9IAByxBCAAJomltCgAL0gATa3I)**高优Bug大家优先处理掉，尽量保持在100% **@唐浩超(奕皓) @陈松(木翎（主用钉）) @李晓军(李晓军) @韩立伟(炳昱) @梁众兴(子帆(主用钉)) @林若淼(重鱼) @王清玉(玉澜) @余炜伦(鹿恩)   \n**Bug解决率大家尽快推进解决**"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) https://dws-workbench.io.alibaba-inc.com/",
+            "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "conversationTitle": "开发者体验-运产研",
+            "createTime": "2026-11-23 11:00:52",
+            "messageId": "msg2s08scS0Ki56QVe++gruHQ==",
+            "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+            "openMessageId": "msg2s08scS0Ki56QVe++gruHQ==",
+            "sendType": "user",
+            "sender": "赤川",
+            "senderId": "DPfii3ZiSNpIjzmAhx5bGjcqex7z73OQWLa",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzmAhx5bGjcqex7z73OQWLa",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) https://dws-workbench.io.alibaba-inc.com/"
+          }
+        ],
+        "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+        "singleChat": false,
+        "title": "开发者体验-运产研"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 客户：国仪量子技术（合肥）股份有限公司\nCorpID:dingcd17e98b5e38e99e35c2f4657eb6378f\n千问办公企业ID：fcb88be0-2540-52b5-977c-d2ae2ba1fec7\n\n\n问题：钉钉企业管理后台设置CLI权限，禁止了文档、AI表格数据导出，但用户仍可以通过千问办公导出数据\n[图片]\n[图片]\n复现：通过不同架构，同样安全策略测试，存在相同问题，无任何阻拦墙\n我这边以同样配置环境，测试了一下，也是一样，可以很顺畅的把数据导出\n[图片]",
+            "conversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "conversationTitle": "国仪量子dws配置无效",
+            "createTime": "2026-11-23 18:14:38",
+            "messageId": "msgnnq3kWQuNBMXdIB4Tv7Mtw==",
+            "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "openMessageId": "msgnnq3kWQuNBMXdIB4Tv7Mtw==",
+            "quotedMessage": {
+              "content": "@李培文(裴闻(主用))  corpid给我下",
+              "createTime": "2026-11-23 18:12:43",
+              "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+              "openMessageId": "msg033qMlm0T+tg1AXzpM4hPA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "裴闻(主用)",
+            "senderId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 客户：国仪量子技术（合肥）股份有限公司\nCorpID:dingcd17e98b5e38e99e35c2f4657eb6378f\n千问办公企业ID：fcb88be0-2540-52b5-977c-d2ae2ba1fec7\n\n\n问题：钉钉企业管理后台设置CLI权限，禁止了文档、AI表格数据导出，但用户仍可以通过千问办公导出数据\n[图片]\n[图片]\n复现：通过不同架构，同样安全策略测试，存在相同问题，无任何阻拦墙\n我这边以同样配置环境，测试了一下，也是一样，可以很顺畅的把数据导出\n[图片]"
+          },
+          {
+            "content": "@李晓军(李晓军) @梁众兴(子帆(主用钉)) @陈松(木翎（主用钉）) 辛苦产研老师再看一下，目前这问题客户认为有比较大的安全漏洞，影响千问办公在这个客户的推广[捂脸哭] CC@陈得雨(陈得雨) ",
+            "conversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "conversationTitle": "国仪量子dws配置无效",
+            "createTime": "2026-11-23 18:04:29",
+            "messageId": "msgHzpyKpqrfTJUBAUF9Urj8Q==",
+            "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "openMessageId": "msgHzpyKpqrfTJUBAUF9Urj8Q==",
+            "quotedMessage": {
+              "content": "客户那边全量测试了一下，目前测试结果反馈如下：CLI权限管控中文档、表格相关所有权限全部关闭，仍然可以导出下载[图片消息](mediaId=@lQLPJxX65DOat93NAobNAx2wgOOjeEruylkKvGqhLak0Ag)[图片消息](mediaId=@lQLPKdNYm2cwKN3NAvPNAxKwHaDIkGHUOTIKvGqhLak0AQ)[图片消息](mediaId=@lQLPJx4domAj193NA3vNBpewqLdTEhx4_BYKvGqhLak0AA)",
+              "createTime": "2026-11-23 18:00:59",
+              "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+              "openMessageId": "msgiTbqptPlXkp2oTL8N/f7Sg==",
+              "sendType": "user",
+              "sender": "裴闻(主用)",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgiTbqptPlXkp2oTL8N/f7Sg==",
+                    "open-conversation-id": "cidb5tHztimbHULdtk06GBwgg==",
+                    "resource-id": "@lQLPJx4domAj193NA3vNBpewqLdTEhx4_BYKvGqhLak0AA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJx4domAj193NA3vNBpewqLdTEhx4_BYKvGqhLak0AA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              },
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgiTbqptPlXkp2oTL8N/f7Sg==",
+                    "open-conversation-id": "cidb5tHztimbHULdtk06GBwgg==",
+                    "resource-id": "@lQLPJxX65DOat93NAobNAx2wgOOjeEruylkKvGqhLak0Ag",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJxX65DOat93NAobNAx2wgOOjeEruylkKvGqhLak0Ag",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              },
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgiTbqptPlXkp2oTL8N/f7Sg==",
+                    "open-conversation-id": "cidb5tHztimbHULdtk06GBwgg==",
+                    "resource-id": "@lQLPKdNYm2cwKN3NAvPNAxKwHaDIkGHUOTIKvGqhLak0AQ",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKdNYm2cwKN3NAvPNAxKwHaDIkGHUOTIKvGqhLak0AQ",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "裴闻(主用)",
+            "senderId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "singleChat": false,
+            "text": "@李晓军(李晓军) @梁众兴(子帆(主用钉)) @陈松(木翎（主用钉）) 辛苦产研老师再看一下，目前这问题客户认为有比较大的安全漏洞，影响千问办公在这个客户的推广[捂脸哭] CC@陈得雨(陈得雨) "
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 木翎老师 客户测试仍然能绕过去",
+            "conversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "conversationTitle": "国仪量子dws配置无效",
+            "createTime": "2026-11-23 18:00:45",
+            "messageId": "msgSsDr/EGOt+oQTd2UNJ9L2Q==",
+            "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+            "openMessageId": "msgSsDr/EGOt+oQTd2UNJ9L2Q==",
+            "quotedMessage": {
+              "content": "@2098462754  这个组织已经调整，让他们再试下",
+              "createTime": "2026-11-03 16:53:16",
+              "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+              "openMessageId": "msg3y5yUH3oQOncknQmPlwIJw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "裴闻(主用)",
+            "senderId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjyC2miPH6U5ccdJpU9ACX4iiG",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 木翎老师 客户测试仍然能绕过去"
+          }
+        ],
+        "openConversationId": "cidb5tHztimbHULdtk06GBwgg==",
+        "singleChat": false,
+        "title": "国仪量子dws配置无效"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 好的",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 15:23:30",
+            "messageId": "msgWzWty6s/rtxGd5hEMkKclg==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msgWzWty6s/rtxGd5hEMkKclg==",
+            "quotedMessage": {
+              "content": "[图片消息](mediaId=@lQLPKehiopKMX4XNAQDNBjiwEIHTAhoON8oK03AMmORCAA)拉个会议,看看这个同学是怎么操作登陆千问办公dws",
+              "createTime": "2026-11-23 15:20:36",
+              "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+              "openMessageId": "msgHRb+UfHCVZ9Z4A9gUwLsbw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgHRb+UfHCVZ9Z4A9gUwLsbw==",
+                    "open-conversation-id": "cid1YV9pWCnWIcSKedTkCWQRg==",
+                    "resource-id": "@lQLPKehiopKMX4XNAQDNBjiwEIHTAhoON8oK03AMmORCAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKehiopKMX4XNAQDNBjiwEIHTAhoON8oK03AMmORCAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "唐茗柯（亦甜）",
+            "senderId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 好的"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 之前有千问走到开源，现在应该不会了吧？",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 15:18:17",
+            "messageId": "msgg4zEpEeZbM3G1cl/xDlkAg==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msgg4zEpEeZbM3G1cl/xDlkAg==",
+            "quotedMessage": {
+              "content": "@唐浩超(奕皓)  你们说的区分是指区分什么？",
+              "createTime": "2026-11-23 14:55:46",
+              "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+              "openMessageId": "msgvrjB0UD+LyiGyjX5wScoQw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "奕皓",
+            "senderId": "DPfii3ZiSNpIjxYPttz2vOkpllvrCfiiiPuZ7",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxYPttz2vOkpllvrCfiiiPuZ7",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 之前有千问走到开源，现在应该不会了吧？"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 周五报的问题",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 15:16:40",
+            "messageId": "msguqAfa3VEnNrFIXKJVpRxIw==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msguqAfa3VEnNrFIXKJVpRxIw==",
+            "quotedMessage": {
+              "content": "@唐茗柯(唐茗柯（亦甜）)  这个用户今天没有任何的访问记录，他是不是登错账号了？",
+              "createTime": "2026-11-23 15:16:32",
+              "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+              "openMessageId": "msg5qbIyGkO+Kli+X2csNclYA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "唐茗柯（亦甜）",
+            "senderId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 周五报的问题"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 这个是要申请cli权限的用户名片",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 14:58:11",
+            "messageId": "msgj7SQWOYTARy2Sysq8d4PbA==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msgj7SQWOYTARy2Sysq8d4PbA==",
+            "quotedMessage": {
+              "content": "谁进入这个这个申请页面，把用户名片发下",
+              "createTime": "2026-11-23 14:56:39",
+              "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+              "openMessageId": "msgRSPLdLPpipInypTgzP8KRw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "唐茗柯（亦甜）",
+            "senderId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 这个是要申请cli权限的用户名片"
+          },
+          {
+            "content": "应该都是一起的，没有区分。@陈松(木翎（主用钉）) 目前千问个人版本的来源会有区别吗？",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 14:53:49",
+            "messageId": "msgrWW0MTKM51xogGYgJttjiA==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msgrWW0MTKM51xogGYgJttjiA==",
+            "sendType": "user",
+            "sender": "奕皓",
+            "senderId": "DPfii3ZiSNpIjxYPttz2vOkpllvrCfiiiPuZ7",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxYPttz2vOkpllvrCfiiiPuZ7",
+            "singleChat": false,
+            "text": "应该都是一起的，没有区分。@陈松(木翎（主用钉）) 目前千问个人版本的来源会有区别吗？"
+          },
+          {
+            "content": "@唐浩超(奕皓) @陈松(木翎（主用钉）)[图片消息](mediaId=$iwEcAqNwbmcDAQTRAh0F0QLQBrBB87PnBKaWcwrTYwTbn7UAB9MAAAAAuzUt1wgACaJpbQoAC9FPTw)老师们，中升已经在管理后台把千问办公cli的权限开成全员可见了，为什么还会有新用户要提交dws申请的，用户用的是千问办公个人版",
+            "conversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "conversationTitle": "奕皓,唐茗柯（亦甜）,木翎（主用钉）",
+            "createTime": "2026-11-23 14:23:39",
+            "messageId": "msgaz/l3B00nr473DihORQvgA==",
+            "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+            "openMessageId": "msgaz/l3B00nr473DihORQvgA==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgaz/l3B00nr473DihORQvgA==",
+                    "open-conversation-id": "cid1YV9pWCnWIcSKedTkCWQRg==",
+                    "resource-id": "$iwEcAqNwbmcDAQTRAh0F0QLQBrBB87PnBKaWcwrTYwTbn7UAB9MAAAAAuzUt1wgACaJpbQoAC9FPTw",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "$iwEcAqNwbmcDAQTRAh0F0QLQBrBB87PnBKaWcwrTYwTbn7UAB9MAAAAAuzUt1wgACaJpbQoAC9FPTw",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "唐茗柯（亦甜）",
+            "senderId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjw6AhF6mIiSpUsH1g2VjVTUK",
+            "singleChat": false,
+            "text": "@唐浩超(奕皓) @陈松(木翎（主用钉）)[图片消息](mediaId=$iwEcAqNwbmcDAQTRAh0F0QLQBrBB87PnBKaWcwrTYwTbn7UAB9MAAAAAuzUt1wgACaJpbQoAC9FPTw)老师们，中升已经在管理后台把千问办公cli的权限开成全员可见了，为什么还会有新用户要提交dws申请的，用户用的是千问办公个人版"
+          }
+        ],
+        "openConversationId": "cid1YV9pWCnWIcSKedTkCWQRg==",
+        "singleChat": false,
+        "title": "奕皓,唐茗柯（亦甜）,木翎（主用钉）"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 行，只要集团安全OK就行",
+            "conversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "conversationTitle": "小钉-MA内DWS使用问题",
+            "createTime": "2026-11-22 15:41:46",
+            "messageId": "msg+Jw4KVk13bgmilM/l6FWmQ==",
+            "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "openMessageId": "msg+Jw4KVk13bgmilM/l6FWmQ==",
+            "quotedMessage": {
+              "content": "@陈志煌(铸桥)  只对21001有效，这个是临时方案，集团安全有不用渠道码的方案，你们到时咨询下，哪天千问办公也可能会下线你们要保持有效状态",
+              "createTime": "2026-11-22 15:40:35",
+              "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+              "openMessageId": "msgBPNkmS9XoOJsvs3ptnjeVw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "铸桥",
+            "senderId": "DQJGI6ylTLTk64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DQJGI6ylTLTk64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 行，只要集团安全OK就行"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 这个泄露了会有问题吗",
+            "conversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "conversationTitle": "小钉-MA内DWS使用问题",
+            "createTime": "2026-11-22 15:37:45",
+            "messageId": "msgxeNI2vE/yVYvL23QoPM9lQ==",
+            "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "openMessageId": "msgxeNI2vE/yVYvL23QoPM9lQ==",
+            "sendType": "user",
+            "sender": "铸桥",
+            "senderId": "DQJGI6ylTLTk64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DQJGI6ylTLTk64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 这个泄露了会有问题吗"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 渠道码是不是就是千问办公和其它，目前这两个渠道码，还是阿里有单独的渠道码？",
+            "conversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "conversationTitle": "小钉-MA内DWS使用问题",
+            "createTime": "2026-11-22 14:58:28",
+            "messageId": "msgedaeCdvomh1mhHMgJHCv/Q==",
+            "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "openMessageId": "msgedaeCdvomh1mhHMgJHCv/Q==",
+            "sendType": "user",
+            "sender": "偌里-主用钉钉",
+            "senderId": "DPfii3ZiSNpIjzWz0chZiPGh78fLiSLfn2a9b",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzWz0chZiPGh78fLiSLfn2a9b",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 渠道码是不是就是千问办公和其它，目前这两个渠道码，还是阿里有单独的渠道码？"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 你群里发一下，怎么个流程，可以文字描述一下。",
+            "conversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "conversationTitle": "小钉-MA内DWS使用问题",
+            "createTime": "2026-11-22 14:49:04",
+            "messageId": "msggsX5QYVFukKggdYuoyGclA==",
+            "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+            "openMessageId": "msggsX5QYVFukKggdYuoyGclA==",
+            "sendType": "user",
+            "sender": "偌里-主用钉钉",
+            "senderId": "DPfii3ZiSNpIjzWz0chZiPGh78fLiSLfn2a9b",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzWz0chZiPGh78fLiSLfn2a9b",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 你群里发一下，怎么个流程，可以文字描述一下。"
+          }
+        ],
+        "openConversationId": "cidzVT6CFcvIcgsrc0htePT6Q==",
+        "singleChat": false,
+        "title": "小钉-MA内DWS使用问题"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 老哥，这个HSF接口鉴权申请麻烦审批下。\n\nhttps://bpms.alibaba-inc.com/workdesk/instDetailProCode?__id=inist_detail&procInsId=a5aa6f46-99b1-4f64-8efa-bdf23dcc1d6b",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 19:59:05",
+            "messageId": "msgqR3yWSCI37fQTd+fbye0JQ==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msgqR3yWSCI37fQTd+fbye0JQ==",
+            "quotedMessage": {
+              "content": "<dependency>  \n  <groupId>com.dingtalk.pat</groupId>  \n  <artifactId>lippi-pat-core-api</artifactId>  \n  <version>1.0.28</version>  \n</dependency>  \ncom.dingtalk.pat.hsf.provider.CliAuthServiceImpl#saveOrgAppPolicyConfig  \n  \n[  \n  {  \n    \"agentCode\": \"dingmbw5n9ktkkbbjv3g\",  \n    \"appName\": \"其他渠道\",  \n    \"appType\": \"1\",  \n    \"applyEnabled\": 0,  \n    \"extension\": \"{}\",  \n    \"operatorUid\": 81570587428,  \n    \"orgId\": 1071748002,  \n    \"source\": \"openclaw\",  \n    \"status\": 1,  \n    \"unifiedAppId\": \"4e8f6b76-f773-432d-8396-fa18a1bc1dff\",  \n    \"userScope\": \"ALL\"  \n  }  \n]  \n其他参数不要改，orgId 和 operatorUid 替换成小钉对应的组织和uid即可开通可用",
+              "createTime": "2026-11-20 19:37:03",
+              "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+              "openMessageId": "msgn5+uf76ZwlXAQUGtFYud7w==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "王耀波",
+            "senderId": "DGN00kW5xK7c64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DGN00kW5xK7c64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 老哥，这个HSF接口鉴权申请麻烦审批下。\n\nhttps://bpms.alibaba-inc.com/workdesk/instDetailProCode?__id=inist_detail&procInsId=a5aa6f46-99b1-4f64-8efa-bdf23dcc1d6b"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 可以了",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 19:36:03",
+            "messageId": "msg15LkEShKSDdpY7CjSIcfGA==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msg15LkEShKSDdpY7CjSIcfGA==",
+            "quotedMessage": {
+              "content": "@24710833   1071748002 这个组织的小钉，我给开通了，你测试下是否可以执行命令了",
+              "createTime": "2026-11-20 19:31:48",
+              "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+              "openMessageId": "msg1lm1PpUGSsa4pVABj0MPag==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "须莫🥥",
+            "senderId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 可以了"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 应该是用的开源的这个，@李承庚(苍世) 你没改过搭子链路中的dws吧",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 19:15:11",
+            "messageId": "msgXDKkAb5FoKX45g9+4VZxAw==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msgXDKkAb5FoKX45g9+4VZxAw==",
+            "quotedMessage": {
+              "content": "@24710833  我看了下，你们上面的这个组织1071748002用的是这个开源渠道 dingmbw5n9ktkkbbjv3g",
+              "createTime": "2026-11-20 19:00:38",
+              "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+              "openMessageId": "msg4CIjmom3mcTTwuUEeGMgcQ==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "汝班",
+            "senderId": "DYXXiSjjCVQFmH60iSkpLaM1TL0vPTtdIpN",
+            "senderOpenDingTalkId": "DYXXiSjjCVQFmH60iSkpLaM1TL0vPTtdIpN",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 应该是用的开源的这个，@李承庚(苍世) 你没改过搭子链路中的dws吧"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 我这边看是共享这一个id，@柯杰(偌里-主用钉钉) 确认下",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 19:09:43",
+            "messageId": "msgGJ1MUZB6iUxlslsQPBaouQ==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msgGJ1MUZB6iUxlslsQPBaouQ==",
+            "quotedMessage": {
+              "content": "@24710833  我看了下，你们上面的这个组织1071748002用的是这个开源渠道 dingmbw5n9ktkkbbjv3g",
+              "createTime": "2026-11-20 19:00:38",
+              "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+              "openMessageId": "msg4CIjmom3mcTTwuUEeGMgcQ==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "须莫🥥",
+            "senderId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 我这边看是共享这一个id，@柯杰(偌里-主用钉钉) 确认下"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) ，我们目前在做小钉项目，需要用到小钉身份的 dws。每个小钉账号都有独立的个人隐藏组织。建号服务按小钉账号 UID 创建，用这个组织登录 dws。`1071748002` 是本次失败样本对应的组织。  \n  \n**调用接口**是 DWS IM MCP 的 tools/call，工具名为 add_emoji_reaction。正式请求地址是 POST [https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821](https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821)  \n  \n该账号在预发命中了 Portal 的实际豁免，跳过 PAT 和 CLI 检查后成功贴表情。正式 Portal 处于观察模式，`MCPGatewayService.prepareCallTool` 仍会调用 PatAuthService.checkAuth。  \n  \n**11 月 20 日 12:43:36**，PAT 校验 chat.message:add-emoji 时，发现该组织的 CLI 开关和使用范围未初始化，返回 PAT_ORG_POLICY_DENIED（CLI_SCOPE_NONE）。**Trace ID** 2166caec17951498162807035e0635。  \n  \n**想确认接入方案**：建号服务在 createPersonalOrg(workMateUid) 返回组织 ID 后，是否可以调用 CliAuthService.saveCliAuthExtConfig，为每个小钉账号的隐藏组织初始化 DWS CLI 开关，默认开启并将使用范围设为「组织内所有人」？这样是不是后面就可以跑通调用",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 15:25:22",
+            "messageId": "msgBGoOpf4aS0AcRCrw1mSzHg==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msgBGoOpf4aS0AcRCrw1mSzHg==",
+            "sendType": "user",
+            "sender": "须莫🥥",
+            "senderId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DPAiPcHkIKyMk64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) ，我们目前在做小钉项目，需要用到小钉身份的 dws。每个小钉账号都有独立的个人隐藏组织。建号服务按小钉账号 UID 创建，用这个组织登录 dws。`1071748002` 是本次失败样本对应的组织。  \n  \n**调用接口**是 DWS IM MCP 的 tools/call，工具名为 add_emoji_reaction。正式请求地址是 POST [https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821](https://mcp-gw.dingtalk.com/server/450eede6b54d83e030140e66ec77c98a2e89a0869ef4db481f8217a98a42f821)  \n  \n该账号在预发命中了 Portal 的实际豁免，跳过 PAT 和 CLI 检查后成功贴表情。正式 Portal 处于观察模式，`MCPGatewayService.prepareCallTool` 仍会调用 PatAuthService.checkAuth。  \n  \n**11 月 20 日 12:43:36**，PAT 校验 chat.message:add-emoji 时，发现该组织的 CLI 开关和使用范围未初始化，返回 PAT_ORG_POLICY_DENIED（CLI_SCOPE_NONE）。**Trace ID** 2166caec17951498162807035e0635。  \n  \n**想确认接入方案**：建号服务在 createPersonalOrg(workMateUid) 返回组织 ID 后，是否可以调用 CliAuthService.saveCliAuthExtConfig，为每个小钉账号的隐藏组织初始化 DWS CLI 开关，默认开启并将使用范围设为「组织内所有人」？这样是不是后面就可以跑通调用"
+          },
+          {
+            "content": "@何伟楠(须莫🥥) 你要不把遇到的问题，先跟@陈松(木翎（主用钉）) 说下。看看是不是这么解决",
+            "conversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "conversationTitle": "小钉身份DWS接入",
+            "createTime": "2026-11-20 15:13:46",
+            "messageId": "msg6g37TQhAoMlqb+5OKSvcLw==",
+            "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+            "openMessageId": "msg6g37TQhAoMlqb+5OKSvcLw==",
+            "sendType": "user",
+            "sender": "王耀波",
+            "senderId": "DGN00kW5xK7c64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DGN00kW5xK7c64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@何伟楠(须莫🥥) 你要不把遇到的问题，先跟@陈松(木翎（主用钉）) 说下。看看是不是这么解决"
+          }
+        ],
+        "openConversationId": "cide2gvWl/fnZ9ncdpw7wFvnw==",
+        "singleChat": false,
+        "title": "小钉身份DWS接入"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 对的，数字员工身份比较特殊",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 11:28:38",
+            "messageId": "msgIrkVYGcID/HRAkv9VgGoKQ==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgIrkVYGcID/HRAkv9VgGoKQ==",
+            "quotedMessage": {
+              "content": "@潘鹏飞(粤飞(主用钉))  是的，但是两个业务方都返回了错误，可能你这个用户类型有什么特殊地方",
+              "createTime": "2026-11-20 11:28:09",
+              "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+              "openMessageId": "msgbizdUzKLUYShmK+Y0xoOEw==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 对的，数字员工身份比较特殊"
+          },
+          {
+            "content": "我理解uid是正常返回了，那大概率是日程那边问题，我问问哈@陈松(木翎（主用钉）)[图片消息](mediaId=@lQLPJxHH3pSC213NA-rNBmawB3dZ6rCo-sMKz12n1uzTAA)",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 11:26:18",
+            "messageId": "msgWTimk5AaYAtqzUgCWWgRVg==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgWTimk5AaYAtqzUgCWWgRVg==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgWTimk5AaYAtqzUgCWWgRVg==",
+                    "open-conversation-id": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+                    "resource-id": "@lQLPJxHH3pSC213NA-rNBmawB3dZ6rCo-sMKz12n1uzTAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJxHH3pSC213NA-rNBmawB3dZ6rCo-sMKz12n1uzTAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "我理解uid是正常返回了，那大概率是日程那边问题，我问问哈@陈松(木翎（主用钉）)[图片消息](mediaId=@lQLPJxHH3pSC213NA-rNBmawB3dZ6rCo-sMKz12n1uzTAA)"
+          },
+          {
+            "content": "我现在用本地的测试，先预发跑出一个token@陈松(木翎（主用钉）) ",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 11:20:01",
+            "messageId": "msgVH9Vh2DUw1fX1ekA2j8VxQ==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgVH9Vh2DUw1fX1ekA2j8VxQ==",
+            "quotedMessage": {
+              "content": "你当前dws是在本地，还是在云上或沙箱上的？",
+              "createTime": "2026-11-20 11:19:17",
+              "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+              "openMessageId": "msge4UsZnaRK8gWXEm4kdQK8w==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "我现在用本地的测试，先预发跑出一个token@陈松(木翎（主用钉）) "
+          },
+          {
+            "content": "[图片消息](mediaId=@lQLPKHe4XqZt413NBCbNBLywL1KKMc4FG5cKz1bjDkIEAA)@陈松(木翎（主用钉）) 还是不行",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 10:56:44",
+            "messageId": "msgh3HHNXSwkf/hLiyjXCI6QA==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgh3HHNXSwkf/hLiyjXCI6QA==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgh3HHNXSwkf/hLiyjXCI6QA==",
+                    "open-conversation-id": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+                    "resource-id": "@lQLPKHe4XqZt413NBCbNBLywL1KKMc4FG5cKz1bjDkIEAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPKHe4XqZt413NBCbNBLywL1KKMc4FG5cKz1bjDkIEAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "[图片消息](mediaId=@lQLPKHe4XqZt413NBCbNBLywL1KKMc4FG5cKz1bjDkIEAA)@陈松(木翎（主用钉）) 还是不行"
+          },
+          {
+            "content": "数字人uid为 7120433245 ，这个能这能帮忙看下日志不@陈松(木翎（主用钉）) ",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 10:14:32",
+            "messageId": "msgO4iZL2aW7CFFxuLMZTROVw==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgO4iZL2aW7CFFxuLMZTROVw==",
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "数字人uid为 7120433245 ，这个能这能帮忙看下日志不@陈松(木翎（主用钉）) "
+          },
+          {
+            "content": "数字人有uid，传了的，获取accessToken是正常的返回的，dws执行的时候返回[图片消息](mediaId=@lQLPJx2CHFYKyv3NBK7NBMCwvkJzu-mDpmwKz0z-q3sMAA)@陈松(木翎（主用钉）)",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 10:13:30",
+            "messageId": "msgdyENKuHqvenU19roRyV8lA==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgdyENKuHqvenU19roRyV8lA==",
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgdyENKuHqvenU19roRyV8lA==",
+                    "open-conversation-id": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+                    "resource-id": "@lQLPJx2CHFYKyv3NBK7NBMCwvkJzu-mDpmwKz0z-q3sMAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJx2CHFYKyv3NBK7NBMCwvkJzu-mDpmwKz0z-q3sMAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "数字人有uid，传了的，获取accessToken是正常的返回的，dws执行的时候返回[图片消息](mediaId=@lQLPJx2CHFYKyv3NBK7NBMCwvkJzu-mDpmwKz0z-q3sMAA)@陈松(木翎（主用钉）)"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 用你这个方法正常的小二能免登进来也能执行，但是我们自己的数字员工拿到accessToken，dws执行的报错 1002: uid is required；；",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 10:02:12",
+            "messageId": "msg4faVKgVWPVr984LMnRf4sw==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msg4faVKgVWPVr984LMnRf4sw==",
+            "quotedMessage": {
+              "content": "[https://open.dingtalk.com/document/development/obtain-user-token](https://open.dingtalk.com/document/development/obtain-user-token)  \ncom.dingtalk.oauth.service.impl.OAuthServiceImpl#getTmpAuthCode[图片消息](mediaId=@lQLPJwUJgw2NtenNAYHNA7WwrFukKFdCDl8KzR8CyZaeAA)",
+              "createTime": "2026-11-18 17:35:39",
+              "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+              "openMessageId": "msgPO+ytCUMRCQ+aRezNLTdvg==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "resourceRefs": [
+              {
+                "download": {
+                  "arguments": {
+                    "message-id": "msgPO+ytCUMRCQ+aRezNLTdvg==",
+                    "open-conversation-id": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+                    "resource-id": "@lQLPJwUJgw2NtenNAYHNA7WwrFukKFdCDl8KzR8CyZaeAA",
+                    "type": "mediaId"
+                  },
+                  "missing": [],
+                  "ready": true,
+                  "shortcut": "+messages-resource-download"
+                },
+                "resourceId": "@lQLPJwUJgw2NtenNAYHNA7WwrFukKFdCDl8KzR8CyZaeAA",
+                "resourceIdType": "mediaId",
+                "type": "mediaId"
+              }
+            ],
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 用你这个方法正常的小二能免登进来也能执行，但是我们自己的数字员工拿到accessToken，dws执行的报错 1002: uid is required；；"
+          },
+          {
+            "content": "@陈松(木翎（主用钉）) 正常的小二正常的； 数字人想了解下有没有其他方法或参数特殊处理下",
+            "conversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "conversationTitle": "客户数字员工dws免登",
+            "createTime": "2026-11-20 10:07:01",
+            "messageId": "msgXeaciYUcAX5WWORGBbu21w==",
+            "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+            "openMessageId": "msgXeaciYUcAX5WWORGBbu21w==",
+            "quotedMessage": {
+              "content": "@潘鹏飞(粤飞(主用钉))  你不验证下你的参数传了什么吗？",
+              "createTime": "2026-11-20 10:04:01",
+              "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+              "openMessageId": "msgA7rkgM6Qp31RP9c+krqgWA==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "粤飞(主用钉)",
+            "senderId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "senderOpenDingTalkId": "DpYIulju5HlM64gqGWiS0iPE56Bdm3FRlKd",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 正常的小二正常的； 数字人想了解下有没有其他方法或参数特殊处理下"
+          }
+        ],
+        "openConversationId": "cidmjXJ9j5/F8jRl5QGxSYlSA==",
+        "singleChat": false,
+        "title": "客户数字员工dws免登"
+      },
+      {
+        "messages": [
+          {
+            "content": "@奕皓 @木翎（主用钉） 老师，在钉钉后台可以看到某个人通过大模型调取了什么内容吗",
+            "conversationId": "cid4la6LB4VhSZZrfQmJR82hg==",
+            "conversationTitle": "【内】这个后台管理好像没有生效呀，我只给两个人",
+            "createTime": "2026-11-20 10:45:45",
+            "messageId": "msgQk5sJ5rSjgUsb45SzDmtpg==",
+            "openConversationId": "cid4la6LB4VhSZZrfQmJR82hg==",
+            "openMessageId": "msgQk5sJ5rSjgUsb45SzDmtpg==",
+            "sendType": "user",
+            "sender": "高杰",
+            "senderId": "DPfii3ZiSNpIjzW8bDSNjJaCx2OqaO3b4qa",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjzW8bDSNjJaCx2OqaO3b4qa",
+            "singleChat": false,
+            "text": "@奕皓 @木翎（主用钉） 老师，在钉钉后台可以看到某个人通过大模型调取了什么内容吗"
+          }
+        ],
+        "openConversationId": "cid4la6LB4VhSZZrfQmJR82hg==",
+        "singleChat": false,
+        "title": "【内】这个后台管理好像没有生效呀，我只给两个人"
+      },
+      {
+        "messages": [
+          {
+            "content": "@陈松(木翎（主用钉）) 嗷嗷，没有全量是吧",
+            "conversationId": "cidnrcYYU+X434e6csBfB81tQ==",
+            "conversationTitle": "应用管控群",
+            "createTime": "2026-11-20 10:07:20",
+            "messageId": "msgC/9oLsyKoiuhH78+5ozIIg==",
+            "openConversationId": "cidnrcYYU+X434e6csBfB81tQ==",
+            "openMessageId": "msgC/9oLsyKoiuhH78+5ozIIg==",
+            "quotedMessage": {
+              "content": "@闫睿(睿集)  等满帮这边验证完，你再补充吧",
+              "createTime": "2026-11-20 10:04:41",
+              "openConversationId": "cidnrcYYU+X434e6csBfB81tQ==",
+              "openMessageId": "msgPCWgVG+jsDwhrjcMKP+L6g==",
+              "sendType": "user",
+              "sender": "木翎（主用钉）",
+              "senderOpenDingTalkId": "DPfii3ZiSNpIjytsv14YttLdjL0vPTtdIpN"
+            },
+            "sendType": "user",
+            "sender": "睿集",
+            "senderId": "DPfii3ZiSNpIjxPjeTRRp0wU2KkiPlWlzHHg",
+            "senderOpenDingTalkId": "DPfii3ZiSNpIjxPjeTRRp0wU2KkiPlWlzHHg",
+            "singleChat": false,
+            "text": "@陈松(木翎（主用钉）) 嗷嗷，没有全量是吧"
+          }
+        ],
+        "openConversationId": "cidnrcYYU+X434e6csBfB81tQ==",
+        "singleChat": false,
+        "title": "应用管控群"
+      }
+    ],
+    "hasMore": true,
+    "nextCursor": "aU9RS3xuuMXaX4FVRK+uRnmEkhUT2jdhilKoIiEmic28wCf/hBALOuXoNR6KACuplHUTk+AfQLr2g59SiWg4XGB5iYfgvyTuBaT/5/f1QFwD9CVj6bqCnMz6mmyv1QVGUBtN22ab1l97Knp4oa/B1/1qzgmEFRhGp9I4FE9mAD7mmn9qD17S2BKMn1cyqu30tQj3S9nAxltZWAOKbiT7bq0Dg9zRwYuqTmhVAbKJY4t+vRxAkgYRZZ5mDzz2M7D8"
+  },
+  "success": true
+}
+

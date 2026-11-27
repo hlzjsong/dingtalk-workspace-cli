@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message download-media --message-id schema smoke --open-conversation-id open-conversation-id-smoke --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt --resource-id /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt --type mediaId
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "资源可见性暂时无法确认，请由维护方检查消息查询及相关依赖。",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "resource visibility temporarily unavailable",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "DEPENDENCY_UNAVAILABLE",
+    "server_key": "im"
+  }
+}

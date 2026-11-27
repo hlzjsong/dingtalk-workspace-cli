@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +search-adjustment-rule
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "missing_item_identity",
+    "exit_code": 1,
+    "message": "规则结果第 0 项缺少规则 ID",
+    "operation": "attendance-wukong/get_adjustment_rule",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

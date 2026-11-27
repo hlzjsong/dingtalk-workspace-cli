@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance vacation records --end 2027-01-15T11:00:00+08:00 --leave-code leave-code-smoke --start 2027-01-15T10:00:00+08:00 --user user-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "invalid --start date format, use YYYY-MM-DD: parsing time \"2027-01-15T10:00:00+08:00\": extra text: \"T10:00:00+08:00\""
+  }
+}

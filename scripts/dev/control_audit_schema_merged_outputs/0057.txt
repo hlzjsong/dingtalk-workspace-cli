@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +datasource-create --base-id base-id-smoke --datasource-type app --source-config {}
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"UNSUPPORTED_DATASOURCE_TYPE\",\"message\":\"datasourceType must be OA\",\"retryable\":false,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to create datasource because datasourceType is not supported\"}"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mail user get --org-email user@example.com
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "success": true
+  }
+}
+

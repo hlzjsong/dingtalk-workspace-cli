@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance vacation save-balance --leave-code leave-code-smoke --num num-smoke --reason reason-smoke --target target-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "invalid --num format: strconv.ParseFloat: parsing \"num-smoke\": invalid syntax (expected number like '8' or '7.5')"
+  }
+}

@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev doc search
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "missing required flag: --query (or --keyword)\n  usage: dws dev doc search [keyword] [flags]\n  example:\n  dws dev doc search \"MCP\"\n  dws dev doc search --query \"MCP\" --page 1 --size 10",
+    "reason": "missing_required_flag"
+  }
+}

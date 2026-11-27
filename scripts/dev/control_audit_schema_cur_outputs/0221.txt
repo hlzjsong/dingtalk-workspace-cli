@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable form submit --base-id base-id-smoke --table-id table-id-smoke --value {} --view-id view-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--value must be a non-empty JSON object"
+  }
+}

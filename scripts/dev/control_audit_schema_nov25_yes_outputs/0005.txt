@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +app-block-update --base-id base-id-smoke --page-id page-id-smoke --widget-id widget-id-smoke --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "必须提供 name/config/layout 至少一项"
+  }
+}

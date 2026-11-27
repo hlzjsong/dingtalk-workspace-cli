@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance schedule get --end 2027-01-15T11:00:00+08:00 --start 2027-01-15T10:00:00+08:00 --users users-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "invalid --start format, use YYYY-MM-DD or YYYY-MM-DD HH:mm:ss (e.g. 2026-04-01)"
+  }
+}

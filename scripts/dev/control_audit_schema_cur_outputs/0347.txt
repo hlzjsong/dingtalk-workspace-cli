@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance group update-members --group-id 1
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "至少需要指定一个变更项：--add-users / --remove-users / --add-extra-users / --remove-extra-users / --add-depts / --remove-depts"
+  }
+}

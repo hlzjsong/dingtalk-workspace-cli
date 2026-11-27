@@ -1,0 +1,61 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar event create --end 2027-01-15T11:00:00+08:00 --start 2027-01-15T10:00:00+08:00 --title SchemaSmoke
+
+{
+  "result": {
+    "attendees": [
+      {
+        "displayName": "木翎（主用钉）",
+        "optional": false,
+        "responseStatus": "accepted",
+        "self": true
+      }
+    ],
+    "end": {
+      "dateTime": "2027-01-15T11:00:00+08:00",
+      "timeZone": "Asia/Shanghai"
+    },
+    "extendedProperties": {
+      "privateProperties": {
+        "dingtalkDetailUrl": "dingtalk://dingtalkclient/page/calendar_detail?uniqueId=WmR3ZFBTWTJMU25Wakk2ZzE0R0t4dz09\u0026folderId=747225036\u0026redirect_url=https%3A%2F%2Fn.dingtalk.com%2Fdingding%2Fcalendar%2Fdetail%2Findex.html%3Fdd_full_screen%3Dtrue%26dd_progress%3Dfalse%26dd_darkmode%3Dtrue%26%26dd_android_full%3Dtrue%26uniqueId%3DWmR3ZFBTWTJMU25Wakk2ZzE0R0t4dz09%26folderId%3D747225036"
+      },
+      "sharedProperties": {
+        "belongCorpId": "dingdb164dbca53be868ffe93478753d9884"
+      }
+    },
+    "freeBusy": "BUSY",
+    "iCalUID": "WmR3ZFBTWTJMU25Wakk2ZzE0R0t4dz09",
+    "id": "WmR3ZFBTWTJMU25Wakk2ZzE0R0t4dz09",
+    "isAllDay": false,
+    "meetingRooms": [],
+    "onlineMeetingInfo": {
+      "conferenceId": "c9dcb96e-ae95-49a9-87e7-45df41c7049b0",
+      "extraInfo": {
+        "roomCode": "289 390 9678"
+      },
+      "internalExtraInfo": {
+        "urlForCalDAV": "dingtalk://dingtalkclient/page/videoConfFromSystemCalendar?confId=c9dcb96e-ae95-49a9-87e7-45df41c7049b0\u0026calendarId=29205212041"
+      },
+      "type": "dingtalk",
+      "url": "dingtalk://dingtalkclient/page/videoConfFromCalendar?confId=c9dcb96e-ae95-49a9-87e7-45df41c7049b0\u0026calendarId=29205212041"
+    },
+    "organizer": {
+      "displayName": "木翎（主用钉）",
+      "self": true
+    },
+    "reminders": [
+      {
+        "method": "dingtalk",
+        "minutes": 15,
+        "remindAt": null
+      }
+    ],
+    "start": {
+      "dateTime": "2027-01-15T10:00:00+08:00",
+      "timeZone": "Asia/Shanghai"
+    },
+    "status": "confirmed",
+    "summary": "SchemaSmoke"
+  },
+  "success": true
+}
+

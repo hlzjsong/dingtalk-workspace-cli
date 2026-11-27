@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance approve supply-check --timestamp 1
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] {\"desc\":\"管理员设置只能提交31个自然日内的补卡，请重新选择日期或发起其他审批\",\"errorCode\":\"C5004\",\"qualify\":false,\"success\":true,\"title\":\"超出可补卡时间\"}"
+  }
+}

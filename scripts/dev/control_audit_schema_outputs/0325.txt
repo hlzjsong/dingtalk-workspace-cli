@@ -1,0 +1,23 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance approve leave-check --duration-day 1 --duration-hour 1 --end 2027-01-15T11:00:00+08:00 --leave-code leave-code-smoke --process-code process-code-smoke --start 2027-01-15T10:00:00+08:00
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "请求未通过后端参数校验；请核对当前 leaf Help/Schema 和稳定 ID 类型后重试。",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "origin": "dingtalk_api",
+    "reason": "invalid_request",
+    "retryable": false,
+    "server_error_code": "PARAM_ERROR",
+    "server_key": "attendance-wukong",
+    "stage": "tool_validation",
+    "technical_detail": "IPaaS 调用失败: 调用远程服务业务异常, 出参校验不通过。ServiceResult.接口调用成功当前值：false， 预期值：true，所有值：{\"success\":false,\"errorCode\":\"INVALID_PARAMS\",\"errorMsg\":\"startTime 时间格式不正确\"} ",
+    "trace_id": "212b872a17955271757526711e0979"
+  }
+}

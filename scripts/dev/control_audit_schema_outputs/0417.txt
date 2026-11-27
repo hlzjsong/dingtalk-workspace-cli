@@ -1,0 +1,24 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar room search
+
+{
+  "result": {
+    "hasMore": false,
+    "hint": {
+      "hint": "本次为按时间段搜索可用会议室，仅返回指定时间范围内可预定的会议室。",
+      "searchMode": "availability",
+      "searchRange": {
+        "endTime": "2026-11-24T22:33:47+08:00",
+        "hint": "未显式指定 --start/--end，已默认查询 当前时间+1分钟 起 1 小时内的会议室（CLI 本地时区）。如需其它区间请显式传入 --start 和 --end。",
+        "startTime": "2026-11-24T21:34:47+08:00"
+      }
+    },
+    "nextPageIndex": "0",
+    "result": [
+      {
+        "labels": null
+      }
+    ]
+  },
+  "success": true
+}
+

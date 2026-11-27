@@ -1,0 +1,117 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +week
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 16,
+    "events": [
+      {
+        "end": "2026-11-23 10:30",
+        "eventId": "TVNPSDNoclBjdnpJRG9Gb3dYMVdPZz09_1795397400000",
+        "location": "D1-2002",
+        "start": "2026-11-23 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-23 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795397400000",
+        "location": "浩军位置",
+        "start": "2026-11-23 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-23 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795398300000",
+        "start": "2026-11-23 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-23 17:00",
+        "eventId": "dERGL0hFQy9MZlhYMXNZZWFKSEQwQT09_1795420800000",
+        "start": "2026-11-23 16:00",
+        "title": "Dubbo3升级进度同步-钉钉"
+      },
+      {
+        "end": "2026-11-23 17:30",
+        "eventId": "Y2JxZ0NxcEJXYlV1MThqa0gyaFZuQT09",
+        "start": "2026-11-23 17:00",
+        "title": "DWS问题沟通"
+      },
+      {
+        "end": "2026-11-24 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795483800000",
+        "location": "浩军位置",
+        "start": "2026-11-24 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-24 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795484700000",
+        "start": "2026-11-24 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-24 21:00",
+        "eventId": "TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09",
+        "location": "D1-1505",
+        "start": "2026-11-24 19:00",
+        "title": "AI工程之夜 11期"
+      },
+      {
+        "end": "2026-11-25 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795570200000",
+        "location": "浩军位置",
+        "start": "2026-11-25 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-25 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795571100000",
+        "start": "2026-11-25 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-26 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795656600000",
+        "location": "浩军位置",
+        "start": "2026-11-26 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-26 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795657500000",
+        "start": "2026-11-26 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-26 21:00",
+        "eventId": "TlRnMWE1cllhWDExQTVWbVdBZTBVdz09_1795690800000",
+        "location": "D1-1503",
+        "start": "2026-11-26 19:00",
+        "title": "AI工程之夜 10期"
+      },
+      {
+        "end": "2026-11-27 09:45",
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795743000000",
+        "location": "浩军位置",
+        "start": "2026-11-27 09:30",
+        "title": "开发者体验周一早会"
+      },
+      {
+        "end": "2026-11-27 10:00",
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795743900000",
+        "start": "2026-11-27 09:45",
+        "title": "校战役-早会"
+      },
+      {
+        "end": "2026-11-27 17:00",
+        "eventId": "YnArY2pOQ24wNmtEYVFpQ0x1VDF2Zz09_1795766400000",
+        "start": "2026-11-27 16:00",
+        "title": "精准学-AI教学产品沟通会"
+      }
+    ]
+  }
+}
+

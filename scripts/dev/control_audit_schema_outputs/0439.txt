@@ -1,0 +1,56 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-list-mine
+
+{
+  "count": 12,
+  "groups": [
+    {
+      "name": "2017级2班",
+      "openConversationId": "cidctEUDiZRkzrZfrA3hNbLWg=="
+    },
+    {
+      "name": "七年级2班",
+      "openConversationId": "cidXYNpRkdeUngWr8Uq9VlKOQ=="
+    },
+    {
+      "name": "2019级6班(听写作业体验)",
+      "openConversationId": "cidfPK4Jk9Tcgj+qAnR2wdluw=="
+    },
+    {
+      "name": "【停用】新生入学支持群",
+      "openConversationId": "cidNxLErJbT7atRdc4WHxR/Wg=="
+    },
+    {
+      "name": "武汉数据同步",
+      "openConversationId": "cid92CQ0sUeYHm55D7wsg/a0w=="
+    },
+    {
+      "name": "[会议群]招生问答AI助理需求评审",
+      "openConversationId": "cid1c0oKoXAbZKVWTfD1esSfQ=="
+    },
+    {
+      "name": "[会议群]教育局招生AI助理",
+      "openConversationId": "cid+CuRmcAeXaVhzfebQfZMZQ=="
+    },
+    {
+      "name": "木翎（主用钉）,Leo,鲸凌",
+      "openConversationId": "cidYTRn13cKus5fpZCj3YeKkA=="
+    },
+    {
+      "name": "[会议群]千问办公小尾巴claw-type影响面评估",
+      "openConversationId": "cid/YTrqqEEQmBfANMxlJSiEg=="
+    },
+    {
+      "name": "钉钉标注小组",
+      "openConversationId": "cidNAedw7FshttnhI8CPl3KgQ=="
+    },
+    {
+      "name": "合合合作沟通群",
+      "openConversationId": "cid6Fxiwr3MF4iZ/QVMqB+NiA=="
+    },
+    {
+      "name": "三方jsapi升级问题",
+      "openConversationId": "cidJdbdZYyYcX4Rb3sdUsEBzA=="
+    }
+  ]
+}
+

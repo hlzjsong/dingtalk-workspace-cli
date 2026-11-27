@@ -1,0 +1,30 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +search-overtime-rule
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 3,
+    "rules": [
+      {
+        "name": "以审批时间计算加班",
+        "ruleId": 1522490030
+      },
+      {
+        "name": "审批后，以打卡时间计算加班",
+        "ruleId": 616535103
+      },
+      {
+        "name": "以打卡时间计算加班",
+        "ruleId": 616535104
+      }
+    ]
+  },
+  "meta": {
+    "count": 3,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

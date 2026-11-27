@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet create --name SchemaSmoke
+
+{
+  "createTime": 1795527909000,
+  "docUrl": "https://pre-alidocs.dingtalk.com/i/nodes/qnYMoO1rWxndzNlNcRQXQR1bJ47Z3je9",
+  "folderId": "kDnRL6jAJMqep5A5Fwly4qyPJyMoPYe1",
+  "logId": "212b872a17955279085295989e09be",
+  "message": "Sheet created successfully.",
+  "name": "SchemaSmoke",
+  "nodeId": "qnYMoO1rWxndzNlNcRQXQR1bJ47Z3je9",
+  "success": true
+}
+

@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aisearch person --query query-smoke
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": [],
+  "searchEvidence": {
+    "exactAliasContainsCount": 0,
+    "interpretation": "an empty result means this exact person search returned no candidate; a non-empty result is a candidate set, not proof of uniqueness",
+    "requestConstraints": {
+      "dimension": [
+        "all"
+      ],
+      "query": "query-smoke"
+    },
+    "returnedCandidateCount": 0
+  },
+  "success": true
+}
+

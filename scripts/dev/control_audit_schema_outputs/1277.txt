@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval list-pending
+
+{
+  "errorCode": 0,
+  "error_message": "ok",
+  "result": {
+    "values": []
+  },
+  "success": true
+}
+

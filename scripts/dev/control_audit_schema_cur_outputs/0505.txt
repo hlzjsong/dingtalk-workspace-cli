@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +messages-send
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "请至少指定 --text、--markdown、--media-id、--file、--file-path、--image-url、--contact-id、--share-chat-id、--a2ui-messages 之一"
+  }
+}

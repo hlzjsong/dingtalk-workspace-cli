@@ -1,0 +1,37 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable form questions create --base-id base-id-smoke --table-id table-id-smoke --fields [{"fieldName":"名称","type":"text"}] --wait-timeout 60
+
+
+{
+  "error": {
+    "actions": [
+      "Run 'dws aitable form questions create --help' for valid flags"
+    ],
+    "available_flags": [
+      "ai-config",
+      "base-id",
+      "client-id",
+      "client-secret",
+      "config",
+      "debug",
+      "dry-run",
+      "fields",
+      "format",
+      "help",
+      "jq",
+      "mock",
+      "name",
+      "profile",
+      "table-id",
+      "timeout",
+      "type",
+      "verbose",
+      "yes"
+    ],
+    "category": "validation",
+    "cause": "unknown flag: --wait-timeout",
+    "code": 3,
+    "hint": "Run 'dws aitable form questions create --help' to see available options",
+    "message": "unknown flag: --wait-timeout\nSee 'dws aitable form questions create --help' for usage.",
+    "reason": "unknown_flag"
+  }
+}

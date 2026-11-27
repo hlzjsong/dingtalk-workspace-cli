@@ -1,0 +1,32 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract project list --current-page 1 --page-size 1 --scope all
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "currentPage": 1,
+    "data": [
+      {
+        "code": "XM-00001",
+        "currencyCode": "CNY",
+        "gmtCreate": 1795527535000,
+        "gmtModified": 1795527535000,
+        "id": 4886001,
+        "name": "SchemaSmoke",
+        "orgId": 102246355,
+        "ownerNames": [
+          "陈松"
+        ],
+        "ownerStaffIds": [
+          "31083463261219126"
+        ],
+        "source": "contract",
+        "status": "enable"
+      }
+    ],
+    "totalCount": 1
+  },
+  "success": true
+}
+

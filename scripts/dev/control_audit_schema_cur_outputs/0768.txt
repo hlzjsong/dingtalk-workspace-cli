@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract subject sort --subject-ids SchemaSmoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--subject-ids 须为逗号分隔的整数: 无法解析 \"SchemaSmoke\" 为整数: strconv.ParseInt: parsing \"SchemaSmoke\": invalid syntax"
+  }
+}

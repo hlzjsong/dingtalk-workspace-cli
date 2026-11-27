@@ -1,0 +1,23 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-role-query-user --group group-smoke --user user-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "details": {
+      "candidates": [],
+      "entityType": "chat",
+      "query": "group-smoke",
+      "subtype": "not_found",
+      "type": "resolution"
+    },
+    "execution_started": false,
+    "hint": "请提供更完整的名称或直接传稳定 ID",
+    "message": "没有找到与 \"group-smoke\" 唯一匹配且可用于当前操作的群聊",
+    "origin": "client",
+    "reason": "resolution_not_found",
+    "retryable": false,
+    "stage": "target_resolution"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet update-dimension --dimension ROWS --length 1 --node https://example.com --sheet-id sheet-id-smoke --start-index 1
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--hidden 与 --pixel-size 至少必须提供一个（或用 --size-type standard/auto 让服务端决定尺寸）"
+  }
+}

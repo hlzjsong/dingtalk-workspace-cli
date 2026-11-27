@@ -1,0 +1,26 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa +list-cc
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 1,
+    "instances": [
+      {
+        "createTime": "1781232286000",
+        "originatorName": "谭福华",
+        "processInstanceId": "Z6xCy87FTrSC-d3SPyQWUA03321781232285",
+        "status": "COMPLETED",
+        "title": "谭福华提交的子管理员权限申请"
+      }
+    ]
+  },
+  "meta": {
+    "count": 1,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

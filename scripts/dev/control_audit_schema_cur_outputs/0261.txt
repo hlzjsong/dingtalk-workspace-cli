@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable view create --base-id base-id-smoke --table-id table-id-smoke --view-type app
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--view-type must be one of: Grid, Kanban, Gantt, Calendar, Gallery, FormDesigner"
+  }
+}

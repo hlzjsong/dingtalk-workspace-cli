@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable supabase api-key revoke --base-id base-id-smoke --key-id 0f4a4609-5d7a-4b32-be39-71be0c73a67e --yes
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "SQL_SHEET_API_KEY_OPERATION_FAILED",
+    "exit_code": 1,
+    "message": "调用失败或结果未确认；先用 list 核对，不自动重试、撤销或重新创建",
+    "operation": "aitable/revoke_sql_sheet_api_key"
+  }
+}
+

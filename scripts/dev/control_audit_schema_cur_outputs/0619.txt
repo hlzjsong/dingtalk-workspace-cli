@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message send-a2ui-card --content []
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--conversation-id or --open-dingtalk-id is required"
+  }
+}

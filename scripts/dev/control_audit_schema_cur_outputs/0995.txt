@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc upload --file /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+[WARN] ⚠️  'dws doc upload' is deprecated, use 'dws drive upload' instead.
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "cannot read file /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt: stat /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt: no such file or directory"
+  }
+}

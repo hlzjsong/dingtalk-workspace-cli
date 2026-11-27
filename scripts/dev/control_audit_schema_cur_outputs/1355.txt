@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet filter-view update --filter-view-id filter-view-id-smoke --node https://example.com --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--name、--range、--criteria 至少需要传入一个"
+  }
+}

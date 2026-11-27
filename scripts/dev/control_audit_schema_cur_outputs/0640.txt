@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat thread forward --dest-conversation-id dest-conversation-id-smoke --src-conversation-id src-conversation-id-smoke --src-msg-id schema smoke --src-thread-id src-thread-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "1002",
+    "message": "消息标识解析失败",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "operation": "tools/call",
+    "server_key": "im",
+    "friendly_hint": "请按原错误核对本次操作；错误未指出的对象仍待核实。分项和最终总结均逐项保留已知结果与未知状态，核实后再由用户决定是否重试。",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

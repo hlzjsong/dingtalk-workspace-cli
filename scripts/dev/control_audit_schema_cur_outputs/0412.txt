@@ -1,0 +1,30 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar event suggest
+
+{
+  "result": {
+    "recommendEventTimes": [
+      {
+        "endTime": "2026-11-25T08:30:00+08:00",
+        "startTime": "2026-11-25T08:00:00+08:00",
+        "timeConflictAttendees": []
+      },
+      {
+        "endTime": "2026-11-25T09:00:00+08:00",
+        "startTime": "2026-11-25T08:30:00+08:00",
+        "timeConflictAttendees": [
+          null
+        ]
+      },
+      {
+        "endTime": "2026-11-25T09:30:00+08:00",
+        "startTime": "2026-11-25T09:00:00+08:00",
+        "timeConflictAttendees": [
+          null
+        ]
+      }
+    ],
+    "recommendReason": "根据参与人的闲忙情况，你还可以选择以下时间："
+  },
+  "success": true
+}
+

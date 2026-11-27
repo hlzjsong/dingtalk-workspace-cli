@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet update --node https://example.com --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--name、--index、--hidden、--frozen-row-count、--frozen-column-count、--tab-color 至少必须提供一个"
+  }
+}

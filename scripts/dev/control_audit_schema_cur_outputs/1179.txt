@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws markdown create
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--content 与 --file 必须指定其一"
+  }
+}

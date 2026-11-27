@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-share-url --base-id base-id-smoke --record-ids value1,value2 --table-id table-id-smoke
+
+{
+  "data": {
+    "items": [
+      {
+        "recordId": "value1",
+        "shareUrl": "https://alidocs.dingtalk.com/notable/record?dentryUuid=base-id-smoke\u0026sheetId=table-id-smoke\u0026rowId=value1\u0026viewId="
+      },
+      {
+        "recordId": "value2",
+        "shareUrl": "https://alidocs.dingtalk.com/notable/record?dentryUuid=base-id-smoke\u0026sheetId=table-id-smoke\u0026rowId=value2\u0026viewId="
+      }
+    ]
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "success": true,
+  "summary": "Got share urls for 2 record(s)"
+}
+

@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev connect --channel qoder
+
+未检测到机器人凭证，进入建联引导。
+新建应用还是已有应用？输入 1=新建应用并建号，2=使用已有应用 [2]: 
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "读取输入失败或已取消"
+  }
+}

@@ -1,0 +1,32 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +speaker-insights --id 1 --yes
+
+{
+  "attempts": 0,
+  "complete": false,
+  "createStatus": "unknown",
+  "operation": "minutes.speaker_insights",
+  "recovery": {
+    "nextAction": "Resume reads with the same profile; never repeat create. Confirmation is still required.",
+    "nextCommand": [
+      "dws",
+      "minutes",
+      "+speaker-insights",
+      "--id",
+      "1",
+      "--resume",
+      "--timeout",
+      "180",
+      "--interval",
+      "3"
+    ],
+    "taskId": "",
+    "taskUuid": "1"
+  },
+  "retryable": false,
+  "stage": "create",
+  "state": "unsupported_shape",
+  "taskId": "",
+  "taskUuid": "1"
+}
+
+{"code":"PAT_ORG_POLICY_DENIED","data":{"action":"contact_org_admin","agentCode":"qoder","authRequestId":null,"channelClientId":"dingmb********bbjv3g","channelClientName":"其他渠道","clientId":"dingmb********bbjv3g","clientSecret":null,"controlLevel":"COMMAND","desc":null,"flowId":null,"grantOptions":null,"hint":"组织策略已禁止当前工具所需的开源数据权限：指令未启用。请联系组织管理员在 DWS/PAT 权限管控中放开对应 scope 后重试。","message":"指令未启用","openBrowser":false,"policy":"OPEN_SOURCE_ORG_SCOPE_FORBIDDEN","policyDesc":"指令未启用","policyScope":"APPLICATION","reasonCode":"COMMAND_INACTIVE","requiredScopes":null,"retryable":false,"sceneId":"","scope":"minutes.permission:write","scopeName":"听记权限管理","toolName":"create_speaker_summary","unifiedAppId":null,"uri":null},"success":false}

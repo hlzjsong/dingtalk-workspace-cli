@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract subject add --file {}
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "打开 JSON 文件: open {}: no such file or directory"
+  }
+}

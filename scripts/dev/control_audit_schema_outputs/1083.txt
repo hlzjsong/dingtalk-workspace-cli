@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive task get --id 1 --type app
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_enum",
+    "exit_code": 3,
+    "message": "不支持的任务类型: app，当前支持: export|import|copy|move"
+  }
+}
+

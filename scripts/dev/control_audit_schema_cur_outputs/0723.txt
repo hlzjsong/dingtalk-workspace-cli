@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact user update --user-id user-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "至少需要一个修改项：--org-user-name、--depts 或 --master-user-id"
+  }
+}

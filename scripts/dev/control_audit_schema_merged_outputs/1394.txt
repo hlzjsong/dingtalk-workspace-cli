@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet template list
+
+{
+  "hasMore": false,
+  "logId": "212b872a17955279441956103e09be",
+  "message": "当前没有可用的模版。",
+  "success": true,
+  "templates": []
+}
+

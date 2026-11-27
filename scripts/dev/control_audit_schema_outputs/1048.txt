@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive export get --task-id task-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "查询任务失败: job not found",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "B_EXPORT_DOCUMENT_JOB_NOT_FOUND",
+    "server_key": "drive"
+  }
+}

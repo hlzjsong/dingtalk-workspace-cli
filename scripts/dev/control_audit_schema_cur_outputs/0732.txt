@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contract draft --task-uuids task-uuids-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "缺少合同模版：请指定 --template-url（MCP templateUrl）或 --template-content（MCP templateContent），至少一项"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet cond-format update --node https://example.com --rule-id rule-id-smoke --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--ranges、--condition、--cell-style、--data-bar-style 至少需要传入一个"
+  }
+}

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable form questions create --base-id base-id-smoke --table-id table-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "must specify either --fields OR both --name and --type"
+  }
+}

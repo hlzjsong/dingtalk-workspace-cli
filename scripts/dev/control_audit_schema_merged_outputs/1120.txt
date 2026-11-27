@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws live +list-my-lives
+
+
+{
+  "error": {
+    "category": "api",
+    "code": 1,
+    "message": "Exact bounded live probes returned total greater than zero together with hasFinish=true and an empty liveDetailModelList; the response cannot prove either a complete list or a legitimate empty result.",
+    "operation": "live/get_my_lives",
+    "origin": "mcp",
+    "reason": "capability_unavailable",
+    "retryable": false,
+    "stage": "response_validation"
+  }
+}

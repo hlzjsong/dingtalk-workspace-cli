@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aisearch +search-person --query query-smoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 0,
+    "matches": []
+  }
+}
+

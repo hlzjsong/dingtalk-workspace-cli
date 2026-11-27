@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable view update visible-fields --base-id base-id-smoke --field-ids field-ids-smoke --table-id table-id-smoke --view-id view-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] baseId must contain only letters and digits (code: INVALID_BASE_ID)"
+  }
+}

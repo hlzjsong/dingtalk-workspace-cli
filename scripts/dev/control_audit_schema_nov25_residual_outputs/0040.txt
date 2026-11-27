@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +replace-batch --id 1 --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "至少需要一条替换规则"
+  }
+}

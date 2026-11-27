@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +chat-invite-url
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "execution_started": false,
+    "message": "必须指定群名或 openConversationId",
+    "origin": "client",
+    "reason": "missing_target",
+    "stage": "request_validation"
+  }
+}

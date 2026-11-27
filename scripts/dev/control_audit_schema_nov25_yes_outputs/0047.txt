@@ -1,0 +1,52 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-upsert --base-id base-id-smoke --records [{"cells":{"fld1":"value"}}] --table-id table-id-smoke --yes
+
+
+{
+  "error": {
+    "category": "api",
+    "cause": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"INVALID_BASE_ID\",\"details\":{},\"message\":\"baseId must contain only letters and digits\",\"retryable\":false,\"traceId\":null,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to upsert records: create failed: baseId must contain only letters and digits\"}",
+    "code": 1,
+    "details": {
+      "result": {
+        "contractVersion": "aitable.composite.v1",
+        "operation": "record_upsert",
+        "status": "failed",
+        "executed": true,
+        "retryable": false,
+        "requestedCount": 1,
+        "failedCount": 1,
+        "plan": [
+          {
+            "index": 1,
+            "name": "write record batch",
+            "tool": "record_upsert",
+            "status": "planned",
+            "count": 1
+          }
+        ],
+        "completedSteps": [
+          {
+            "index": 1,
+            "name": "write record batch",
+            "tool": "record_upsert",
+            "status": "failed",
+            "count": 1,
+            "error": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"INVALID_BASE_ID\",\"details\":{},\"message\":\"baseId must contain only letters and digits\",\"retryable\":false,\"traceId\":null,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to upsert records: create failed: baseId must contain only letters and digits\"}"
+          }
+        ],
+        "checkpoint": {
+          "batchSize": 100,
+          "nextOffset": 0
+        }
+      }
+    },
+    "execution_started": true,
+    "hint": "inspect error.details.result before retrying; unknown means the remote effect could not be proven",
+    "message": "AI Table composite record_upsert ended with status failed",
+    "operation": "aitable.record_upsert",
+    "origin": "mcp",
+    "reason": "aitable_composite_failed",
+    "retryable": false,
+    "stage": "composite_execution"
+  }
+}

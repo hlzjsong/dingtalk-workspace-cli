@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable chart update --base-id base-id-smoke --chart-id chart-id-smoke --config {} --dashboard-id dashboard-id-smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--config must be a non-empty JSON object"
+  }
+}

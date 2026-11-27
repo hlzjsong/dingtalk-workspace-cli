@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws ding +recall-personal --id 1
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "confirmation_required",
+    "exit_code": 3,
+    "message": "dws ding +recall-personal 需要用户确认，当前环境无法交互；加 --dry-run 预览，或确认后加 --yes 执行",
+    "hint": "非交互环境（agent/CI）必须显式传入 --yes，不能依赖 stdin 提示",
+    "actions": [
+      "确认目标与变更影响",
+      "以相同参数追加 --yes 执行"
+    ]
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +import-file
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "首次导入必须同时提供 --base-id 和 --file；续等使用 --resume-import-id"
+  }
+}

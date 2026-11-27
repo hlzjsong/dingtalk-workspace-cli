@@ -1,0 +1,7 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance adjustment get --adjustment-id 1
+
+{
+  "success": true,
+  "有效期类型": "工作日"
+}
+

@@ -1,0 +1,23 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws agoal +report-statistics-list
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "ERROR",
+    "message": "business error: success=false",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "retryable": true,
+    "trace_id": "213d1ca017955284954594928e0762",
+    "operation": "tools/call",
+    "server_key": "agoal",
+    "technical_detail": "IPaaS 调用失败: Failed to invoke the method $invoke in the service org.apache.dubbo.rpc.service.GenericService. No provider available for the service HSF/com.dingtalk.goal.eco.open.api.agoal.ReportTemplateOpenApiService:1.0.0 from registry 127.0.0.1:3181 on the consumer 33.49.37.10 using the dubbo version 3.1.18-ALI. Please check if the providers have been started and registered. ",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

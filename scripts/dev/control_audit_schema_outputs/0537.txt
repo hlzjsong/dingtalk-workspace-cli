@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat conversation-info
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--conversation-id, --user or --open-dingtalk-id is required"
+  }
+}

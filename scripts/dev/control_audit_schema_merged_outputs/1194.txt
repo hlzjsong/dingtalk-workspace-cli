@@ -1,0 +1,127 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +list-mine
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": false,
+    "count": 10,
+    "minutes": [
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1795520871000,
+        "status": 4,
+        "taskUuid": "7632756964353436383634333333343034345f3734373232353033365f35",
+        "title": "与奕皓的语音通话_1124",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353436383634333333343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1795505380000,
+        "status": 4,
+        "taskUuid": "7632756964353436333337313338343034345f3734373232353033365f35",
+        "title": "与无岳的语音通话_1124",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353436333337313338343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1795171928000,
+        "status": 4,
+        "taskUuid": "7632756964353431363737373035343034345f3734373232353033365f35",
+        "title": "与须莫🥥的语音通话_1120",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353431363737373035343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1794814796000,
+        "status": 4,
+        "taskUuid": "7632756964353333363336333239343034345f3734373232353033365f35",
+        "title": "与睿集的语音通话_1116",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353333363336333239343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1794566700000,
+        "status": 4,
+        "taskUuid": "7632756964353330393038363631343034345f3734373232353033365f35",
+        "title": "与赵小磊的语音通话_1113",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353330393038363631343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1794467090000,
+        "status": 4,
+        "taskUuid": "7632756964353238333732323234343034345f3734373232353033365f35",
+        "title": "与睿集的语音通话_1112",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353238333732323234343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1794303410000,
+        "status": 4,
+        "taskUuid": "7632756964353235313331313238343034345f3734373232353033365f35",
+        "title": "与王嘉铭的语音通话_1110",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353235313331313238343034345f3734373232353033365f35"
+      },
+      {
+        "endTime": 1793947460000,
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "orgName": "钉钉",
+        "startTime": 1793946819000,
+        "status": 2,
+        "taskUuid": "76327569643531393430313237365f3734373232353033365f39",
+        "title": "登录授权问题_1106",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/76327569643531393430313237365f3734373232353033365f39"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "orgName": "钉钉",
+        "startTime": 1793844105000,
+        "status": 4,
+        "taskUuid": "7632756964353136383639343038343034345f3734373232353033365f35",
+        "title": "2026-11-05 10:01 录音",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353136383639343038343034345f3734373232353033365f35"
+      },
+      {
+        "flashUserInfo": {
+          "name": "木翎（主用钉）"
+        },
+        "startTime": 1793781331000,
+        "status": 4,
+        "taskUuid": "7632756964353135373737373736343034345f3734373232353033365f35",
+        "title": "与半圭的语音通话_1104",
+        "url": "https://pre-shanji.dingtalk.com/app/transcribes/7632756964353135373737373736343034345f3734373232353033365f35"
+      }
+    ],
+    "pages": 1,
+    "scope": "mine"
+  },
+  "meta": {
+    "count": 10,
+    "pagination": {
+      "endpoint_exhausted": false,
+      "pages": 1,
+      "items": 10,
+      "next_token": "315f395f305f305f305f30"
+    }
+  }
+}
+

@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa +search-forms --query query-smoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 0,
+    "forms": []
+  },
+  "meta": {
+    "count": 0
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance schedule import --groupId groupId-smoke --scheduleVOS []
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--scheduleVOS must contain at least one schedule entry"
+  }
+}

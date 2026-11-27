@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev connect status
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "需要 --robot-client-id 或 --unified-app-id 以定位守护进程"
+  }
+}

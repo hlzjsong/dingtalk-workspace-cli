@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable entity search --entity-type app --keyword keyword-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_entity_reference",
+    "exit_code": 3,
+    "message": "entity-type 必须是 PERSON、DEPARTMENT 或 GROUP",
+    "execution_started": false
+  }
+}
+

@@ -1,0 +1,113 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance group search
+
+{
+  "code": "0",
+  "message": "success",
+  "result": {
+    "items": [
+      {
+        "addressList": [
+          "阿里巴巴西溪园区C区"
+        ],
+        "classIds": [
+          1062900019
+        ],
+        "cycleDays": null,
+        "defaultClassId": 1062900019,
+        "deptNameList": [],
+        "disableCheckWhenRest": false,
+        "disableCheckWithoutSchedule": false,
+        "enableCameraCheck": false,
+        "enableEmpSelectClass": true,
+        "enableFaceCheck": false,
+        "enableScheduleAutoMatch": false,
+        "freeCheckDayStartMinOffset": 300,
+        "id": 1145845276,
+        "machineList": [],
+        "managerList": [],
+        "memberCount": 2,
+        "name": "ly赤水教育中心",
+        "owner": "456020602493918764",
+        "selectedShiftVOList": [
+          {
+            "id": 1062900019,
+            "name": "A",
+            "owner": "456020602493918764",
+            "ownerList": [],
+            "sections": [
+              {
+                "punches": [
+                  {
+                    "absenteeismLateMinutes": -1,
+                    "across": 0,
+                    "beginMin": 1,
+                    "checkTime": 3600000,
+                    "checkType": "OnDuty",
+                    "endMin": 15,
+                    "flexMinutes": [
+                      0,
+                      15
+                    ],
+                    "freeCheck": false,
+                    "lateBackSetting": {},
+                    "seriousLateMinutes": -1
+                  },
+                  {
+                    "absenteeismLateMinutes": -1,
+                    "across": 0,
+                    "beginMin": 1,
+                    "checkTime": 36000000,
+                    "checkType": "OffDuty",
+                    "endMin": 25,
+                    "flexMinutes": [
+                      15,
+                      0
+                    ],
+                    "freeCheck": false,
+                    "lateBackSetting": {},
+                    "seriousLateMinutes": -1
+                  }
+                ],
+                "rests": [],
+                "workTimeMinutes": null
+              }
+            ],
+            "shiftSetting": {
+              "attendDays": null,
+              "demandWorkTimeMinutes": 0,
+              "enableOutsideLateBack": false,
+              "enableRestLateBack": null,
+              "isFlexible": true,
+              "permitLateEarlyMode": "ALL_CHECK_POINT",
+              "shiftId": 1062900019,
+              "shiftType": null,
+              "workTimeMinutes": 540
+            }
+          }
+        ],
+        "timeZone": null,
+        "type": "FIXED",
+        "wifi": [],
+        "workDayList": [
+          0,
+          1062900019,
+          1062900019,
+          1062900019,
+          1062900019,
+          1062900019,
+          0
+        ],
+        "workdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "totalCount": 1
+  },
+  "success": true
+}
+

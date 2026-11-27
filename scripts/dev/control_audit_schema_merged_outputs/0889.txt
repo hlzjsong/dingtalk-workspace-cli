@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag connect stop --agent-uuid agent-uuid-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "internal",
+    "exit_code": 5,
+    "message": "agent-uuid 必须对应唯一的本地员工绑定"
+  }
+}
+

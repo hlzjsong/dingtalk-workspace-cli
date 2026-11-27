@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +check-companion-schedules --approve-type 1 --duration-unit DAY --ends value1,value2 --starts value1,value2
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_parameters",
+    "exit_code": 3,
+    "message": "--starts 第 1 项 日期格式错误，应为 YYYY-MM-DD 或 yyyy-MM-dd HH:mm:ss"
+  }
+}
+

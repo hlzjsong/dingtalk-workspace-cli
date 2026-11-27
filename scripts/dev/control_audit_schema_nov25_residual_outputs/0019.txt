@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat crypto decrypt --yes --text mock-test
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "msgcrypto: decrypt failed: safechat: C library error -20206: decryptData: message content format error (missing ||separators)"
+  }
+}

@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +room-search --room-name SchemaSmoke
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 0,
+    "rooms": []
+  }
+}
+

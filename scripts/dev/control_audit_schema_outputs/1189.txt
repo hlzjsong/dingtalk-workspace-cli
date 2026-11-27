@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes +detail
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "taskUuid 数量必须为 1..50"
+  }
+}

@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws hrbrain +search-employees
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "exit_code": 3,
+    "message": "请至少指定 --keyword、--dept-name、--position-name、--job-level、--pool-code 之一"
+  }
+}
+

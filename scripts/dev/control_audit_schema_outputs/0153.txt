@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable app page list --base-id base-id-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"BASE_NOT_FOUND\",\"details\":{\"baseId\":\"base-id-smoke\"},\"message\":\"baseId does not identify an accessible Base\",\"retryable\":false,\"traceId\":\"212b872a17955270821896538e0979\",\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to list App Pages\"}"
+  }
+}
+

@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws oa approval image upload --file /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe.png --yes
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "bizType": "approval_image",
+    "compressed": false,
+    "file": "/Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe.png",
+    "imageType": "png",
+    "mediaIdV2": "$iwELAqNwbmcDAQQBBQEGsD3D4v0s5kdxCtYQl_v7qgAHAAgACaxtY3BfYXBwcm92YWwKAAsA",
+    "size": 70
+  }
+}
+

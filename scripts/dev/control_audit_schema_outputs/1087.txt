@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event consume
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "event_key is required unless --subscribe-id is provided",
+    "code": 3,
+    "message": "event consume --as user: event_key is required unless --subscribe-id is provided",
+    "operation": "event.consume.personal.subscribe",
+    "reason": "personal_subscription_invalid",
+    "retryable": false
+  }
+}

@@ -1,0 +1,36 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar book list
+
+{
+  "result": [
+    {
+      "calendarId": "primary",
+      "description": null,
+      "privilege": "owner",
+      "summary": "我的日历（钉钉）",
+      "type": "primary"
+    },
+    {
+      "calendarId": "NzQ3MjI1MDM2QHVzZXJzLmRpbmd0YWxrLmNvbXxnMzg5MzA0XzE3NzA4ODg0MjU3ODg",
+      "description": "2026阿里巴巴公益榜年度颁奖晚会",
+      "privilege": "reader",
+      "summary": "2026阿里巴巴公益榜颁奖直播",
+      "type": "subscribed"
+    },
+    {
+      "calendarId": "NzQ3MjI1MDM2QHVzZXJzLmRpbmd0YWxrLmNvbXxnNDMyMDg2XzE3MjgzNzEwODY1Njg",
+      "description": "",
+      "privilege": "reader",
+      "summary": "K12运营日历",
+      "type": "subscribed"
+    },
+    {
+      "calendarId": "NzQ3MjI1MDM2QHVzZXJzLmRpbmd0YWxrLmNvbXxnMzEzNDg0NTMwXzE3MDg0MDg1NDA1MzI",
+      "description": "在钉钉用AI玩转春季开学季，\n一键订阅👉🏻这份开学日历，元气满满新学期。",
+      "privilege": "reader",
+      "summary": "用AI玩转开学季 元气满满新学期",
+      "type": "subscribed"
+    }
+  ],
+  "success": true
+}
+

@@ -1,0 +1,22 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dev mcp tool create-hsf --description 192.0.2.10 --hsf-info {} --input-mappings [] --name lookup_mock --output-mappings [] --title SchemaSmoke --tool-inputs [] --tool-outputs [] --mcp-id 123 --yes
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "business_error",
+    "exit_code": 1,
+    "upstream_code": "TOOL_NOT_FOUND",
+    "message": "business error: success=false",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "trace_id": "212b872a17955874350192217e09be",
+    "operation": "tools/call",
+    "server_key": "mcpdev",
+    "technical_detail": "TOOL_NOT_FOUND - 未找到指定工具",
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ]
+  }
+}
+

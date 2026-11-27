@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws wiki space search
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "flag --query is required"
+  }
+}

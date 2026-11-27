@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet batch-update --node https://example.com --operations [{"toolName":"range clear","input":{"sheet-id":"Sheet1","range":"A1:B2","type":"content"}}]
+
+
+{
+  "error": {
+    "actions": [
+      "确认文档、子操作及影响范围",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认文档、子操作及影响范围；用户明确同意后以相同参数追加 --yes",
+    "message": "批量更新可能删除工作表内容或结构；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

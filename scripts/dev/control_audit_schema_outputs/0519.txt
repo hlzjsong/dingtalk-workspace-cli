@@ -1,0 +1,315 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +unread-chats
+
+{
+  "conversations": [
+    {
+      "conversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+      "name": "开放平台稳定性告警群"
+    },
+    {
+      "conversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+      "name": "开发者体验-运产研"
+    },
+    {
+      "conversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+      "name": "集团dws 对接"
+    },
+    {
+      "conversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g=",
+      "name": "邮箱助手"
+    },
+    {
+      "conversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+      "name": "千问办公｜钉钉同学专属内测群"
+    },
+    {
+      "conversationId": "cidgc2QGYnsCSnwvs0Xo2GMOw==",
+      "name": "技术中心全员群"
+    },
+    {
+      "conversationId": "cidoB1qRQSpiMFCBOIBg95lUA==",
+      "name": "DWS发布&CR直通车"
+    },
+    {
+      "conversationId": "cidNxhP6EtnqigJ8KZ9YD56wg==",
+      "name": "开放平台客户反馈统一沟通群（开发者）"
+    },
+    {
+      "conversationId": "cidzXINni3v82b8nqaBNww7Dw==",
+      "name": "组织关系值班播报群-全员禁言-直接单聊"
+    },
+    {
+      "conversationId": "cidsu0+aq1hohqru9ikTT/s5/ML5zzQGOkDHSQfIeaPP4g=",
+      "name": "钉钉小秘书"
+    },
+    {
+      "conversationId": "cid1N3HSM5Ew3k0HZR7VWRaLQ==",
+      "name": "集团版dws用户答疑"
+    },
+    {
+      "conversationId": "cidIbiBZy+2B+UojwRoj5+P3A==",
+      "name": "钉钉配置人员群"
+    },
+    {
+      "conversationId": "cidkmafplvOsqJpRqrcywWAFQ==",
+      "name": "Claude Code&&Codex经验交流分享"
+    },
+    {
+      "conversationId": "cidQut/l8hPG8mqsLdccskiSg==",
+      "name": "小钉千人内测群"
+    },
+    {
+      "conversationId": "cidOFIi2JwugA27VMDo7caEAA==",
+      "name": "阿里招聘红娘群"
+    },
+    {
+      "conversationId": "cidFHd3HKO6IM0GiB2PWixOMA==",
+      "name": "千问办公 2.0 集团内体验反馈"
+    },
+    {
+      "conversationId": "cidDwKqBEgkvonJHNuMiMOgGQ==",
+      "name": "AI 提效俱乐部 6 群"
+    },
+    {
+      "conversationId": "cid5k/7aNOgfAmPkoqlAs8h9A==",
+      "name": "”入群先看群公告-按官方方案解决最快”-白盒stc扫描"
+    },
+    {
+      "conversationId": "cidyEemPgvfHPqMSjyQj79e5g==",
+      "name": "蔚澜测试"
+    },
+    {
+      "conversationId": "cidVltEFGFytW5WZXUwT22o1g==",
+      "name": "QWAPP（原工作台）集团内天使用户共创群"
+    },
+    {
+      "conversationId": "ciduhzQrhh5415xIOT3pvbyLA==",
+      "name": "胜利测试幼儿园"
+    },
+    {
+      "conversationId": "cidQ42PK5Dvcar1cK9jCnWN7w==",
+      "name": "【重要】钉钉故障处理官方群"
+    },
+    {
+      "conversationId": "cidkM6LA5a6oCH90NeRt4C9eA==",
+      "name": "行业化-基础消防群"
+    },
+    {
+      "conversationId": "cidc9kw1GklSj4KW9ND6B97zQ==",
+      "name": "【千问灯塔1期】满帮Qwenwork项目推进群 | VPC旗舰版"
+    },
+    {
+      "conversationId": "cidASTBw3GysS0NuDraBMx8DA==",
+      "name": "蚂蚁版dws【蚂蚁钉钉团队协作群】"
+    },
+    {
+      "conversationId": "cide/qGiqXA8c1gtgmQ6QobCw==",
+      "name": "【阿里控股集团】集团内云通信业务服务"
+    },
+    {
+      "conversationId": "cidSTs1u1ekgsDuJAYX6o42Yg==",
+      "name": "数字化教师互助群"
+    },
+    {
+      "conversationId": "cid/g5iLeRCeNH9H6tEzwsMwg==",
+      "name": "dws蚂蚁钉登录沟通群"
+    },
+    {
+      "conversationId": "cidmZheJUrXyyE9RBXjUzGEaA==",
+      "name": "HSF交流群"
+    },
+    {
+      "conversationId": "cida7zuhhZI8hi3AxULLFfSaQ==",
+      "name": "工作通知:fzfz0915"
+    },
+    {
+      "conversationId": "cidt0pdhshcAeIDGZgYWtzD9A==",
+      "name": "itrace用户交流③群（啄木鸟）"
+    },
+    {
+      "conversationId": "cidoTGEfEsnRtsvDQgJxVDmyQ==",
+      "name": "CI BOT"
+    },
+    {
+      "conversationId": "cidTMwutpwpAD8b6UQVZY4HUA==",
+      "name": "Sentinel&Switch答疑群(看群公告)"
+    },
+    {
+      "conversationId": "cid0chbHue+4LwxSN1fYx+oyw==",
+      "name": "数字人QoderWake云部署答疑群"
+    },
+    {
+      "conversationId": "cidRdsxCnAbwImdz97SeLYtXg==",
+      "name": "胜利小学-钉钉AI作业速改机测试群"
+    },
+    {
+      "conversationId": "cidxusswuTK8vjgOZNSmXfSBw==",
+      "name": "365会员开发群"
+    },
+    {
+      "conversationId": "cid6yEWEYxPbFKD1sGUE6gkow==",
+      "name": "测试自建家校群"
+    },
+    {
+      "conversationId": "cidO3sOORJlqg3+6oTk5X1aPpSUXWtdwTzaaw+9686zePE=",
+      "name": "哈哈测试"
+    },
+    {
+      "conversationId": "cidBq9KxQhaMcHRVebq2W7f/A==",
+      "name": "工作通知:五年级1班(打卡测试)"
+    },
+    {
+      "conversationId": "cidfyaDeLmLqP0hhQqoitv19A==",
+      "name": "【加精】教育钉技术-早值班"
+    },
+    {
+      "conversationId": "cidVEiCTGCrR0tNUGK7DX9ARA==",
+      "name": "工作台内部答疑群"
+    },
+    {
+      "conversationId": "cide6VDrEottZAk4tQOnYzKVdWxbCE8pPvPrrFPT8x45ZQ=",
+      "name": "铁算"
+    },
+    {
+      "conversationId": "cidaFfGxTS51gBjhpN0AJ86mA==",
+      "name": "易木宏达-爱普生-钉钉批改机试用"
+    },
+    {
+      "conversationId": "cidhIx+sn+jxvmvIknjuRfmqA==",
+      "name": "六年级1班(打卡的测试)"
+    },
+    {
+      "conversationId": "cidDrxAKXC2OWqkqbEbmKfBiw==",
+      "name": "颜虎"
+    },
+    {
+      "conversationId": "cidJw8B+2BQ2cyQrk+PUdMeBQ==",
+      "name": "Dapr 服务群"
+    },
+    {
+      "conversationId": "cid85nfRhwAZ5xe1JNizZe3mDG+9K4vffeMjIiENcCKPv4=",
+      "name": "大乐乐🎊"
+    },
+    {
+      "conversationId": "cidHrdW+wy3IyuZ7VyPxUIjIQ==",
+      "name": "教育钉名师专项服务"
+    },
+    {
+      "conversationId": "cidcBK7arxUqvemq7XnCeFY1g==",
+      "name": "[会议群]集团 DWS 企业自定义事件对接"
+    },
+    {
+      "conversationId": "cidTxbTCb5OUXvlX3OfUYlasg==",
+      "name": "宜搭接入 DWS"
+    },
+    {
+      "conversationId": "cidNzkKN0aGKzDrIk/v3gZi4A==",
+      "name": "新述AI 口语 X 钉钉教育合作对接群"
+    },
+    {
+      "conversationId": "cidR5w2TabbRVF4ub7UqGABkg==",
+      "name": "胜利教育局"
+    },
+    {
+      "conversationId": "cidHR4aGXQFwepnlrEytdCNlA==",
+      "name": "打卡班级圈预警"
+    },
+    {
+      "conversationId": "cidguJJkIO3Ilu44C4etinSHw==",
+      "name": "钉钉互动卡片Beta"
+    },
+    {
+      "conversationId": "cidPMFWrcSyRt9sobGYEDlwZQ==",
+      "name": "Task应用监控报警群"
+    },
+    {
+      "conversationId": "cidsNnH0gZKQaMY1rKhd++IHg==",
+      "name": "追求卓越（技术大群）"
+    },
+    {
+      "conversationId": "cidoJPc+sU8R+yZEkK5/OpqkA==",
+      "name": "电商千问 AI 表格 结合 沟通"
+    },
+    {
+      "conversationId": "cida7T4A+GnOyFzlXnu/LbT+Q==",
+      "name": "【安全】教育欺诈统一作战群"
+    },
+    {
+      "conversationId": "cidwjr+NS3fm0VrBXTaiZPXog==",
+      "name": "工作通知:胜利测试幼儿园"
+    },
+    {
+      "conversationId": "cid2KUWHVzyq1jcl1fvTIdeUg==",
+      "name": "千问 DWS发版机制"
+    },
+    {
+      "conversationId": "cidPiirlaXenr9W01bDt6JvBw==",
+      "name": "钉钉MaaS网关答疑"
+    },
+    {
+      "conversationId": "cidhWDzjiyO+C5SmTUtZJCD8Q==",
+      "name": "21天AI充电计划第三期-1群"
+    },
+    {
+      "conversationId": "cidV0m7nB+D33ocDAZH+7VT/Q==",
+      "name": "工作通知:钉钉合作伙伴"
+    },
+    {
+      "conversationId": "cidh1ZOjHxdZ9Byt1tbax011Q==",
+      "name": "四年级1班的师生群"
+    },
+    {
+      "conversationId": "cid4/pC5eqN4Yq0takIElseHg==",
+      "name": "工作通知:▇▇▇▇胜利测试教育局▇▇▇▇"
+    },
+    {
+      "conversationId": "cidDiJKImKRO1/RUWL5zfk37xps9Thox1KouAzE8RiyaBs=",
+      "name": "马龙预发环境"
+    },
+    {
+      "conversationId": "cidBFvb+u05giT58u5NK27F+g==",
+      "name": "三年级11班"
+    },
+    {
+      "conversationId": "cidUYkCg8gogOHdIfS+W57dRQ==",
+      "name": "集团版本DWS专项治理（与官方业务技能冲突问题）"
+    },
+    {
+      "conversationId": "cid4lsHyLk0JuTuiJX6vZM6HQ==",
+      "name": "OEM作文批改沟通群"
+    },
+    {
+      "conversationId": "cidbZh4JaftIVy9AiKTpkDJ6A==",
+      "name": "三年6班（批改专项）"
+    },
+    {
+      "conversationId": "cidvEDhuHBe7P6x3vT47XJFHA==",
+      "name": "1️⃣澳门银行✖️内购派"
+    },
+    {
+      "conversationId": "cidkgqCl1DuP2yG3HqgYw+xBA==",
+      "name": "hugozhu,宋晶晶,汀葻"
+    },
+    {
+      "conversationId": "cidfVqYIifdwruppA88jnMYpQ==",
+      "name": "工作通知:家校测试"
+    },
+    {
+      "conversationId": "cidGN8k+8vM8wsnq1TvWb3wog==",
+      "name": "V4内部验收群"
+    },
+    {
+      "conversationId": "cidffIJPhQwe3qJJbaPHSL0lA==",
+      "name": "normandy弹性技术支持群"
+    },
+    {
+      "conversationId": "cidZROKq8mOdSG20f+M2Q2B0Q==",
+      "name": "学科网-钉钉教育合作对接"
+    },
+    {
+      "conversationId": "cidj5okwGE+9BxLp1ig4ZzuaQ==",
+      "name": "工作通知:测试自建家校群"
+    }
+  ]
+}
+

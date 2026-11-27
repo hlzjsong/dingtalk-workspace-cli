@@ -1,0 +1,102 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aicard explain copyText
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "allowedCallers": "rendererOnly",
+    "args": [
+      {
+        "accepts": [
+          "binding",
+          "function"
+        ],
+        "description": "",
+        "name": "text",
+        "required": true,
+        "shape": {
+          "anyOf": [
+            {
+              "maxLength": 65536,
+              "type": "string"
+            },
+            {
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "description": "Data model path; relative paths can be used within the template, and ~ can only be written as ~0 or ~1. Evaluation context, path normalization, and target existence are checked at runtime.",
+                  "pattern": "^(?:[^~]|~[01])*$",
+                  "type": "string"
+                }
+              },
+              "ref": "DataBinding",
+              "required": [
+                "path"
+              ],
+              "type": "object"
+            },
+            {
+              "lookup": "explain <function name>",
+              "ref": "FunctionCall",
+              "source": "catalog-functions-host-actions.json#/functions/copyText/properties/args/properties/text/anyOf/2"
+            }
+          ]
+        },
+        "type": "object|string"
+      }
+    ],
+    "argsClosed": true,
+    "description": "Copies text.",
+    "example": {
+      "args": {
+        "text": "REPLACE_TEXT"
+      },
+      "call": "copyText",
+      "catalogId": "urn:dingtalk:a2ui:host:v1"
+    },
+    "hostAction": true,
+    "kind": "function",
+    "name": "copyText",
+    "notes": [],
+    "resultSchema": {
+      "oneOf": [
+        {
+          "additionalProperties": false,
+          "properties": {
+            "data": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "status": {
+              "const": "success"
+            }
+          },
+          "required": [
+            "status",
+            "data"
+          ],
+          "type": "object"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "status": {
+              "const": "failed"
+            }
+          },
+          "required": [
+            "status"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "returnType": "void",
+    "shard": "catalog-functions-host-actions.json",
+    "tier": "Host actions",
+    "usage": "action.functionCall"
+  }
+}
+

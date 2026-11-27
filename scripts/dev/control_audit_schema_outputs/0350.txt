@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance record get --date 2026-07-09 --user user-smoke
+
+{
+  "code": "0",
+  "message": "success",
+  "result": {
+    "approveList": [],
+    "isHasSchedule": true,
+    "isRest": false,
+    "isUnSigned": false,
+    "recordList": [],
+    "workOvertime": "0",
+    "workTimeDesc": "0小时"
+  },
+  "success": true
+}
+

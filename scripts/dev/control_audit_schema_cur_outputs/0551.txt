@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group list-join-validations
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "friendlyHint": "",
+    "hasMore": true,
+    "nextCursor": 1785735367520,
+    "records": [],
+    "retryable": false
+  },
+  "success": true
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet range sort --node https://example.com --range A1:B2 --sheet-id sheet-id-smoke --sort-keys []
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "sort-keys 不能为空数组"
+  }
+}

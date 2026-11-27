@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact org invite-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "result": {
+      "values": []
+    },
+    "success": true
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

@@ -1,0 +1,66 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws calendar +agenda
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "complete": true,
+    "count": 3,
+    "events": [
+      {
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T09:45:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "eventId": "cGlDTWd2Z0JlZ3g3WStXZDJ4ZTMyZz09_1795483800000",
+        "location": "浩军位置",
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T09:30:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "confirmed",
+        "summary": "开发者体验周一早会"
+      },
+      {
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T10:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "eventId": "M3B1cU5odzV4SXErVDNiMzhLMzRjQT09_1795484700000",
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T09:45:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "cancelled",
+        "summary": "校战役-早会"
+      },
+      {
+        "end": {
+          "date": null,
+          "dateTime": "2026-11-24T21:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "eventId": "TjRmS1dZQTNqTXZsek9FWGVyMDN0QT09",
+        "location": "D1-1505",
+        "start": {
+          "date": null,
+          "dateTime": "2026-11-24T19:00:00+08:00",
+          "timeZone": "Asia/Shanghai"
+        },
+        "status": "confirmed",
+        "summary": "AI工程之夜 11期"
+      }
+    ]
+  },
+  "meta": {
+    "count": 3,
+    "pagination": {
+      "endpoint_exhausted": true
+    }
+  }
+}
+

@@ -1,0 +1,21 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact org invite-info
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "business error: success=false",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "TOOL_NOT_FOUND",
+    "server_key": "contact",
+    "technical_detail": "TOOL_NOT_FOUND - 未找到指定工具",
+    "trace_id": "213d1ca017955867166941749e06ff"
+  }
+}

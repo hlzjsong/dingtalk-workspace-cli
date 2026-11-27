@@ -1,0 +1,7 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event +listen-im
+
+[event] ready event_key=user_im_message_receive_at bus_pid=66004 subscribe_id=subId-37f2929626734d359aeed2e1509fa6a5
+[event] bus source=inferred state=connecting idle_timeout=300s
+[event] transport {"observed":true,"state":"connecting","source":"inferred","reconnect_count":0}
+source state: connected (source=inferred, attempt=0)
+[event] transport {"observed":true,"state":"connected","source":"inferred","reconnect_count":0}

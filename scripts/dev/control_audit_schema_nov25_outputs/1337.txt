@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet delete-dropdown --node https://example.com --range A1:B2 --sheet-id sheet-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "确认工作表和单元格范围",
+      "获得用户确认后使用 --yes 执行"
+    ],
+    "category": "validation",
+    "code": 3,
+    "hint": "先确认工作表和单元格范围；用户明确同意后以相同参数追加 --yes",
+    "message": "删除下拉列表可能删除工作表内容或结构；获得用户确认后加 --yes 执行",
+    "reason": "confirmation_required"
+  }
+}

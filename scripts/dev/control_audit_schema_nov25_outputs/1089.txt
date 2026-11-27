@@ -1,0 +1,75 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event schema user_im_message_receive_at
+
+{
+  "event_key": "user_im_message_receive_at",
+  "display_name": "@我的消息",
+  "description": "当前用户被 @ 的消息",
+  "category": "im",
+  "rule_type": "at",
+  "required_params": [],
+  "jq_root_path": ".data | fromjson",
+  "schema": {
+    "properties": {
+      "data": {
+        "content_media_type": "application/json",
+        "description": "服务端业务 payload JSON 字符串",
+        "type": "string"
+      },
+      "event_born_time": {
+        "type": "integer"
+      },
+      "event_corp_id": {
+        "type": "string"
+      },
+      "event_id": {
+        "description": "transport 事件 ID",
+        "type": "string"
+      },
+      "event_scope": {
+        "type": "string"
+      },
+      "event_type": {
+        "description": "事件类型",
+        "enum": [
+          "user_im_message_receive_at"
+        ],
+        "type": "string"
+      },
+      "event_unified_app_id": {
+        "type": "string"
+      },
+      "headers": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "description": "Stream transport headers",
+        "type": "object"
+      },
+      "received_at_unix_ms": {
+        "type": "integer"
+      },
+      "rule_type": {
+        "type": "string"
+      },
+      "seq": {
+        "type": "integer"
+      },
+      "source_id": {
+        "type": "string"
+      },
+      "subscribe_id": {
+        "description": "个人事件订阅 ID",
+        "type": "string"
+      },
+      "type": {
+        "description": "transport frame 类型",
+        "enum": [
+          "event"
+        ],
+        "type": "string"
+      }
+    },
+    "type": "object"
+  }
+}
+

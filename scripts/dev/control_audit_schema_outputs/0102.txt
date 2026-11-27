@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +resolve-base --name SchemaSmoke
+
+{
+  "baseId": "NZQYprEoWoQeZwDjFXg02Xa7J1waOeDk",
+  "matchType": "exact",
+  "name": "SchemaSmoke",
+  "resolved": true,
+  "status": "resolved"
+}
+

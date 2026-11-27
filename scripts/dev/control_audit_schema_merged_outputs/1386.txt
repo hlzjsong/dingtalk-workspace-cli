@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws sheet range update --node node-smoke --range A1:B2 --sheet-id sheet-id-smoke --values []
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "cells is required and must be non-empty",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "paramError",
+    "server_key": "sheet"
+  }
+}

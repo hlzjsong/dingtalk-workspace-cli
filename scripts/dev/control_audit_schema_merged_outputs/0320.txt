@@ -1,0 +1,17 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +search-group
+
+{
+  "complete": true,
+  "count": 1,
+  "groups": [
+    {
+      "groupId": 1059940020,
+      "name": "胜利测试幼儿园",
+      "type": "FIXED"
+    }
+  ],
+  "limit": 20,
+  "page": 1,
+  "totalCount": 1
+}
+

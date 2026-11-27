@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact ext-field update --client-display client-display-smoke --code code-smoke --is-search is-search-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--client-display 必须是 boolean: strconv.ParseBool: parsing \"client-display-smoke\": invalid syntax"
+  }
+}

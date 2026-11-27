@@ -1,0 +1,16 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance +search-adjustment-rule
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "subtype": "pagination_count_mismatch",
+    "exit_code": 1,
+    "message": "totalPage=0 只允许第一页为空",
+    "operation": "attendance-wukong/get_adjustment_rule",
+    "origin": "mcp",
+    "stage": "response_validation"
+  }
+}
+

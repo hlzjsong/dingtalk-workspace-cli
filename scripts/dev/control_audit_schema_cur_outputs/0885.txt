@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag connect --agent-uuid agent-uuid-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "invalid_parameters",
+    "exit_code": 3,
+    "message": "无法选择受支持的数字员工 Agent，请指定 --channel（claudecode|codebuddy|codex|custom|dsh|gemini|opencode|pi|qoder|qoderwork|workbuddy）；只保存 Profile 请使用 dingtalk-tag manage login；OpenClaw/Hermes 暂未适配"
+  }
+}
+

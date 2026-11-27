@@ -1,0 +1,15 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable template search --query query-smoke
+
+{
+  "data": {
+    "hasMore": false,
+    "nextCursor": "10",
+    "templates": []
+  },
+  "error": {},
+  "meta": {},
+  "status": "success",
+  "success": true,
+  "summary": "Found 0 template(s) for query 'query-smoke'"
+}
+

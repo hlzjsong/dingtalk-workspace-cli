@@ -1,0 +1,18 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc template apply --template-id template-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "获取模版内容失败，请确认模版 ID 正确且模版未被删除。templateId: template-id-smoke",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "server_error_code": "internalError",
+    "server_key": "doc"
+  }
+}

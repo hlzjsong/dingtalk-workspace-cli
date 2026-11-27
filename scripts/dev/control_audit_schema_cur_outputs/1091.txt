@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws event stop
+
+
+{
+  "error": {
+    "category": "validation",
+    "cause": "event stop --as user: subscribe_id is required unless --all is set",
+    "code": 3,
+    "message": "event stop --as user: subscribe_id is required unless --all is set",
+    "reason": "invalid_parameters"
+  }
+}

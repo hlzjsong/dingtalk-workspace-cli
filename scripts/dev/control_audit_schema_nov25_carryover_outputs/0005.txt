@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group-mute-member --conversation-id conversation-id-smoke --group group-smoke --users 31083463261219126 --yes
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "--mute-time is required when muting (supported: 300000/3600000/86400000/604800000/2592000000)"
+  }
+}

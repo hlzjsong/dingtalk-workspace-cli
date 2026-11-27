@@ -1,0 +1,11 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message remove-emoji --emoji SchemaSmoke --message-id schema smoke --msg-id schema smoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "missing required flag: --conversation-id (or --group / --id / --chat / --open-conversation-id)\n  usage: dws chat message remove-emoji [flags]\n  example:\n  dws chat message remove-emoji --conversation-id <openConversationId> --message-id <openMsgId> --emoji \"赞\"\n  # 查询会话 ID: dws chat search --query \"群名\"",
+    "reason": "missing_required_flag"
+  }
+}

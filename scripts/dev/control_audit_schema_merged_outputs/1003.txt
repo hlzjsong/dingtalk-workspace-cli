@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws drive +create-shortcut --node node-smoke
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "api",
+    "exit_code": 1,
+    "upstream_code": "MCP_TOOL_ERROR",
+    "message": "[MCP_TOOL_ERROR] {\"errorCode\":\"invalidRequest.inputArgs.invalid\",\"errorMsg\":\"nodeId 格式不合法，非 URL 格式时 nodeId 须为 dentryUuid：32 位字母数字字符串（如 gpG2NdyVX3Bja20zCAM7eXZmWMwvDqPk）。收到：node-smoke（10 个字符）。\",\"success\":true}"
+  }
+}
+

@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance vacation update-type --leave-code leave-code-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 5,
+    "message": "至少需要指定一个更新字段：--name / --unit / --paid / --per-hours / --when-can-leave / --visibility-rules"
+  }
+}

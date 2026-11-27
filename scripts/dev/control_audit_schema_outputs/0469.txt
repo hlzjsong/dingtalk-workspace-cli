@@ -1,0 +1,416 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +conversation-list-top
+
+{
+  "complete": true,
+  "conversations": [
+    {
+      "conversationName": "开发者体验-运产研",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-07-27 11:19:44",
+        "extension": {
+          "newCSpaceIdIM": "29290252399"
+        },
+        "memberCount": 18,
+        "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+        "ownerNick": "浩军",
+        "singleChat": false,
+        "title": "开发者体验-运产研"
+      },
+      "lastMsgCreateAt": 1795527205520,
+      "notificationOff": 0,
+      "openConversationId": "cidl4+PcBnJCQ5d7TQ/e0koCg==",
+      "singleChat": false,
+      "unreadPoint": 2
+    },
+    {
+      "conversationName": "集团dws 对接",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2026-05-08 11:09:54",
+        "extension": {
+          "newCSpaceIdIM": "28812053067"
+        },
+        "memberCount": 155,
+        "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+        "ownerNick": "萧庆",
+        "singleChat": false,
+        "title": "集团dws 对接"
+      },
+      "lastMsgCreateAt": 1795527098535,
+      "notificationOff": 0,
+      "openConversationId": "ciddqUYFE9kzWJk21DpjE994w==",
+      "singleChat": false,
+      "unreadPoint": 3
+    },
+    {
+      "conversationName": "开放平台稳定性告警群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2025-07-14 11:11:09",
+        "extension": {
+          "newCSpaceIdIM": "26884819182"
+        },
+        "memberCount": 22,
+        "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+        "ownerNick": "启道",
+        "singleChat": false,
+        "title": "开放平台稳定性告警群"
+      },
+      "lastMsgCreateAt": 1795527019602,
+      "notificationOff": 0,
+      "openConversationId": "cidhB05o0E5RWY0PrdZH9tAKQ==",
+      "singleChat": false,
+      "unreadPoint": 11
+    },
+    {
+      "conversationName": "邮箱助手",
+      "conversationType": "direct",
+      "detail": {
+        "createAt": "2019-11-11 00:03:36",
+        "extension": {
+          "newCSpaceIdIM": "23134572974"
+        },
+        "memberCount": 2,
+        "openConversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g=",
+        "singleChat": true,
+        "title": "邮箱助手"
+      },
+      "lastMsgCreateAt": 1795527019157,
+      "notificationOff": 0,
+      "openConversationId": "cidP+AtxNfOkrfOtXpqjbEmqPML5zzQGOkDHSQfIeaPP4g=",
+      "singleChat": true,
+      "unreadPoint": 25
+    },
+    {
+      "conversationName": "千问办公｜钉钉同学专属内测群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-07-16 21:21:51",
+        "extension": {
+          "newCSpaceIdIM": "29233434908"
+        },
+        "memberCount": 729,
+        "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+        "ownerNick": "子澄",
+        "singleChat": false,
+        "title": "千问办公｜钉钉同学专属内测群"
+      },
+      "lastMsgCreateAt": 1795526442250,
+      "notificationOff": 1,
+      "openConversationId": "cidt7y3UeIKhPrVXwabEXtbQQ==",
+      "singleChat": false,
+      "unreadPoint": 501
+    },
+    {
+      "conversationName": "木翎（主用钉）",
+      "conversationType": "direct",
+      "detail": {
+        "createAt": "2020-06-30 09:54:16",
+        "extension": {
+          "newCSpaceIdIM": "23134571450"
+        },
+        "memberCount": 2,
+        "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+        "singleChat": true,
+        "title": "木翎（主用钉）"
+      },
+      "lastMsgCreateAt": 1795526159711,
+      "notificationOff": 0,
+      "openConversationId": "cidW3O7aQkR/NQ5K1bgDNB+yTG+9K4vffeMjIiENcCKPv4=",
+      "singleChat": true,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "宁德时代DWS",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2026-11-05 12:03:12",
+        "extension": {
+          "newCSpaceIdIM": "29940346949"
+        },
+        "memberCount": 9,
+        "openConversationId": "cid3BkZLcgiU3whcYBkGNDenA==",
+        "ownerNick": "锴澄",
+        "singleChat": false,
+        "title": "宁德时代DWS"
+      },
+      "lastMsgCreateAt": 1795090179390,
+      "notificationOff": 0,
+      "openConversationId": "cid3BkZLcgiU3whcYBkGNDenA==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "智能开放技术团队",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2020-03-11 19:52:16",
+        "extension": {
+          "newCSpaceIdIM": "2921771410"
+        },
+        "memberCount": 32,
+        "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+        "ownerNick": "大柚",
+        "singleChat": false,
+        "title": "智能开放技术团队"
+      },
+      "lastMsgCreateAt": 1795525559982,
+      "notificationOff": 0,
+      "openConversationId": "cidD0RyClYqA7ooHvFJ9iVimA==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "dws开源沟通群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-03-26 00:17:47",
+        "extension": {
+          "newCSpaceIdIM": "28554542770"
+        },
+        "memberCount": 4383,
+        "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ==",
+        "ownerNick": "奕皓",
+        "singleChat": false,
+        "title": "dws开源沟通群"
+      },
+      "lastMsgCreateAt": 1795521639657,
+      "notificationOff": 0,
+      "openConversationId": "cid/GYghgo2WrdzVj0UE+tVYQ==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "宁德DWS问题沟通",
+      "conversationType": "group",
+      "detail": {
+        "createAt": "2026-11-24 10:42:33",
+        "extension": {
+          "newCSpaceIdIM": "30042546621"
+        },
+        "memberCount": 8,
+        "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+        "ownerNick": "林宇辉（已下班）",
+        "singleChat": false,
+        "title": "宁德DWS问题沟通"
+      },
+      "lastMsgCreateAt": 1795521783988,
+      "notificationOff": 0,
+      "openConversationId": "cidqz2ot9gnh5I1/yKonVq+HQ==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "千问办公全员群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2022-04-25 17:41:50",
+        "extension": {
+          "newCSpaceIdIM": "7364065883"
+        },
+        "memberCount": 1702,
+        "openConversationId": "cidgZJfiikbtb6VSj2g5p2UEA==",
+        "ownerNick": "朱通(主用钉)",
+        "singleChat": false,
+        "title": "千问办公全员群"
+      },
+      "lastMsgCreateAt": 1795516393272,
+      "notificationOff": 1,
+      "openConversationId": "cidgZJfiikbtb6VSj2g5p2UEA==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "AuthPat问题定位群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2026-08-10 17:36:15",
+        "extension": {
+          "newCSpaceIdIM": "29373055527"
+        },
+        "memberCount": 7,
+        "openConversationId": "cidRojNts4db0eYy+umq9dTmQ==",
+        "ownerNick": "木翎（主用钉）",
+        "singleChat": false,
+        "title": "AuthPat问题定位群"
+      },
+      "lastMsgCreateAt": 1795514550667,
+      "notificationOff": 0,
+      "openConversationId": "cidRojNts4db0eYy+umq9dTmQ==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "技术中心全员群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-07-23 13:57:42",
+        "extension": {
+          "newCSpaceIdIM": "29271518739"
+        },
+        "memberCount": 249,
+        "openConversationId": "cidgc2QGYnsCSnwvs0Xo2GMOw==",
+        "ownerNick": "越川",
+        "singleChat": false,
+        "title": "技术中心全员群"
+      },
+      "lastMsgCreateAt": 1795518047283,
+      "notificationOff": 0,
+      "openConversationId": "cidgc2QGYnsCSnwvs0Xo2GMOw==",
+      "singleChat": false,
+      "unreadPoint": 1
+    },
+    {
+      "conversationName": "DWS发布&CR直通车",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-04-16 13:59:49",
+        "extension": {
+          "newCSpaceIdIM": "28691256621"
+        },
+        "memberCount": 160,
+        "openConversationId": "cidoB1qRQSpiMFCBOIBg95lUA==",
+        "ownerNick": "玉澜",
+        "singleChat": false,
+        "title": "DWS发布&CR直通车"
+      },
+      "lastMsgCreateAt": 1795514366634,
+      "notificationOff": 0,
+      "openConversationId": "cidoB1qRQSpiMFCBOIBg95lUA==",
+      "singleChat": false,
+      "unreadPoint": 15
+    },
+    {
+      "conversationName": "开放平台客户反馈统一沟通群（开发者）",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding9296ba9efb98ee22",
+        "corpName": "钉钉服务",
+        "createAt": "2025-04-30 09:21:34",
+        "extension": {
+          "newCSpaceIdIM": "26474507398"
+        },
+        "memberCount": 90,
+        "openConversationId": "cidNxhP6EtnqigJ8KZ9YD56wg==",
+        "ownerNick": "启道",
+        "singleChat": false,
+        "title": "开放平台客户反馈统一沟通群（开发者）"
+      },
+      "lastMsgCreateAt": 1795512122063,
+      "notificationOff": 0,
+      "openConversationId": "cidNxhP6EtnqigJ8KZ9YD56wg==",
+      "singleChat": false,
+      "unreadPoint": 24
+    },
+    {
+      "conversationName": "李晓军",
+      "conversationType": "direct",
+      "detail": {
+        "createAt": "2026-07-27 17:37:37",
+        "extension": {
+          "newCSpaceIdIM": "29252392627"
+        },
+        "memberCount": 2,
+        "openConversationId": "cidtrm8Py3S6Kt4xLknBELL/f7boILJle3/AsegHkmj2vs=",
+        "singleChat": true,
+        "title": "李晓军"
+      },
+      "lastMsgCreateAt": 1795511360937,
+      "notificationOff": 0,
+      "openConversationId": "cidtrm8Py3S6Kt4xLknBELL/f7boILJle3/AsegHkmj2vs=",
+      "singleChat": true,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "组织关系值班播报群-全员禁言-直接单聊",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "dingd8e1123006514592",
+        "corpName": "阿里巴巴",
+        "createAt": "2024-06-03 10:25:37",
+        "extension": {
+          "newCSpaceIdIM": "24333747356"
+        },
+        "memberCount": 321,
+        "openConversationId": "cidzXINni3v82b8nqaBNww7Dw==",
+        "ownerNick": "林录生",
+        "singleChat": false,
+        "title": "组织关系值班播报群-全员禁言-直接单聊"
+      },
+      "lastMsgCreateAt": 1795507448127,
+      "notificationOff": 0,
+      "openConversationId": "cidzXINni3v82b8nqaBNww7Dw==",
+      "singleChat": false,
+      "unreadPoint": 27
+    },
+    {
+      "conversationName": "DWS小群",
+      "conversationType": "group",
+      "detail": {
+        "corpId": "ding8196cd9a2b2405da24f2f5cc6abecb85",
+        "corpName": "钉钉",
+        "createAt": "2026-08-24 10:31:05",
+        "extension": {
+          "newCSpaceIdIM": "29449805571"
+        },
+        "memberCount": 7,
+        "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+        "ownerNick": "重鱼",
+        "singleChat": false,
+        "title": "DWS小群"
+      },
+      "lastMsgCreateAt": 1795504219313,
+      "notificationOff": 0,
+      "openConversationId": "cidi+o+PpDglAGo21JTvifelg==",
+      "singleChat": false,
+      "unreadPoint": 0
+    },
+    {
+      "conversationName": "大柚",
+      "conversationType": "direct",
+      "detail": {
+        "createAt": "2024-03-20 16:09:36",
+        "extension": {
+          "newCSpaceIdIM": "23801095891"
+        },
+        "memberCount": 2,
+        "openConversationId": "cid9b6UG4tCKl00/YgysbjpNfML5zzQGOkDHSQfIeaPP4g=",
+        "singleChat": true,
+        "title": "大柚"
+      },
+      "lastMsgCreateAt": 1795504122977,
+      "notificationOff": 0,
+      "openConversationId": "cid9b6UG4tCKl00/YgysbjpNfML5zzQGOkDHSQfIeaPP4g=",
+      "singleChat": true,
+      "unreadPoint": 0
+    }
+  ],
+  "count": 19,
+  "enrichmentComplete": true,
+  "hasMore": false,
+  "requestedType": "all"
+}
+

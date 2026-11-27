@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws dingtalk-tag capability mcp create --agent-uuid agent-uuid-smoke --config-file /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe.json --yes
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "参数 --config-file 路径不安全: --file must be a relative path within the current directory, got \"/Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/artifacts/fixparam-fixtures/probe.json\" (hint: cd to the target directory first, or use a relative path like ./filename)"
+  }
+}

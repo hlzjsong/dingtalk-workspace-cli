@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable view update fill-color-rule --base-id base-id-smoke --json [] --table-id table-id-smoke --view-id view-id-smoke
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] baseId must contain only letters and digits (code: INVALID_BASE_ID)"
+  }
+}

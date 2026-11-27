@@ -1,0 +1,27 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc +export-get --job-id job-id-smoke
+
+
+{
+  "error": {
+    "actions": [
+      "dws doc +export-get --job-id job-id-smoke",
+      "需要保存文件时给 +export-get 追加工作目录内的 --output 相对路径",
+      "不要重新提交导出，不要 curl 临时下载地址，不要安装本地转换依赖"
+    ],
+    "category": "api",
+    "cause": "[MCP_TOOL_ERROR] {\"errorCode\":\"B_EXPORT_DOCUMENT_JOB_NOT_FOUND\",\"errorMessage\":\"job not found\",\"logId\":\"213d1ca017955275900693779e06dd\",\"success\":true}",
+    "code": 1,
+    "details": {
+      "contractVersion": "doc.operation.v1",
+      "jobId": "job-id-smoke",
+      "stage": "query",
+      "status": "incomplete"
+    },
+    "execution_started": true,
+    "message": "查询导出任务失败；保留 jobId 后停止",
+    "operation": "doc.export",
+    "reason": "doc_export_query_failed",
+    "retryable": false,
+    "stage": "query"
+  }
+}

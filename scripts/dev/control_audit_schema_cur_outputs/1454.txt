@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws whiteboard export-get --job-id job-id-smoke --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "查询白板导出任务失败 (jobId=job-id-smoke): [MCP_TOOL_ERROR] {\"errorCode\":\"B_EXPORT_DOCUMENT_JOB_NOT_FOUND\",\"logId\":\"212b872a17955279702603788e099d\",\"success\":true}\n任务 jobId=job-id-smoke；修正问题后可恢复查询（POSIX shell）：dws whiteboard export-get --job-id job-id-smoke --export-format png --output /var/folders/xm/66d0bqks4rgcnzgvn5df4pcw0000gp/T/dws-schema-smoke-fixture.txt --format json"
+  }
+}

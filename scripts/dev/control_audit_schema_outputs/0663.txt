@@ -1,0 +1,181 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws contact +friend-request-list
+
+{
+  "ok": true,
+  "outcome": "success",
+  "data": {
+    "count": 20,
+    "cursor": 1748916970698,
+    "hasMore": true,
+    "pendingCount": 0,
+    "requests": [
+      {
+        "isRead": true,
+        "modifyAt": 1789106381824,
+        "nick": "蔡佳佳",
+        "openDingTalkId": "DucFrZ2LNeRytsv14YttLdjL0vPTtdIpN",
+        "remark": "我是软通动力信息技术（集团）股份有限公司的蔡佳佳",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1788519956607,
+        "nick": "昌翔飞",
+        "openDingTalkId": "DPfii3ZiSNpIjwHj2E2NiitqUtRiPdHDeiPf38",
+        "remark": "我是昌翔飞（ai批改）",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1786514677870,
+        "nick": "Leo",
+        "openDingTalkId": "DZXYgvPiS2Zq864gqGWiS0iPE56Bdm3FRlKd",
+        "remark": "我是钉钉的研发同学",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1784268691908,
+        "nick": "徐俊鹏",
+        "openDingTalkId": "DzfX1iiuAAua22Z5KTRDtdJDL0vPTtdIpN",
+        "remark": "我是蓬勃社(杭州)科技有限公司的徐",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1778294539095,
+        "nick": "刘铁柱",
+        "openDingTalkId": "DPfii3ZiSNpIjzt2OymVKn69D36AjMmwmMe",
+        "remark": "我是钉钉的木翎（主用钉）",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1776762599055,
+        "nick": "潘飞",
+        "openDingTalkId": "D0aN8RWBq0QGH60iSkpLaM1TL0vPTtdIpN",
+        "remark": "我是钉钉批改机研发+服务的木翎（主用钉）",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1776698894091,
+        "nick": "田野",
+        "openDingTalkId": "D54obduRfiSkkoWfJeWO8rFzL0vPTtdIpN",
+        "remark": "我是钉钉的田野",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1768198952606,
+        "nick": "张洪申",
+        "openDingTalkId": "DPfii3ZiSNpIjzrLHGLZMe3fzQJ1niPE4oAO",
+        "remark": "我是钉钉教育的木翎（主用钉）\n在评测qwen模型的能力",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1767859686424,
+        "nick": "*天",
+        "openDingTalkId": "DPfii3ZiSNpIjy324TfoVvfsodxTI9gQoFB",
+        "remark": "我是钉钉的家校本团队的陈松，想咨询下您对家校本使用的感受和需求反馈",
+        "status": 2
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1765448438704,
+        "nick": "蕙子",
+        "openDingTalkId": "DHciipP1lxvs9nkBO6TP4Eq78cZhk3htv8",
+        "remark": "我是钉钉的陈松（作业批改标注数据）",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1765417498663,
+        "nick": "账号涉嫌违规",
+        "openDingTalkId": "DPfii3ZiSNpIjw70KSWaB4QXAiPBsQllFpJk",
+        "remark": "我是赵玉洁",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1762340016202,
+        "nick": "蒋依卓",
+        "openDingTalkId": "DPfii3ZiSNpIjw1g8AAFnZx302nP2ToGRgx",
+        "remark": "我是钉钉的木翎",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1762325592292,
+        "nick": "倪智豪",
+        "openDingTalkId": "DesniiqAOOu0iPtsv14YttLdjL0vPTtdIpN",
+        "remark": "我是钉钉的木翎",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1761760279735,
+        "nick": "康小兰妈妈",
+        "openDingTalkId": "DPfii3ZiSNpIjwD89MhZGmx6sURdBLiSgfWG",
+        "remark": "我是康小兰妈妈",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1761718186615,
+        "nick": "雪梨",
+        "openDingTalkId": "DWHWj5LkdpdUoWfJeWO8rFzL0vPTtdIpN",
+        "remark": "我是杭州鑫蜂维网络科技有限公司的雪梨来自“作业标注面试沟通群”",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1760556809163,
+        "nick": "明皓妈妈",
+        "openDingTalkId": "D5iium7DKdRc96IBgV7GgrHTL0vPTtdIpN",
+        "remark": "我是明皓妈妈",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1760343577695,
+        "nick": "顾老白",
+        "openDingTalkId": "DDGogbtBtZn064gqGWiS0iPE56Bdm3FRlKd",
+        "remark": "我是新埭小学顾老师",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1755745039059,
+        "nick": "薯条",
+        "openDingTalkId": "DPfii3ZiSNpIjxiPy4nCpFGAe2lKECu95lgP",
+        "remark": "您好~我是钉钉HR团队新入职的招聘助理，后续会由我这边来对接简历评估及面试安排相关事宜，如果有任何问题欢迎随时跟我联系~",
+        "status": 3
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1755005813042,
+        "nick": "汉俊",
+        "openDingTalkId": "DyiikjstiS7upPH3rx8N2HVNDL0vPTtdIpN",
+        "remark": "我是钉钉的汉俊",
+        "status": 8
+      },
+      {
+        "isRead": true,
+        "modifyAt": 1748916970698,
+        "nick": "李",
+        "openDingTalkId": "DCxcn4g2YXzYqpmPSTmUEjDL0vPTtdIpN",
+        "remark": "我是李",
+        "status": 3
+      }
+    ]
+  },
+  "meta": {
+    "pagination": {
+      "endpoint_exhausted": false,
+      "next_token": "1748916970698"
+    }
+  }
+}
+

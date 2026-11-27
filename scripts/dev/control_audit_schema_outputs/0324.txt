@@ -1,0 +1,67 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws attendance adjustment search
+
+{
+  "code": "0",
+  "message": "success",
+  "result": {
+    "adjustmentList": [
+      {
+        "entityVO": {
+          "adjustStartDay": 1,
+          "applyMap": {
+            "AT_GROUP": [
+              {
+                "applyId": "1145845276",
+                "applyName": "ly赤水教育中心",
+                "applyType": "AT_GROUP",
+                "orgId": 230920003,
+                "ruleId": "172935001",
+                "ruleType": "SUPPLY_RULE"
+              }
+            ],
+            "DEPT": [],
+            "ORG": [],
+            "USER": []
+          },
+          "corpId": "dingdb164dbca53be868ffe93478753d9884",
+          "deleted": null,
+          "enable": null,
+          "features": {},
+          "gmtCreate": "1599648774000",
+          "gmtModified": "1599648774000",
+          "groupIdAndNames": [
+            {
+              "groupId": 1145845276,
+              "groupName": "ly赤水教育中心"
+            }
+          ],
+          "id": 172935001,
+          "isDefault": true,
+          "maxTimes": 5,
+          "maxTimesForSingleDay": null,
+          "name": "默认补卡规则",
+          "owner": null,
+          "owners": [],
+          "scopes": "ly赤水教育中心",
+          "settingId": 172935001,
+          "supplyDutyTypes": null,
+          "supplyTypes": "1111",
+          "validity": 31,
+          "validityDayType": "natureDay"
+        },
+        "permissionVO": {
+          "resourcePermissionMap": {
+            "ALL": 3
+          },
+          "roleType": "SUB_ADMIN"
+        }
+      }
+    ],
+    "corpId": "dingdb164dbca53be868ffe93478753d9884",
+    "currentPage": 1,
+    "totalCount": 0,
+    "totalPage": 0
+  },
+  "success": true
+}
+

@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws doc +fetch
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "execution_started": false,
+    "message": "文档目标必须且只能提供一个：--node 或 --query",
+    "reason": "document_target_invalid",
+    "stage": "target_resolution"
+  }
+}

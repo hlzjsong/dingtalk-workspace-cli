@@ -1,0 +1,12 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws mcp published invoke
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "hint": "Usage: dws mcp published invoke <mcpId> <tool> [flags]",
+    "message": "accepts 2 arg(s), received 0",
+    "reason": "invalid_positionals"
+  }
+}

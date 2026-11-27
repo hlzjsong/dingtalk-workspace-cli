@@ -1,0 +1,14 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws minutes hot-word list
+
+{
+  "arguments": [],
+  "errorCode": null,
+  "errorMsg": null,
+  "result": {
+    "currentCount": 0,
+    "hotWordList": [],
+    "maxCount": 200
+  },
+  "success": true
+}
+

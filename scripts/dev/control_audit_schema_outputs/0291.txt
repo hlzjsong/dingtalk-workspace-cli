@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable workflow create --base-id base-id-smoke --dsl {}
+
+
+{
+  "error": {
+    "category": "internal",
+    "code": 1,
+    "message": "[MCP_TOOL_ERROR] {\"data\":{},\"error\":{\"code\":\"BASE_NOT_FOUND\",\"details\":{},\"message\":\"Cannot resolve base 'base-id-smoke', please check if the baseId is valid\",\"retryable\":false,\"traceId\":null,\"type\":\"INPUT_ERROR\"},\"meta\":{},\"status\":\"error\",\"success\":true,\"summary\":\"Failed to create workflow because base 'base-id-smoke' could not be found\"}"
+  }
+}

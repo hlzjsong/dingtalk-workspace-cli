@@ -1,0 +1,91 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat +my-groups
+
+{
+  "complete": false,
+  "count": 13,
+  "groups": [
+    {
+      "conversationId": "cidWULVx3Qb25srvT28UMOUKA==",
+      "memberCount": 1,
+      "name": "新手体验群",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "ciddT4RxwYLA2EwQUTG2zSEEw==",
+      "memberCount": 2,
+      "name": "百世末端站点i背调服务群",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cid7HQnOGWovOPRAplNesteEA==",
+      "memberCount": 2,
+      "name": "陈松的阿里HR小管家",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cidqtlmRHTOUJS8NvlYmElwJg==",
+      "memberCount": 9,
+      "name": "工作通知:钉钉",
+      "type": "UNKNOWN_TYPE"
+    },
+    {
+      "conversationId": "cidx/ckCcptlYCt1w98jrOuiA==",
+      "memberCount": 5,
+      "name": "工作通知:金山小学2年级1班",
+      "type": "UNKNOWN_TYPE"
+    },
+    {
+      "conversationId": "cidfVqYIifdwruppA88jnMYpQ==",
+      "memberCount": 7,
+      "name": "工作通知:家校测试",
+      "type": "UNKNOWN_TYPE"
+    },
+    {
+      "conversationId": "cidsKmrlblnawnIYeoqrlolcg==",
+      "memberCount": 3,
+      "name": "入班申请问题沟通排查",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cid01DtRclpDr4y0mL+AmUB3Q==",
+      "memberCount": 12,
+      "name": "工作通知:赤水教育中心",
+      "type": "UNKNOWN_TYPE"
+    },
+    {
+      "conversationId": "cidq6US1iWFYaOdPlFvutennA==",
+      "memberCount": 6,
+      "name": "卡越对接交流群",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cideWIwTZGHjZNB/AQGeOgukQ==",
+      "memberCount": 21,
+      "name": "校宝赛事上钉对接",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cidQuI/t+LT5zK3jHdGjTjk9Q==",
+      "memberCount": 23,
+      "name": "【尖角班68期】与钉钉更“进”一步",
+      "type": "NORMAL_GROUP"
+    },
+    {
+      "conversationId": "cidBq9KxQhaMcHRVebq2W7f/A==",
+      "memberCount": 9,
+      "name": "工作通知:五年级1班(打卡测试)",
+      "type": "UNKNOWN_TYPE"
+    },
+    {
+      "conversationId": "cidFCNckA+npcBuiq9HOXrRKA==",
+      "memberCount": 4,
+      "name": "工作通知:钉钉（中国）信息技术有限公司",
+      "type": "UNKNOWN_TYPE"
+    }
+  ],
+  "hasMore": true,
+  "nextCursor": 1710381461588,
+  "pagesFetched": 1,
+  "stopReason": "single_page"
+}
+

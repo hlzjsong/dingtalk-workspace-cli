@@ -1,0 +1,10 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws aitable +record-bulk-patch --base-id base-id-smoke --patch {"mock":"test"} --table-id table-id-smoke --yes --filters mock-test
+
+
+{
+  "error": {
+    "category": "validation",
+    "code": 3,
+    "message": "--filters must be a valid JSON object: invalid character 'm' looking for beginning of value"
+  }
+}

@@ -1,0 +1,1 @@
+[{"version":"v1.0","createSurface":{"surfaceId":"s","catalogId":"https://dingtalk.com/card/a2ui/catalogs/public/catalog.json"}},{"version":"v1.0","updateDataModel":{"surfaceId":"s","data":{"title":"probe"}}},{"version":"v1.0","updateComponents":{"surfaceId":"s","components":[{"id":"c1","type":"Text","text":"probe"}]}}]

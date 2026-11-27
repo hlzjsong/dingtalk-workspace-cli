@@ -1,0 +1,13 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat message send
+
+{
+  "ok": false,
+  "outcome": "failure",
+  "error": {
+    "type": "validation",
+    "subtype": "require_one_of",
+    "exit_code": 3,
+    "message": "--conversation-id, --user or --open-dingtalk-id is required"
+  }
+}
+

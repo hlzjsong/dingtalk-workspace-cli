@@ -1,0 +1,20 @@
+$ /Users/muling.cs/IdeaProjects/dingtalk-workspace-cli/dws chat group update-settings --conversation-id conversation-id-smoke --setting-key setting-key-smoke --status 1
+
+
+{
+  "error": {
+    "actions": [
+      "持续失败时保留 Trace ID 和 Server Code 联系服务端排查"
+    ],
+    "category": "api",
+    "code": 1,
+    "friendly_hint": "请按原错误核对必填字段、参数类型及取值范围，保留原操作目标。",
+    "hint": "The API returned a business-level error. Check required parameters and values.",
+    "message": "unsupported setting key: setting-key-smoke",
+    "operation": "tools/call",
+    "reason": "business_error",
+    "retryable": false,
+    "server_error_code": "1002",
+    "server_key": "im"
+  }
+}
